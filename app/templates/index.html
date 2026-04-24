@@ -1,0 +1,99 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Universal Code Analyzer</title>
+    <link rel="stylesheet" href="/static/css/style.css">
+    <link href="https://fonts.googleapis.com/css2?family=JetBrains+Mono:wght@400;700&family=Inter:wght@400;600;800&display=swap" rel="stylesheet">
+</head>
+<body class="home-body">
+
+    <!-- Animated Background -->
+    <div class="bg-grid"></div>
+    <div class="bg-glow bg-glow-1"></div>
+    <div class="bg-glow bg-glow-2"></div>
+
+    <div class="home-container">
+        <!-- Header -->
+        <div class="home-header">
+            <div class="logo">🧠</div>
+            <h1>Universal Code Analyzer</h1>
+            <p class="subtitle">Kisi bhi project ko scan karo — Language, Framework, Run Commands sab kuch jaano</p>
+        </div>
+
+        <!-- Input Card -->
+        <div class="input-card">
+            <div class="input-group">
+                <label>🔗 Git Repo URL ya 📁 Local Folder Path</label>
+                <div class="input-wrapper">
+                    <input 
+                        type="text" 
+                        id="inputPath" 
+                        placeholder="https://github.com/user/project  ya  /home/user/my-project"
+                        autocomplete="off"
+                    >
+                    <button id="btnAnalyze" onclick="startAnalysis()">
+                        <span class="btn-text">🚀 Analyze</span>
+                        <span class="btn-loader" style="display:none;">
+                            <span class="spinner"></span> Analyzing...
+                        </span>
+                    </button>
+                </div>
+            </div>
+
+            <!-- Examples -->
+            <div class="examples">
+                <span>Try:</span>
+                <button class="example-btn" onclick="setExample('https://github.com/django/django')">Django</button>
+                <button class="example-btn" onclick="setExample('https://github.com/facebook/react')">React</button>
+                <button class="example-btn" onclick="setExample('https://github.com/gogearbox/gearbox')">Go API</button>
+            </div>
+        </div>
+
+        <!-- Error Box -->
+        <div id="errorBox" class="error-box" style="display:none;"></div>
+
+        <!-- Progress Section -->
+        <div id="progressSection" class="progress-section" style="display:none;">
+            <div class="progress-steps">
+                <div class="step" id="step1">
+                    <div class="step-icon">📥</div>
+                    <div class="step-label">Input Validated</div>
+                </div>
+                <div class="step-line"></div>
+                <div class="step" id="step2">
+                    <div class="step-icon">📂</div>
+                    <div class="step-label">Scanning Files</div>
+                </div>
+                <div class="step-line"></div>
+                <div class="step" id="step3">
+                    <div class="step-icon">🔍</div>
+                    <div class="step-label">Detecting Tech</div>
+                </div>
+                <div class="step-line"></div>
+                <div class="step" id="step4">
+                    <div class="step-icon">🤖</div>
+                    <div class="step-label">AI Analysis</div>
+                </div>
+                <div class="step-line"></div>
+                <div class="step" id="step5">
+                    <div class="step-icon">📊</div>
+                    <div class="step-label">Generating Report</div>
+                </div>
+            </div>
+            <div class="progress-bar-container">
+                <div class="progress-bar" id="progressBar"></div>
+            </div>
+            <p class="progress-text" id="progressText">Starting analysis...</p>
+        </div>
+
+        <!-- Footer -->
+        <div class="home-footer">
+            Powered by Python + FastAPI + Google Gemini (Free)
+        </div>
+    </div>
+
+    <script src="/static/js/app.js"></script>
+</body>
+</html>

@@ -1,0 +1,175 @@
+{
+  "report_id": "d0e7e38a",
+  "project_name": "fatgrid_63a7807f",
+  "scan": {
+    "base_path": "C:\\Henrik\\Takeout\\webdata\\claude\\universal_code_analyzer\\temp\\fatgrid_63a7807f",
+    "total_files": 2,
+    "total_size": 19401,
+    "total_size_human": "18.9 KB",
+    "files": [
+      {
+        "name": "fatgrid.py",
+        "path": "fatgrid.py",
+        "full_path": "C:\\Henrik\\Takeout\\webdata\\claude\\universal_code_analyzer\\temp\\fatgrid_63a7807f\\fatgrid.py",
+        "extension": ".py",
+        "size": 19350,
+        "size_human": "18.9 KB",
+        "language": "Python",
+        "icon": "🐍",
+        "is_readable": true
+      },
+      {
+        "name": "requirements.txt",
+        "path": "requirements.txt",
+        "full_path": "C:\\Henrik\\Takeout\\webdata\\claude\\universal_code_analyzer\\temp\\fatgrid_63a7807f\\requirements.txt",
+        "extension": ".txt",
+        "size": 51,
+        "size_human": "51.0 B",
+        "language": "Unknown",
+        "icon": "📄",
+        "is_readable": true,
+        "config_info": {
+          "type": "Python",
+          "icon": "🐍",
+          "priority": 10
+        }
+      }
+    ],
+    "config_files": [
+      {
+        "name": "requirements.txt",
+        "path": "requirements.txt",
+        "full_path": "C:\\Henrik\\Takeout\\webdata\\claude\\universal_code_analyzer\\temp\\fatgrid_63a7807f\\requirements.txt",
+        "extension": ".txt",
+        "size": 51,
+        "size_human": "51.0 B",
+        "language": "Unknown",
+        "icon": "📄",
+        "is_readable": true,
+        "config_info": {
+          "type": "Python",
+          "icon": "🐍",
+          "priority": 10
+        }
+      }
+    ],
+    "language_stats": {
+      "Python": 1
+    },
+    "folder_structure": "📁 fatgrid_63a7807f/\n├── 🐍 fatgrid.py\n└── 📄 requirements.txt",
+    "important_files_content": {
+      "requirements.txt": "streamlit>=1.32.0\npandas>=2.0.0\nopenpyxl>=3.1.0\n",
+      "fatgrid.py": "import streamlit as st\nimport pandas as pd\nimport io\n\n# ─── Page Config ────────────────────────────────────────────────────────────\nst.set_page_config(\n    page_title=\"FatGrid Negotiation Calculator\",\n    page_icon=\"💜\",\n    layout=\"wide\",\n)\n\n# ─── Custom CSS ─────────────────────────────────────────────────────────────\nst.markdown(\"\"\"\n<style>\n@import url('https://fonts.googleapis.com/css2?family=Syne:wght@400;600;700;800&family=DM+Mono:wght@300;400;500&display=swap');\n\nhtml, body, [class*=\"css\"] { font-family: 'Syne', sans-serif; }\n\n.stApp {\n    background: #0a0a0f;\n    color: #f0eeff;\n}\n\n/* Hide default streamlit header */\n#MainMenu, footer, header { visibility: hidden; }\n\n.hero-eyebrow {\n    font-family: 'DM Mono', monospace;\n    font-size: 11px;\n    letter-spacing: 0.2em;\n    color: #a78bfa;\n    text-transform: uppercase;\n    margin-bottom: 8px;\n}\n.hero-title {\n    font-size: clamp(28px, 4vw, 46px);\n    font-weight: 800;\n    letter-spacing: -0.02em;\n    background: linear-gradient(135deg, #f0eeff 0%, #a78bfa 60%, #7c5cfc 100%);\n    -webkit-background-clip: text;\n    -webkit-text-fill-color: transparent;\n    background-clip: text;\n    line-height: 1.05;\n    margin-bottom: 6px;\n}\n.hero-sub {\n    font-family: 'DM Mono', monospace;\n    font-size: 13px;\n    color: #7c7a9a;\n    margin-bottom: 32px;\n}\n\n/* Stat cards */\n.stat-grid { display: grid; grid-template-columns: repeat(6, 1fr); gap: 12px; margin: 24px 0; }\n@media (max-width: 1100px) { .stat-grid { grid-template-columns: repeat(3, 1fr); } }\n@media (max-width: 600px)  { .stat-grid { grid-template-columns: repeat(2, 1fr); } }\n\n.stat-card {\n    background: #111118;\n    border: 1px solid rgba(255,255,255,0.07);\n    border-radius: 12px;\n    padding: 16px 18px;\n}\n.stat-label {\n    font-family: 'DM Mono', monospace;\n    font-size: 10px;\n    letter-spacing: 0.12em;\n    text-transform: uppercase;\n    color: #7c7a9a;\n    margin-bottom: 6px;\n}\n.stat-val { font-size: 22px; font-weight: 700; letter-spacing: -0.02em; }\n.purple { color: #a78bfa; }\n.red    { color: #f87171; }\n.amber  { color: #fbbf24; }\n.green  { color: #22d3a0; }\n\n/* Info box */\n.info-box {\n    background: #111118;\n    border: 1px solid rgba(255,255,255,0.07);\n    border-radius: 12px;\n    padding: 18px 22px;\n    margin-bottom: 20px;\n    font-family: 'DM Mono', monospace;\n    font-size: 12px;\n    color: #7c7a9a;\n}\n.info-box strong { color: #a78bfa; }\n\n/* Section divider */\n.divider { height: 1px; background: rgba(255,255,255,0.07); margin: 32px 0; }\n\n/* Streamlit widget overrides */\n[data-testid=\"stFileUploader\"] {\n    background: #111118 !important;\n    border: 1.5px dashed rgba(255,255,255,0.13) !important;\n    border-radius: 12px !important;\n}\n[data-testid=\"stRadio\"] label { color: #a78bfa !important; font-family: 'DM Mono', monospace; font-size: 12px; }\n[data-testid=\"stDownloadButton\"] > button {\n    background: rgba(34,211,160,0.1) !important;\n    color: #22d3a0 !important;\n    border: 1px solid rgba(34,211,160,0.3) !important;\n    font-family: 'Syne', sans-serif !important;\n    font-weight: 600 !important;\n    border-radius: 8px !important;\n}\n[data-testid=\"stDownloadButton\"] > button:hover {\n    background: rgba(34,211,160,0.2) !important;\n}\n</style>\n\"\"\", unsafe_allow_html=True)\n\n\n# ─── Commission Tier Tables ──────────────────────────────────────────────────\nNORMAL_TIERS = [\n    {\"max\": 20,       \"curr\": 0.50},\n    {\"max\": 50,       \"curr\": 0.40},\n    {\"max\": 60,       \"curr\": 0.30},\n    {\"max\": 100,      \"curr\": 0.25},\n    {\"max\": 250,      \"curr\": 0.20},\n    {\"max\": 499,      \"curr\": 0.15},\n    {\"max\": 700,      \"curr\": 0.14},\n    {\"max\": float(\"inf\"), \"curr\": 0.12},\n]\n\nFC_TIERS = [\n    {\"max\": 20,       \"curr\": 1.20},\n    {\"max\": 25,       \"curr\": 1.00},\n    {\"max\": 35,       \"curr\": 0.80},\n    {\"max\": 40,       \"curr\": 0.65},\n    {\"max\": 70,       \"curr\": 0.55},\n    {\"max\": 100,      \"curr\": 0.45},\n    {\"max\": 250,      \"curr\": 0.35},\n    {\"max\": 400,      \"curr\": 0.25},\n    {\"max\": float(\"inf\"), \"curr\": 0.20},\n]\n\n\ndef get_commission_rate(price: float, tier_type: str) -> float:\n    tiers = FC_TIERS if tier_type == \"fc\" else NORMAL_TIERS\n    for t in tiers:\n        if price <= t[\"max\"]:\n            return t[\"curr\"]\n    return 0.20 if tier_type == \"fc\" else 0.12\n\n\ndef calc_row(row: pd.Series, tier_type: str) -> dict:\n    fatgrid    = float(row[\"fatgrid_price\"])\n    lp         = float(row[\"lp_gp_price\"])\n    comm_rate  = get_commission_rate(fatgrid, tier_type)\n    comm_amt   = fatgrid * comm_rate\n    cost_price = fatgrid - comm_amt          # FatGrid Cost Price\n\n    opening_offer  = cost_price * 0.80      # Cost − 20% (aggressive start)\n    perfect_target = cost_price * 0.90      # Cost − 10% (ideal deal)\n    closing_offer  = cost_price * 0.95      # Cost − 5%  (minimum acceptable)\n    gap            = fatgrid - cost_price   # = commission amount\n\n    if closing_offer >= lp:\n        status = \"✅ Below LP/GP\"\n    elif perfect_target >= lp:\n        status = \"🟡 Close to LP/GP\"\n    else:\n        status = \"🔴 Negotiate Hard\"\n\n    return {\n        \"Website\":              row[\"website\"],\n        \"FatGrid Price\":        fatgrid,\n        \"Comm %\":               comm_rate,\n        \"Comm Amount ($)\":      comm_amt,\n        \"Cost Price ($)\":       cost_price,\n        \"LP/GP Price ($)\":      lp,\n        \"🔴 Opening Offer (-20%)\":  opening_offer,\n        \"🎯 Perfect Target (-10%)\": perfect_target,\n        \"🟢 Closing Offer (-5%)\":   closing_offer,\n        \"Gap / Commission ($)\": gap,\n        \"Status\":               status,\n    }\n\n\ndef process_csv(df: pd.DataFrame, tier_type: str) -> pd.DataFrame:\n    # Normalize column names\n    df.columns = [c.strip().lower().replace(\" \", \"_\") for c in df.columns]\n\n    # Find required columns flexibly\n    col_map = {}\n    for col in df.columns:\n        if \"website\" in col or \"domain\" in col or \"site\" in col:\n            col_map[\"website\"] = col\n        elif \"fatgrid\" in col or \"fat_grid\" in col:\n            col_map[\"fatgrid_price\"] = col\n        elif (\"lp\" in col or \"gp\" in col) and \"fat\" not in col:\n            col_map[\"lp_gp_price\"] = col\n\n    missing = [k for k in [\"website\", \"fatgrid_price\", \"lp_gp_price\"] if k not in col_map]\n    if missing:\n        raise ValueError(f\"Missing required columns: {missing}. Found: {list(df.columns)}\")\n\n    df = df.rename(columns={v: k for k, v in col_map.items()})\n    df = df[[\"website\", \"fatgrid_price\", \"lp_gp_price\"]].dropna()\n    df[\"fatgrid_price\"] = pd.to_numeric(df[\"fatgrid_price\"], errors=\"coerce\")\n    df[\"lp_gp_price\"]   = pd.to_numeric(df[\"lp_gp_price\"],   errors=\"coerce\")\n    df = df.dropna()\n\n    results = [calc_row(row, tier_type) for _, row in df.iterrows()]\n    return pd.DataFrame(results)\n\n\ndef format_currency(val):\n    return f\"${val:,.2f}\"\n\n\ndef format_pct(val):\n    return f\"{val*100:.0f}%\"\n\n\ndef color_status(val):\n    if \"✅\" in str(val):\n        return \"color: #22d3a0; font-weight: 600;\"\n    elif \"🟡\" in str(val):\n        return \"color: #fbbf24; font-weight: 600;\"\n    else:\n        return \"color: #f87171; font-weight: 600;\"\n\n\ndef style_dataframe(df: pd.DataFrame):\n    def highlight(row):\n        styles = [\"\"] * len(row)\n        idx = df.columns.tolist()\n        styles[idx.index(\"🔴 Opening Offer (-20%)\")] = \"color:#f87171;font-weight:600\"\n        styles[idx.index(\"🎯 Perfect Target (-10%)\")] = \"color:#a78bfa;font-weight:600\"\n        styles[idx.index(\"🟢 Closing Offer (-5%)\")] = \"color:#22d3a0;font-weight:600\"\n        styles[idx.index(\"Cost Price ($)\")] = \"color:#a78bfa\"\n        styles[idx.index(\"Gap / Commission ($)\")] = \"color:#fbbf24\"\n        status_val = row[\"Status\"]\n        if \"✅\" in str(status_val):\n            styles[idx.index(\"Status\")] = \"color:#22d3a0;font-weight:600\"\n        elif \"🟡\" in str(status_val):\n            styles[idx.index(\"Status\")] = \"color:#fbbf24;font-weight:600\"\n        else:\n            styles[idx.index(\"Status\")] = \"color:#f87171;font-weight:600\"\n        return styles\n\n    return df.style.apply(highlight, axis=1)\n\n\ndef to_csv_bytes(df: pd.DataFrame) -> bytes:\n    export = df.copy()\n    export[\"Comm %\"] = export[\"Comm %\"].apply(lambda x: f\"{x*100:.0f}%\")\n    for col in [\"FatGrid Price\", \"Comm Amount ($)\", \"Cost Price ($)\", \"LP/GP Price ($)\",\n                \"🔴 Opening Offer (-20%)\", \"🎯 Perfect Target (-10%)\", \"🟢 Closing Offer (-5%)\",\n                \"Gap / Commission ($)\"]:\n        export[col] = export[col].apply(lambda x: f\"{x:.2f}\")\n    return export.to_csv(index=False).encode(\"utf-8\")\n\n\ndef to_excel_bytes(df: pd.DataFrame) -> bytes:\n    output = io.BytesIO()\n    with pd.ExcelWriter(output, engine=\"openpyxl\") as writer:\n        df_export = df.copy()\n        df_export[\"Comm %\"] = df_export[\"Comm %\"].apply(lambda x: f\"{x*100:.0f}%\")\n        df_export.to_excel(writer, index=False, sheet_name=\"FatGrid Results\")\n\n        ws = writer.sheets[\"FatGrid Results\"]\n        from openpyxl.styles import PatternFill, Font, Alignment, Border, Side\n        from openpyxl.utils import get_column_letter\n\n        # Header style\n        header_fill = PatternFill(\"solid\", fgColor=\"1A1A24\")\n        for cell in ws[1]:\n            cell.fill = header_fill\n            cell.font = Font(bold=True, color=\"A78BFA\", size=10)\n            cell.alignment = Alignment(horizontal=\"center\", wrap_text=True)\n\n        # Column colors mapping\n        col_colors = {\n            \"🔴 Opening Offer (-20%)\":  \"F87171\",\n            \"🎯 Perfect Target (-10%)\": \"A78BFA\",\n            \"🟢 Closing Offer (-5%)\":   \"22D3A0\",\n            \"Cost Price ($)\":           \"A78BFA\",\n            \"Gap / Commission ($)\":     \"FBBF24\",\n        }\n        headers = [cell.value for cell in ws[1]]\n\n        for row in ws.iter_rows(min_row=2, max_row=ws.max_row):\n            for cell in row:\n                h = headers[cell.column - 1]\n                if h in col_colors:\n                    cell.font = Font(color=col_colors[h], bold=True)\n                cell.alignment = Alignment(horizontal=\"center\")\n\n        # Status column coloring\n        if \"Status\" in headers:\n            status_col = headers.index(\"Status\") + 1\n            for row in ws.iter_rows(min_row=2, max_row=ws.max_row,\n                                    min_col=status_col, max_col=status_col):\n                for cell in row:\n                    val = str(cell.value or \"\")\n                    if \"✅\" in val:\n                        cell.font = Font(color=\"22D3A0\", bold=True)\n                    elif \"🟡\" in val:\n                        cell.font = Font(color=\"FBBF24\", bold=True)\n                    else:\n                        cell.font = Font(color=\"F87171\", bold=True)\n\n        # Auto-width columns\n        for i, col in enumerate(ws.columns, 1):\n            max_len = max((len(str(c.value or \"\")) for c in col), default=8)\n            ws.column_dimensions[get_column_letter(i)].width = min(max_len + 4, 36)\n\n    return output.getvalue()\n\n\n# ─── UI ─────────────────────────────────────────────────────────────────────\n\nst.markdown(\"\"\"\n<div class=\"hero-eyebrow\">// commission calculator</div>\n<div class=\"hero-title\">FatGrid Negotiation<br>Price Calculator</div>\n<div class=\"hero-sub\">Upload CSV → Get negotiation targets → Download results</div>\n\"\"\", unsafe_allow_html=True)\n\n# Commission type selector\ntier_choice = st.radio(\n    \"Commission Table:\",\n    options=[\"Normal Price (GP / LI)\", \"FC Price (GP / LI)\"],\n    horizontal=True,\n    key=\"tier_radio\",\n)\ntier_type = \"fc\" if \"FC\" in tier_choice else \"normal\"\n\n# CSV format hint\nst.markdown(\"\"\"\n<div class=\"info-box\">\n  <strong>📋 Required CSV Columns:</strong><br><br>\n  <code>website</code> — Domain name &nbsp;|&nbsp;\n  <code>fatgrid_price</code> — FatGrid price (includes commission) &nbsp;|&nbsp;\n  <code>lp_gp_price</code> — Your LP / GP price<br><br>\n  <strong>Sample:</strong><br>\n  <code>website,fatgrid_price,lp_gp_price</code><br>\n  <code>acraftedpassion.com,96,100</code><br>\n  <code>collegecures.com,36,60</code><br>\n  <code>oldhousetonewhome.net,189,200</code>\n</div>\n\"\"\", unsafe_allow_html=True)\n\n# Negotiation logic explanation\nst.markdown(\"\"\"\n<div class=\"info-box\">\n  <strong>🧮 Negotiation Logic:</strong><br><br>\n  <strong style=\"color:#a78bfa\">Cost Price</strong> = FatGrid Price − Commission<br>\n  <strong style=\"color:#f87171\">🔴 Opening Offer</strong> = Cost Price × 0.80 &nbsp;(Cost − 20% | Aggressive Start)<br>\n  <strong style=\"color:#a78bfa\">🎯 Perfect Target</strong> = Cost Price × 0.90 &nbsp;(Cost − 10% | Ideal Deal)<br>\n  <strong style=\"color:#22d3a0\">🟢 Closing Offer</strong> = Cost Price × 0.95 &nbsp;(Cost − 5% | Minimum Acceptable)\n</div>\n\"\"\", unsafe_allow_html=True)\n\n# File uploader\nuploaded_file = st.file_uploader(\n    \"Upload your CSV file\",\n    type=[\"csv\"],\n    help=\"CSV must have: website, fatgrid_price, lp_gp_price\",\n)\n\nif uploaded_file:\n    try:\n        df_raw = pd.read_csv(uploaded_file)\n        result_df = process_csv(df_raw, tier_type)\n\n        n = len(result_df)\n        total_comm     = result_df[\"Gap / Commission ($)\"].sum()\n        avg_cost       = result_df[\"Cost Price ($)\"].mean()\n        avg_opening    = result_df[\"🔴 Opening Offer (-20%)\"].mean()\n        avg_perfect    = result_df[\"🎯 Perfect Target (-10%)\"].mean()\n        avg_closing    = result_df[\"🟢 Closing Offer (-5%)\"].mean()\n\n        # Stats cards\n        st.markdown(f\"\"\"\n        <div class=\"stat-grid\">\n          <div class=\"stat-card\">\n            <div class=\"stat-label\">Total Sites</div>\n            <div class=\"stat-val purple\">{n}</div>\n          </div>\n          <div class=\"stat-card\">\n            <div class=\"stat-label\">Total FatGrid Commission</div>\n            <div class=\"stat-val red\">${total_comm:,.2f}</div>\n          </div>\n          <div class=\"stat-card\">\n            <div class=\"stat-label\">Avg Cost Price</div>\n            <div class=\"stat-val amber\">${avg_cost:,.2f}</div>\n          </div>\n          <div class=\"stat-card\" style=\"border-color:rgba(248,113,113,0.3)\">\n            <div class=\"stat-label\">🔴 Avg Opening Offer</div>\n            <div class=\"stat-val red\">${avg_opening:,.2f}</div>\n          </div>\n          <div class=\"stat-card\" style=\"border-color:rgba(124,92,252,0.3)\">\n            <div class=\"stat-label\">🎯 Avg Perfect Target</div>\n            <div class=\"stat-val purple\">${avg_perfect:,.2f}</div>\n          </div>\n          <div class=\"stat-card\" style=\"border-color:rgba(34,211,160,0.3)\">\n            <div class=\"stat-label\">🟢 Avg Closing Offer</div>\n            <div class=\"stat-val green\">${avg_closing:,.2f}</div>\n          </div>\n        </div>\n        \"\"\", unsafe_allow_html=True)\n\n        st.markdown('<div class=\"divider\"></div>', unsafe_allow_html=True)\n\n        # Results table\n        st.markdown(f\"### Results — {n} site{'s' if n != 1 else ''} · {tier_choice}\")\n\n        display_df = result_df.copy()\n        display_df[\"Comm %\"]           = display_df[\"Comm %\"].apply(format_pct)\n        display_df[\"FatGrid Price\"]    = display_df[\"FatGrid Price\"].apply(format_currency)\n        display_df[\"Comm Amount ($)\"]  = display_df[\"Comm Amount ($)\"].apply(format_currency)\n        display_df[\"Cost Price ($)\"]   = display_df[\"Cost Price ($)\"].apply(format_currency)\n        display_df[\"LP/GP Price ($)\"]  = display_df[\"LP/GP Price ($)\"].apply(format_currency)\n        display_df[\"🔴 Opening Offer (-20%)\"]  = display_df[\"🔴 Opening Offer (-20%)\"].apply(format_currency)\n        display_df[\"🎯 Perfect Target (-10%)\"] = display_df[\"🎯 Perfect Target (-10%)\"].apply(format_currency)\n        display_df[\"🟢 Closing Offer (-5%)\"]   = display_df[\"🟢 Closing Offer (-5%)\"].apply(format_currency)\n        display_df[\"Gap / Commission ($)\"]     = display_df[\"Gap / Commission ($)\"].apply(format_currency)\n\n        st.dataframe(\n            display_df,\n            use_container_width=True,\n            hide_index=True,\n            column_config={\n                \"Website\":              st.column_config.TextColumn(\"Website\", width=\"medium\"),\n                \"FatGrid Price\":        st.column_config.TextColumn(\"FatGrid Price\"),\n                \"Comm %\":               st.column_config.TextColumn(\"Comm %\"),\n                \"Comm Amount ($)\":      st.column_config.TextColumn(\"Comm $\"),\n                \"Cost Price ($)\":       st.column_config.TextColumn(\"Cost Price 💜\"),\n                \"LP/GP Price ($)\":      st.column_config.TextColumn(\"LP/GP Price\"),\n                \"🔴 Opening Offer (-20%)\":  st.column_config.TextColumn(\"🔴 Opening\\n(-20%)\"),\n                \"🎯 Perfect Target (-10%)\": st.column_config.TextColumn(\"🎯 Perfect\\n(-10%)\"),\n                \"🟢 Closing Offer (-5%)\":   st.column_config.TextColumn(\"🟢 Closing\\n(-5%)\"),\n                \"Gap / Commission ($)\": st.column_config.TextColumn(\"Gap / Comm $\"),\n                \"Status\":               st.column_config.TextColumn(\"Status\"),\n            },\n            height=min(40 + n * 38, 600),\n        )\n\n        st.markdown('<div class=\"divider\"></div>', unsafe_allow_html=True)\n\n        # Download buttons\n        st.markdown(\"### 📥 Download Results\")\n        col1, col2 = st.columns([1, 1])\n\n        csv_bytes   = to_csv_bytes(result_df)\n        excel_bytes = to_excel_bytes(result_df)\n\n        with col1:\n            st.download_button(\n                label=\"⬇️ Download as CSV\",\n                data=csv_bytes,\n                file_name=\"fatgrid_negotiation_results.csv\",\n                mime=\"text/csv\",\n                use_container_width=True,\n            )\n        with col2:\n            st.download_button(\n                label=\"⬇️ Download as Excel (.xlsx)\",\n                data=excel_bytes,\n                file_name=\"fatgrid_negotiation_results.xlsx\",\n                mime=\"application/vnd.openxmlformats-officedocument.spreadsheetml.sheet\",\n                use_container_width=True,\n            )\n\n    except Exception as e:\n        st.error(f\"❌ Error processing CSV: {e}\")\n        st.info(\"Please make sure your CSV has: `website`, `fatgrid_price`, `lp_gp_price` columns.\")\n\nelse:\n    st.markdown(\"\"\"\n    <div style=\"text-align:center; padding:40px; background:#111118; border:1.5px dashed rgba(255,255,255,0.1); border-radius:16px; color:#7c7a9a; font-family:'DM Mono',monospace; font-size:13px;\">\n        📂 Upload a CSV file above to see your negotiation targets\n    </div>\n    \"\"\", unsafe_allow_html=True)\n"
+    }
+  },
+  "detection": {
+    "languages": [
+      {
+        "name": "Python",
+        "extension": ".py",
+        "icon": "🐍",
+        "color": "#3776AB",
+        "file_count": 1,
+        "percentage": 100.0,
+        "run_command": "python {file}",
+        "install_command": "pip install -r requirements.txt"
+      }
+    ],
+    "frameworks": [
+      {
+        "name": "Streamlit",
+        "language": "Python",
+        "icon": "📊",
+        "confidence": 100,
+        "run_command": "streamlit run app.py",
+        "setup_steps": [
+          "pip install -r requirements.txt",
+          "streamlit run app.py"
+        ],
+        "matched_rules": 2
+      }
+    ],
+    "databases": [],
+    "project_type": {
+      "type": "Python Project",
+      "icon": "🐍",
+      "description": ""
+    },
+    "entry_points": [],
+    "env_files": {
+      "has_env": false,
+      "has_example": false,
+      "variables": [],
+      "warning": false,
+      "note": false
+    },
+    "docker": {
+      "has_dockerfile": false,
+      "has_compose": false,
+      "details": {}
+    },
+    "readme": null,
+    "has_tests": {
+      "has_tests": false,
+      "test_file_count": 0,
+      "test_files": []
+    },
+    "has_ci_cd": {
+      "has_ci_cd": false,
+      "ci_files": []
+    }
+  },
+  "ai": {
+    "success": true,
+    "provider": "Fallback (No AI)",
+    "analysis": {
+      "summary": "Streamlit based Python Project using Python.",
+      "architecture": "",
+      "what_it_does": [
+        "Analyze code files for detailed features"
+      ],
+      "tech_stack": {
+        "backend": "Python",
+        "frontend": null,
+        "database": null,
+        "caching": null,
+        "other": null
+      },
+      "prerequisites": [
+        "Python"
+      ],
+      "setup_steps": [
+        {
+          "step": 1,
+          "command": "python -m venv venv",
+          "description": "Create virtual environment"
+        },
+        {
+          "step": 2,
+          "command": "source venv/bin/activate",
+          "description": "Activate virtual environment"
+        },
+        {
+          "step": 3,
+          "command": "pip install -r requirements.txt",
+          "description": "Install Python dependencies"
+        }
+      ],
+      "run_commands": [],
+      "environment_notes": "No special environment setup detected",
+      "api_endpoints": [],
+      "warnings": [],
+      "tips": [
+        "Read README.md for project-specific instructions"
+      ],
+      "difficulty_level": "Medium",
+      "estimated_setup_time": "5-15 minutes",
+      "good_for_learning": true,
+      "production_ready": false,
+      "_note": "Basic analysis without AI. Add API keys for detailed analysis."
+    },
+    "error": "No AI provider available. Set GEMINI_API_KEY or GROQ_API_KEY in .env file."
+  },
+  "is_git": true,
+  "input_path": "https://github.com/davidhome7965-stack/fatgrid.git"
+}

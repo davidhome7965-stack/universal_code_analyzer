@@ -1,0 +1,1841 @@
+{
+  "report_id": "fde5517e",
+  "project_name": "AutoMindz-Digital-Labs_e2e38033",
+  "scan": {
+    "base_path": "C:\\Henrik\\Takeout\\webdata\\claude\\universal_code_analyzer\\temp\\AutoMindz-Digital-Labs_e2e38033",
+    "total_files": 128,
+    "total_size": 921901,
+    "total_size_human": "900.3 KB",
+    "files": [
+      {
+        "name": "CODEBASE_ANALYSIS.md",
+        "path": "CODEBASE_ANALYSIS.md",
+        "full_path": "C:\\Henrik\\Takeout\\webdata\\claude\\universal_code_analyzer\\temp\\AutoMindz-Digital-Labs_e2e38033\\CODEBASE_ANALYSIS.md",
+        "extension": ".md",
+        "size": 16948,
+        "size_human": "16.6 KB",
+        "language": "Markdown",
+        "icon": "📝",
+        "is_readable": true
+      },
+      {
+        "name": "docker-compose.yml",
+        "path": "docker-compose.yml",
+        "full_path": "C:\\Henrik\\Takeout\\webdata\\claude\\universal_code_analyzer\\temp\\AutoMindz-Digital-Labs_e2e38033\\docker-compose.yml",
+        "extension": ".yml",
+        "size": 950,
+        "size_human": "950.0 B",
+        "language": "YAML (Config)",
+        "icon": "📄",
+        "is_readable": true,
+        "config_info": {
+          "type": "Docker Compose",
+          "icon": "🐳",
+          "priority": 10
+        }
+      },
+      {
+        "name": "package.json",
+        "path": "package.json",
+        "full_path": "C:\\Henrik\\Takeout\\webdata\\claude\\universal_code_analyzer\\temp\\AutoMindz-Digital-Labs_e2e38033\\package.json",
+        "extension": ".json",
+        "size": 637,
+        "size_human": "637.0 B",
+        "language": "JSON",
+        "icon": "📋",
+        "is_readable": true,
+        "config_info": {
+          "type": "Node.js",
+          "icon": "⚡",
+          "priority": 10
+        }
+      },
+      {
+        "name": "README.md",
+        "path": "README.md",
+        "full_path": "C:\\Henrik\\Takeout\\webdata\\claude\\universal_code_analyzer\\temp\\AutoMindz-Digital-Labs_e2e38033\\README.md",
+        "extension": ".md",
+        "size": 2858,
+        "size_human": "2.8 KB",
+        "language": "Markdown",
+        "icon": "📝",
+        "is_readable": true
+      },
+      {
+        "name": "Dockerfile",
+        "path": "client\\Dockerfile",
+        "full_path": "C:\\Henrik\\Takeout\\webdata\\claude\\universal_code_analyzer\\temp\\AutoMindz-Digital-Labs_e2e38033\\client\\Dockerfile",
+        "extension": "",
+        "size": 275,
+        "size_human": "275.0 B",
+        "language": "Unknown",
+        "icon": "📄",
+        "is_readable": true,
+        "config_info": {
+          "type": "Docker",
+          "icon": "🐳",
+          "priority": 10
+        }
+      },
+      {
+        "name": "eslint.config.js",
+        "path": "client\\eslint.config.js",
+        "full_path": "C:\\Henrik\\Takeout\\webdata\\claude\\universal_code_analyzer\\temp\\AutoMindz-Digital-Labs_e2e38033\\client\\eslint.config.js",
+        "extension": ".js",
+        "size": 787,
+        "size_human": "787.0 B",
+        "language": "JavaScript",
+        "icon": "⚡",
+        "is_readable": true
+      },
+      {
+        "name": "index.html",
+        "path": "client\\index.html",
+        "full_path": "C:\\Henrik\\Takeout\\webdata\\claude\\universal_code_analyzer\\temp\\AutoMindz-Digital-Labs_e2e38033\\client\\index.html",
+        "extension": ".html",
+        "size": 813,
+        "size_human": "813.0 B",
+        "language": "HTML",
+        "icon": "🌐",
+        "is_readable": true
+      },
+      {
+        "name": "nginx.conf",
+        "path": "client\\nginx.conf",
+        "full_path": "C:\\Henrik\\Takeout\\webdata\\claude\\universal_code_analyzer\\temp\\AutoMindz-Digital-Labs_e2e38033\\client\\nginx.conf",
+        "extension": ".conf",
+        "size": 462,
+        "size_human": "462.0 B",
+        "language": "Unknown",
+        "icon": "📄",
+        "is_readable": true
+      },
+      {
+        "name": "package.json",
+        "path": "client\\package.json",
+        "full_path": "C:\\Henrik\\Takeout\\webdata\\claude\\universal_code_analyzer\\temp\\AutoMindz-Digital-Labs_e2e38033\\client\\package.json",
+        "extension": ".json",
+        "size": 1475,
+        "size_human": "1.4 KB",
+        "language": "JSON",
+        "icon": "📋",
+        "is_readable": true,
+        "config_info": {
+          "type": "Node.js",
+          "icon": "⚡",
+          "priority": 10
+        }
+      },
+      {
+        "name": "README.md",
+        "path": "client\\README.md",
+        "full_path": "C:\\Henrik\\Takeout\\webdata\\claude\\universal_code_analyzer\\temp\\AutoMindz-Digital-Labs_e2e38033\\client\\README.md",
+        "extension": ".md",
+        "size": 1173,
+        "size_human": "1.1 KB",
+        "language": "Markdown",
+        "icon": "📝",
+        "is_readable": true
+      },
+      {
+        "name": "vite.config.js",
+        "path": "client\\vite.config.js",
+        "full_path": "C:\\Henrik\\Takeout\\webdata\\claude\\universal_code_analyzer\\temp\\AutoMindz-Digital-Labs_e2e38033\\client\\vite.config.js",
+        "extension": ".js",
+        "size": 383,
+        "size_human": "383.0 B",
+        "language": "JavaScript",
+        "icon": "⚡",
+        "is_readable": true
+      },
+      {
+        "name": "vite.svg",
+        "path": "client\\public\\vite.svg",
+        "full_path": "C:\\Henrik\\Takeout\\webdata\\claude\\universal_code_analyzer\\temp\\AutoMindz-Digital-Labs_e2e38033\\client\\public\\vite.svg",
+        "extension": ".svg",
+        "size": 1497,
+        "size_human": "1.5 KB",
+        "language": "Unknown",
+        "icon": "📄",
+        "is_readable": true
+      },
+      {
+        "name": "App.css",
+        "path": "client\\src\\App.css",
+        "full_path": "C:\\Henrik\\Takeout\\webdata\\claude\\universal_code_analyzer\\temp\\AutoMindz-Digital-Labs_e2e38033\\client\\src\\App.css",
+        "extension": ".css",
+        "size": 648,
+        "size_human": "648.0 B",
+        "language": "CSS",
+        "icon": "🎨",
+        "is_readable": true
+      },
+      {
+        "name": "App.jsx",
+        "path": "client\\src\\App.jsx",
+        "full_path": "C:\\Henrik\\Takeout\\webdata\\claude\\universal_code_analyzer\\temp\\AutoMindz-Digital-Labs_e2e38033\\client\\src\\App.jsx",
+        "extension": ".jsx",
+        "size": 5411,
+        "size_human": "5.3 KB",
+        "language": "JavaScript (React JSX)",
+        "icon": "⚛️",
+        "is_readable": true
+      },
+      {
+        "name": "index.css",
+        "path": "client\\src\\index.css",
+        "full_path": "C:\\Henrik\\Takeout\\webdata\\claude\\universal_code_analyzer\\temp\\AutoMindz-Digital-Labs_e2e38033\\client\\src\\index.css",
+        "extension": ".css",
+        "size": 6935,
+        "size_human": "6.8 KB",
+        "language": "CSS",
+        "icon": "🎨",
+        "is_readable": true
+      },
+      {
+        "name": "main.jsx",
+        "path": "client\\src\\main.jsx",
+        "full_path": "C:\\Henrik\\Takeout\\webdata\\claude\\universal_code_analyzer\\temp\\AutoMindz-Digital-Labs_e2e38033\\client\\src\\main.jsx",
+        "extension": ".jsx",
+        "size": 543,
+        "size_human": "543.0 B",
+        "language": "JavaScript (React JSX)",
+        "icon": "⚛️",
+        "is_readable": true
+      },
+      {
+        "name": "client.js",
+        "path": "client\\src\\api\\client.js",
+        "full_path": "C:\\Henrik\\Takeout\\webdata\\claude\\universal_code_analyzer\\temp\\AutoMindz-Digital-Labs_e2e38033\\client\\src\\api\\client.js",
+        "extension": ".js",
+        "size": 733,
+        "size_human": "733.0 B",
+        "language": "JavaScript",
+        "icon": "⚡",
+        "is_readable": true
+      },
+      {
+        "name": "react.svg",
+        "path": "client\\src\\assets\\react.svg",
+        "full_path": "C:\\Henrik\\Takeout\\webdata\\claude\\universal_code_analyzer\\temp\\AutoMindz-Digital-Labs_e2e38033\\client\\src\\assets\\react.svg",
+        "extension": ".svg",
+        "size": 4126,
+        "size_human": "4.0 KB",
+        "language": "Unknown",
+        "icon": "📄",
+        "is_readable": true
+      },
+      {
+        "name": "ChatBot.jsx",
+        "path": "client\\src\\components\\ChatBot.jsx",
+        "full_path": "C:\\Henrik\\Takeout\\webdata\\claude\\universal_code_analyzer\\temp\\AutoMindz-Digital-Labs_e2e38033\\client\\src\\components\\ChatBot.jsx",
+        "extension": ".jsx",
+        "size": 10166,
+        "size_human": "9.9 KB",
+        "language": "JavaScript (React JSX)",
+        "icon": "⚛️",
+        "is_readable": true
+      },
+      {
+        "name": "OnboardingModal.jsx",
+        "path": "client\\src\\components\\OnboardingModal.jsx",
+        "full_path": "C:\\Henrik\\Takeout\\webdata\\claude\\universal_code_analyzer\\temp\\AutoMindz-Digital-Labs_e2e38033\\client\\src\\components\\OnboardingModal.jsx",
+        "extension": ".jsx",
+        "size": 4717,
+        "size_human": "4.6 KB",
+        "language": "JavaScript (React JSX)",
+        "icon": "⚛️",
+        "is_readable": true
+      },
+      {
+        "name": "AppLayout.jsx",
+        "path": "client\\src\\components\\layout\\AppLayout.jsx",
+        "full_path": "C:\\Henrik\\Takeout\\webdata\\claude\\universal_code_analyzer\\temp\\AutoMindz-Digital-Labs_e2e38033\\client\\src\\components\\layout\\AppLayout.jsx",
+        "extension": ".jsx",
+        "size": 3852,
+        "size_human": "3.8 KB",
+        "language": "JavaScript (React JSX)",
+        "icon": "⚛️",
+        "is_readable": true
+      },
+      {
+        "name": "ProfileDropdown.jsx",
+        "path": "client\\src\\components\\layout\\ProfileDropdown.jsx",
+        "full_path": "C:\\Henrik\\Takeout\\webdata\\claude\\universal_code_analyzer\\temp\\AutoMindz-Digital-Labs_e2e38033\\client\\src\\components\\layout\\ProfileDropdown.jsx",
+        "extension": ".jsx",
+        "size": 6768,
+        "size_human": "6.6 KB",
+        "language": "JavaScript (React JSX)",
+        "icon": "⚛️",
+        "is_readable": true
+      },
+      {
+        "name": "ProtectedRoute.jsx",
+        "path": "client\\src\\components\\layout\\ProtectedRoute.jsx",
+        "full_path": "C:\\Henrik\\Takeout\\webdata\\claude\\universal_code_analyzer\\temp\\AutoMindz-Digital-Labs_e2e38033\\client\\src\\components\\layout\\ProtectedRoute.jsx",
+        "extension": ".jsx",
+        "size": 476,
+        "size_human": "476.0 B",
+        "language": "JavaScript (React JSX)",
+        "icon": "⚛️",
+        "is_readable": true
+      },
+      {
+        "name": "Sidebar.jsx",
+        "path": "client\\src\\components\\layout\\Sidebar.jsx",
+        "full_path": "C:\\Henrik\\Takeout\\webdata\\claude\\universal_code_analyzer\\temp\\AutoMindz-Digital-Labs_e2e38033\\client\\src\\components\\layout\\Sidebar.jsx",
+        "extension": ".jsx",
+        "size": 5836,
+        "size_human": "5.7 KB",
+        "language": "JavaScript (React JSX)",
+        "icon": "⚛️",
+        "is_readable": true
+      },
+      {
+        "name": "AuthContext.jsx",
+        "path": "client\\src\\context\\AuthContext.jsx",
+        "full_path": "C:\\Henrik\\Takeout\\webdata\\claude\\universal_code_analyzer\\temp\\AutoMindz-Digital-Labs_e2e38033\\client\\src\\context\\AuthContext.jsx",
+        "extension": ".jsx",
+        "size": 1932,
+        "size_human": "1.9 KB",
+        "language": "JavaScript (React JSX)",
+        "icon": "⚛️",
+        "is_readable": true
+      },
+      {
+        "name": "ThemeContext.jsx",
+        "path": "client\\src\\context\\ThemeContext.jsx",
+        "full_path": "C:\\Henrik\\Takeout\\webdata\\claude\\universal_code_analyzer\\temp\\AutoMindz-Digital-Labs_e2e38033\\client\\src\\context\\ThemeContext.jsx",
+        "extension": ".jsx",
+        "size": 819,
+        "size_human": "819.0 B",
+        "language": "JavaScript (React JSX)",
+        "icon": "⚛️",
+        "is_readable": true
+      },
+      {
+        "name": "Accounts.jsx",
+        "path": "client\\src\\pages\\Accounts.jsx",
+        "full_path": "C:\\Henrik\\Takeout\\webdata\\claude\\universal_code_analyzer\\temp\\AutoMindz-Digital-Labs_e2e38033\\client\\src\\pages\\Accounts.jsx",
+        "extension": ".jsx",
+        "size": 10969,
+        "size_human": "10.7 KB",
+        "language": "JavaScript (React JSX)",
+        "icon": "⚛️",
+        "is_readable": true
+      },
+      {
+        "name": "ActivityPage.jsx",
+        "path": "client\\src\\pages\\ActivityPage.jsx",
+        "full_path": "C:\\Henrik\\Takeout\\webdata\\claude\\universal_code_analyzer\\temp\\AutoMindz-Digital-Labs_e2e38033\\client\\src\\pages\\ActivityPage.jsx",
+        "extension": ".jsx",
+        "size": 11603,
+        "size_human": "11.3 KB",
+        "language": "JavaScript (React JSX)",
+        "icon": "⚛️",
+        "is_readable": true
+      },
+      {
+        "name": "Admin.jsx",
+        "path": "client\\src\\pages\\Admin.jsx",
+        "full_path": "C:\\Henrik\\Takeout\\webdata\\claude\\universal_code_analyzer\\temp\\AutoMindz-Digital-Labs_e2e38033\\client\\src\\pages\\Admin.jsx",
+        "extension": ".jsx",
+        "size": 7411,
+        "size_human": "7.2 KB",
+        "language": "JavaScript (React JSX)",
+        "icon": "⚛️",
+        "is_readable": true
+      },
+      {
+        "name": "Analytics.jsx",
+        "path": "client\\src\\pages\\Analytics.jsx",
+        "full_path": "C:\\Henrik\\Takeout\\webdata\\claude\\universal_code_analyzer\\temp\\AutoMindz-Digital-Labs_e2e38033\\client\\src\\pages\\Analytics.jsx",
+        "extension": ".jsx",
+        "size": 54816,
+        "size_human": "53.5 KB",
+        "language": "JavaScript (React JSX)",
+        "icon": "⚛️",
+        "is_readable": true
+      },
+      {
+        "name": "Billing.jsx",
+        "path": "client\\src\\pages\\Billing.jsx",
+        "full_path": "C:\\Henrik\\Takeout\\webdata\\claude\\universal_code_analyzer\\temp\\AutoMindz-Digital-Labs_e2e38033\\client\\src\\pages\\Billing.jsx",
+        "extension": ".jsx",
+        "size": 15121,
+        "size_human": "14.8 KB",
+        "language": "JavaScript (React JSX)",
+        "icon": "⚛️",
+        "is_readable": true
+      },
+      {
+        "name": "CampaignDetail.jsx",
+        "path": "client\\src\\pages\\CampaignDetail.jsx",
+        "full_path": "C:\\Henrik\\Takeout\\webdata\\claude\\universal_code_analyzer\\temp\\AutoMindz-Digital-Labs_e2e38033\\client\\src\\pages\\CampaignDetail.jsx",
+        "extension": ".jsx",
+        "size": 72109,
+        "size_human": "70.4 KB",
+        "language": "JavaScript (React JSX)",
+        "icon": "⚛️",
+        "is_readable": true
+      },
+      {
+        "name": "Campaigns.jsx",
+        "path": "client\\src\\pages\\Campaigns.jsx",
+        "full_path": "C:\\Henrik\\Takeout\\webdata\\claude\\universal_code_analyzer\\temp\\AutoMindz-Digital-Labs_e2e38033\\client\\src\\pages\\Campaigns.jsx",
+        "extension": ".jsx",
+        "size": 17953,
+        "size_human": "17.5 KB",
+        "language": "JavaScript (React JSX)",
+        "icon": "⚛️",
+        "is_readable": true
+      },
+      {
+        "name": "Compose.jsx",
+        "path": "client\\src\\pages\\Compose.jsx",
+        "full_path": "C:\\Henrik\\Takeout\\webdata\\claude\\universal_code_analyzer\\temp\\AutoMindz-Digital-Labs_e2e38033\\client\\src\\pages\\Compose.jsx",
+        "extension": ".jsx",
+        "size": 16356,
+        "size_human": "16.0 KB",
+        "language": "JavaScript (React JSX)",
+        "icon": "⚛️",
+        "is_readable": true
+      },
+      {
+        "name": "ContactDetail.jsx",
+        "path": "client\\src\\pages\\ContactDetail.jsx",
+        "full_path": "C:\\Henrik\\Takeout\\webdata\\claude\\universal_code_analyzer\\temp\\AutoMindz-Digital-Labs_e2e38033\\client\\src\\pages\\ContactDetail.jsx",
+        "extension": ".jsx",
+        "size": 23138,
+        "size_human": "22.6 KB",
+        "language": "JavaScript (React JSX)",
+        "icon": "⚛️",
+        "is_readable": true
+      },
+      {
+        "name": "Contacts.jsx",
+        "path": "client\\src\\pages\\Contacts.jsx",
+        "full_path": "C:\\Henrik\\Takeout\\webdata\\claude\\universal_code_analyzer\\temp\\AutoMindz-Digital-Labs_e2e38033\\client\\src\\pages\\Contacts.jsx",
+        "extension": ".jsx",
+        "size": 14202,
+        "size_human": "13.9 KB",
+        "language": "JavaScript (React JSX)",
+        "icon": "⚛️",
+        "is_readable": true
+      },
+      {
+        "name": "Dashboard.jsx",
+        "path": "client\\src\\pages\\Dashboard.jsx",
+        "full_path": "C:\\Henrik\\Takeout\\webdata\\claude\\universal_code_analyzer\\temp\\AutoMindz-Digital-Labs_e2e38033\\client\\src\\pages\\Dashboard.jsx",
+        "extension": ".jsx",
+        "size": 12054,
+        "size_human": "11.8 KB",
+        "language": "JavaScript (React JSX)",
+        "icon": "⚛️",
+        "is_readable": true
+      },
+      {
+        "name": "EmailFinder.jsx",
+        "path": "client\\src\\pages\\EmailFinder.jsx",
+        "full_path": "C:\\Henrik\\Takeout\\webdata\\claude\\universal_code_analyzer\\temp\\AutoMindz-Digital-Labs_e2e38033\\client\\src\\pages\\EmailFinder.jsx",
+        "extension": ".jsx",
+        "size": 18046,
+        "size_human": "17.6 KB",
+        "language": "JavaScript (React JSX)",
+        "icon": "⚛️",
+        "is_readable": true
+      },
+      {
+        "name": "ForgotPassword.jsx",
+        "path": "client\\src\\pages\\ForgotPassword.jsx",
+        "full_path": "C:\\Henrik\\Takeout\\webdata\\claude\\universal_code_analyzer\\temp\\AutoMindz-Digital-Labs_e2e38033\\client\\src\\pages\\ForgotPassword.jsx",
+        "extension": ".jsx",
+        "size": 4148,
+        "size_human": "4.1 KB",
+        "language": "JavaScript (React JSX)",
+        "icon": "⚛️",
+        "is_readable": true
+      },
+      {
+        "name": "GoogleAuthSuccess.jsx",
+        "path": "client\\src\\pages\\GoogleAuthSuccess.jsx",
+        "full_path": "C:\\Henrik\\Takeout\\webdata\\claude\\universal_code_analyzer\\temp\\AutoMindz-Digital-Labs_e2e38033\\client\\src\\pages\\GoogleAuthSuccess.jsx",
+        "extension": ".jsx",
+        "size": 2374,
+        "size_human": "2.3 KB",
+        "language": "JavaScript (React JSX)",
+        "icon": "⚛️",
+        "is_readable": true
+      },
+      {
+        "name": "InboxPage.jsx",
+        "path": "client\\src\\pages\\InboxPage.jsx",
+        "full_path": "C:\\Henrik\\Takeout\\webdata\\claude\\universal_code_analyzer\\temp\\AutoMindz-Digital-Labs_e2e38033\\client\\src\\pages\\InboxPage.jsx",
+        "extension": ".jsx",
+        "size": 25329,
+        "size_human": "24.7 KB",
+        "language": "JavaScript (React JSX)",
+        "icon": "⚛️",
+        "is_readable": true
+      },
+      {
+        "name": "Landing.jsx",
+        "path": "client\\src\\pages\\Landing.jsx",
+        "full_path": "C:\\Henrik\\Takeout\\webdata\\claude\\universal_code_analyzer\\temp\\AutoMindz-Digital-Labs_e2e38033\\client\\src\\pages\\Landing.jsx",
+        "extension": ".jsx",
+        "size": 16699,
+        "size_human": "16.3 KB",
+        "language": "JavaScript (React JSX)",
+        "icon": "⚛️",
+        "is_readable": true
+      },
+      {
+        "name": "Links.jsx",
+        "path": "client\\src\\pages\\Links.jsx",
+        "full_path": "C:\\Henrik\\Takeout\\webdata\\claude\\universal_code_analyzer\\temp\\AutoMindz-Digital-Labs_e2e38033\\client\\src\\pages\\Links.jsx",
+        "extension": ".jsx",
+        "size": 14919,
+        "size_human": "14.6 KB",
+        "language": "JavaScript (React JSX)",
+        "icon": "⚛️",
+        "is_readable": true
+      },
+      {
+        "name": "Login.jsx",
+        "path": "client\\src\\pages\\Login.jsx",
+        "full_path": "C:\\Henrik\\Takeout\\webdata\\claude\\universal_code_analyzer\\temp\\AutoMindz-Digital-Labs_e2e38033\\client\\src\\pages\\Login.jsx",
+        "extension": ".jsx",
+        "size": 9581,
+        "size_human": "9.4 KB",
+        "language": "JavaScript (React JSX)",
+        "icon": "⚛️",
+        "is_readable": true
+      },
+      {
+        "name": "PrivacyPolicy.jsx",
+        "path": "client\\src\\pages\\PrivacyPolicy.jsx",
+        "full_path": "C:\\Henrik\\Takeout\\webdata\\claude\\universal_code_analyzer\\temp\\AutoMindz-Digital-Labs_e2e38033\\client\\src\\pages\\PrivacyPolicy.jsx",
+        "extension": ".jsx",
+        "size": 21554,
+        "size_human": "21.0 KB",
+        "language": "JavaScript (React JSX)",
+        "icon": "⚛️",
+        "is_readable": true
+      },
+      {
+        "name": "Register.jsx",
+        "path": "client\\src\\pages\\Register.jsx",
+        "full_path": "C:\\Henrik\\Takeout\\webdata\\claude\\universal_code_analyzer\\temp\\AutoMindz-Digital-Labs_e2e38033\\client\\src\\pages\\Register.jsx",
+        "extension": ".jsx",
+        "size": 7723,
+        "size_human": "7.5 KB",
+        "language": "JavaScript (React JSX)",
+        "icon": "⚛️",
+        "is_readable": true
+      },
+      {
+        "name": "ResetPassword.jsx",
+        "path": "client\\src\\pages\\ResetPassword.jsx",
+        "full_path": "C:\\Henrik\\Takeout\\webdata\\claude\\universal_code_analyzer\\temp\\AutoMindz-Digital-Labs_e2e38033\\client\\src\\pages\\ResetPassword.jsx",
+        "extension": ".jsx",
+        "size": 4045,
+        "size_human": "4.0 KB",
+        "language": "JavaScript (React JSX)",
+        "icon": "⚛️",
+        "is_readable": true
+      },
+      {
+        "name": "SeoTools.jsx",
+        "path": "client\\src\\pages\\SeoTools.jsx",
+        "full_path": "C:\\Henrik\\Takeout\\webdata\\claude\\universal_code_analyzer\\temp\\AutoMindz-Digital-Labs_e2e38033\\client\\src\\pages\\SeoTools.jsx",
+        "extension": ".jsx",
+        "size": 27696,
+        "size_human": "27.0 KB",
+        "language": "JavaScript (React JSX)",
+        "icon": "⚛️",
+        "is_readable": true
+      },
+      {
+        "name": "Sequences.jsx",
+        "path": "client\\src\\pages\\Sequences.jsx",
+        "full_path": "C:\\Henrik\\Takeout\\webdata\\claude\\universal_code_analyzer\\temp\\AutoMindz-Digital-Labs_e2e38033\\client\\src\\pages\\Sequences.jsx",
+        "extension": ".jsx",
+        "size": 13956,
+        "size_human": "13.6 KB",
+        "language": "JavaScript (React JSX)",
+        "icon": "⚛️",
+        "is_readable": true
+      },
+      {
+        "name": "Settings.jsx",
+        "path": "client\\src\\pages\\Settings.jsx",
+        "full_path": "C:\\Henrik\\Takeout\\webdata\\claude\\universal_code_analyzer\\temp\\AutoMindz-Digital-Labs_e2e38033\\client\\src\\pages\\Settings.jsx",
+        "extension": ".jsx",
+        "size": 7087,
+        "size_human": "6.9 KB",
+        "language": "JavaScript (React JSX)",
+        "icon": "⚛️",
+        "is_readable": true
+      },
+      {
+        "name": "SmartLists.jsx",
+        "path": "client\\src\\pages\\SmartLists.jsx",
+        "full_path": "C:\\Henrik\\Takeout\\webdata\\claude\\universal_code_analyzer\\temp\\AutoMindz-Digital-Labs_e2e38033\\client\\src\\pages\\SmartLists.jsx",
+        "extension": ".jsx",
+        "size": 14604,
+        "size_human": "14.3 KB",
+        "language": "JavaScript (React JSX)",
+        "icon": "⚛️",
+        "is_readable": true
+      },
+      {
+        "name": "TasksPage.jsx",
+        "path": "client\\src\\pages\\TasksPage.jsx",
+        "full_path": "C:\\Henrik\\Takeout\\webdata\\claude\\universal_code_analyzer\\temp\\AutoMindz-Digital-Labs_e2e38033\\client\\src\\pages\\TasksPage.jsx",
+        "extension": ".jsx",
+        "size": 18886,
+        "size_human": "18.4 KB",
+        "language": "JavaScript (React JSX)",
+        "icon": "⚛️",
+        "is_readable": true
+      },
+      {
+        "name": "TeamPage.jsx",
+        "path": "client\\src\\pages\\TeamPage.jsx",
+        "full_path": "C:\\Henrik\\Takeout\\webdata\\claude\\universal_code_analyzer\\temp\\AutoMindz-Digital-Labs_e2e38033\\client\\src\\pages\\TeamPage.jsx",
+        "extension": ".jsx",
+        "size": 19886,
+        "size_human": "19.4 KB",
+        "language": "JavaScript (React JSX)",
+        "icon": "⚛️",
+        "is_readable": true
+      },
+      {
+        "name": "TeamReports.jsx",
+        "path": "client\\src\\pages\\TeamReports.jsx",
+        "full_path": "C:\\Henrik\\Takeout\\webdata\\claude\\universal_code_analyzer\\temp\\AutoMindz-Digital-Labs_e2e38033\\client\\src\\pages\\TeamReports.jsx",
+        "extension": ".jsx",
+        "size": 7161,
+        "size_human": "7.0 KB",
+        "language": "JavaScript (React JSX)",
+        "icon": "⚛️",
+        "is_readable": true
+      },
+      {
+        "name": "Templates.jsx",
+        "path": "client\\src\\pages\\Templates.jsx",
+        "full_path": "C:\\Henrik\\Takeout\\webdata\\claude\\universal_code_analyzer\\temp\\AutoMindz-Digital-Labs_e2e38033\\client\\src\\pages\\Templates.jsx",
+        "extension": ".jsx",
+        "size": 19299,
+        "size_human": "18.8 KB",
+        "language": "JavaScript (React JSX)",
+        "icon": "⚛️",
+        "is_readable": true
+      },
+      {
+        "name": "Terms.jsx",
+        "path": "client\\src\\pages\\Terms.jsx",
+        "full_path": "C:\\Henrik\\Takeout\\webdata\\claude\\universal_code_analyzer\\temp\\AutoMindz-Digital-Labs_e2e38033\\client\\src\\pages\\Terms.jsx",
+        "extension": ".jsx",
+        "size": 25215,
+        "size_human": "24.6 KB",
+        "language": "JavaScript (React JSX)",
+        "icon": "⚛️",
+        "is_readable": true
+      },
+      {
+        "name": "Tools.jsx",
+        "path": "client\\src\\pages\\Tools.jsx",
+        "full_path": "C:\\Henrik\\Takeout\\webdata\\claude\\universal_code_analyzer\\temp\\AutoMindz-Digital-Labs_e2e38033\\client\\src\\pages\\Tools.jsx",
+        "extension": ".jsx",
+        "size": 2141,
+        "size_human": "2.1 KB",
+        "language": "JavaScript (React JSX)",
+        "icon": "⚛️",
+        "is_readable": true
+      },
+      {
+        "name": "VerifyEmail.jsx",
+        "path": "client\\src\\pages\\VerifyEmail.jsx",
+        "full_path": "C:\\Henrik\\Takeout\\webdata\\claude\\universal_code_analyzer\\temp\\AutoMindz-Digital-Labs_e2e38033\\client\\src\\pages\\VerifyEmail.jsx",
+        "extension": ".jsx",
+        "size": 3300,
+        "size_human": "3.2 KB",
+        "language": "JavaScript (React JSX)",
+        "icon": "⚛️",
+        "is_readable": true
+      },
+      {
+        "name": "Dockerfile",
+        "path": "server\\Dockerfile",
+        "full_path": "C:\\Henrik\\Takeout\\webdata\\claude\\universal_code_analyzer\\temp\\AutoMindz-Digital-Labs_e2e38033\\server\\Dockerfile",
+        "extension": "",
+        "size": 166,
+        "size_human": "166.0 B",
+        "language": "Unknown",
+        "icon": "📄",
+        "is_readable": true,
+        "config_info": {
+          "type": "Docker",
+          "icon": "🐳",
+          "priority": 10
+        }
+      },
+      {
+        "name": "package.json",
+        "path": "server\\package.json",
+        "full_path": "C:\\Henrik\\Takeout\\webdata\\claude\\universal_code_analyzer\\temp\\AutoMindz-Digital-Labs_e2e38033\\server\\package.json",
+        "extension": ".json",
+        "size": 1093,
+        "size_human": "1.1 KB",
+        "language": "JSON",
+        "icon": "📋",
+        "is_readable": true,
+        "config_info": {
+          "type": "Node.js",
+          "icon": "⚡",
+          "priority": 10
+        }
+      },
+      {
+        "name": "checkErrors.js",
+        "path": "server\\scripts\\checkErrors.js",
+        "full_path": "C:\\Henrik\\Takeout\\webdata\\claude\\universal_code_analyzer\\temp\\AutoMindz-Digital-Labs_e2e38033\\server\\scripts\\checkErrors.js",
+        "extension": ".js",
+        "size": 839,
+        "size_human": "839.0 B",
+        "language": "JavaScript",
+        "icon": "⚡",
+        "is_readable": true
+      },
+      {
+        "name": "makeAdmin.js",
+        "path": "server\\scripts\\makeAdmin.js",
+        "full_path": "C:\\Henrik\\Takeout\\webdata\\claude\\universal_code_analyzer\\temp\\AutoMindz-Digital-Labs_e2e38033\\server\\scripts\\makeAdmin.js",
+        "extension": ".js",
+        "size": 978,
+        "size_human": "978.0 B",
+        "language": "JavaScript",
+        "icon": "⚡",
+        "is_readable": true
+      },
+      {
+        "name": "seedContacts.js",
+        "path": "server\\scripts\\seedContacts.js",
+        "full_path": "C:\\Henrik\\Takeout\\webdata\\claude\\universal_code_analyzer\\temp\\AutoMindz-Digital-Labs_e2e38033\\server\\scripts\\seedContacts.js",
+        "extension": ".js",
+        "size": 2916,
+        "size_human": "2.8 KB",
+        "language": "JavaScript",
+        "icon": "⚡",
+        "is_readable": true
+      },
+      {
+        "name": "index.js",
+        "path": "server\\src\\index.js",
+        "full_path": "C:\\Henrik\\Takeout\\webdata\\claude\\universal_code_analyzer\\temp\\AutoMindz-Digital-Labs_e2e38033\\server\\src\\index.js",
+        "extension": ".js",
+        "size": 10196,
+        "size_human": "10.0 KB",
+        "language": "JavaScript",
+        "icon": "⚡",
+        "is_readable": true
+      },
+      {
+        "name": "db.js",
+        "path": "server\\src\\config\\db.js",
+        "full_path": "C:\\Henrik\\Takeout\\webdata\\claude\\universal_code_analyzer\\temp\\AutoMindz-Digital-Labs_e2e38033\\server\\src\\config\\db.js",
+        "extension": ".js",
+        "size": 1633,
+        "size_human": "1.6 KB",
+        "language": "JavaScript",
+        "icon": "⚡",
+        "is_readable": true
+      },
+      {
+        "name": "env.js",
+        "path": "server\\src\\config\\env.js",
+        "full_path": "C:\\Henrik\\Takeout\\webdata\\claude\\universal_code_analyzer\\temp\\AutoMindz-Digital-Labs_e2e38033\\server\\src\\config\\env.js",
+        "extension": ".js",
+        "size": 2055,
+        "size_human": "2.0 KB",
+        "language": "JavaScript",
+        "icon": "⚡",
+        "is_readable": true
+      },
+      {
+        "name": "redis.js",
+        "path": "server\\src\\config\\redis.js",
+        "full_path": "C:\\Henrik\\Takeout\\webdata\\claude\\universal_code_analyzer\\temp\\AutoMindz-Digital-Labs_e2e38033\\server\\src\\config\\redis.js",
+        "extension": ".js",
+        "size": 1246,
+        "size_human": "1.2 KB",
+        "language": "JavaScript",
+        "icon": "⚡",
+        "is_readable": true
+      },
+      {
+        "name": "aiRateLimit.js",
+        "path": "server\\src\\middleware\\aiRateLimit.js",
+        "full_path": "C:\\Henrik\\Takeout\\webdata\\claude\\universal_code_analyzer\\temp\\AutoMindz-Digital-Labs_e2e38033\\server\\src\\middleware\\aiRateLimit.js",
+        "extension": ".js",
+        "size": 3007,
+        "size_human": "2.9 KB",
+        "language": "JavaScript",
+        "icon": "⚡",
+        "is_readable": true
+      },
+      {
+        "name": "auth.js",
+        "path": "server\\src\\middleware\\auth.js",
+        "full_path": "C:\\Henrik\\Takeout\\webdata\\claude\\universal_code_analyzer\\temp\\AutoMindz-Digital-Labs_e2e38033\\server\\src\\middleware\\auth.js",
+        "extension": ".js",
+        "size": 606,
+        "size_human": "606.0 B",
+        "language": "JavaScript",
+        "icon": "⚡",
+        "is_readable": true
+      },
+      {
+        "name": "authorize.js",
+        "path": "server\\src\\middleware\\authorize.js",
+        "full_path": "C:\\Henrik\\Takeout\\webdata\\claude\\universal_code_analyzer\\temp\\AutoMindz-Digital-Labs_e2e38033\\server\\src\\middleware\\authorize.js",
+        "extension": ".js",
+        "size": 670,
+        "size_human": "670.0 B",
+        "language": "JavaScript",
+        "icon": "⚡",
+        "is_readable": true
+      },
+      {
+        "name": "planLimits.js",
+        "path": "server\\src\\middleware\\planLimits.js",
+        "full_path": "C:\\Henrik\\Takeout\\webdata\\claude\\universal_code_analyzer\\temp\\AutoMindz-Digital-Labs_e2e38033\\server\\src\\middleware\\planLimits.js",
+        "extension": ".js",
+        "size": 1599,
+        "size_human": "1.6 KB",
+        "language": "JavaScript",
+        "icon": "⚡",
+        "is_readable": true
+      },
+      {
+        "name": "rateLimit.js",
+        "path": "server\\src\\middleware\\rateLimit.js",
+        "full_path": "C:\\Henrik\\Takeout\\webdata\\claude\\universal_code_analyzer\\temp\\AutoMindz-Digital-Labs_e2e38033\\server\\src\\middleware\\rateLimit.js",
+        "extension": ".js",
+        "size": 486,
+        "size_human": "486.0 B",
+        "language": "JavaScript",
+        "icon": "⚡",
+        "is_readable": true
+      },
+      {
+        "name": "Activity.js",
+        "path": "server\\src\\models\\Activity.js",
+        "full_path": "C:\\Henrik\\Takeout\\webdata\\claude\\universal_code_analyzer\\temp\\AutoMindz-Digital-Labs_e2e38033\\server\\src\\models\\Activity.js",
+        "extension": ".js",
+        "size": 1626,
+        "size_human": "1.6 KB",
+        "language": "JavaScript",
+        "icon": "⚡",
+        "is_readable": true
+      },
+      {
+        "name": "AuditLog.js",
+        "path": "server\\src\\models\\AuditLog.js",
+        "full_path": "C:\\Henrik\\Takeout\\webdata\\claude\\universal_code_analyzer\\temp\\AutoMindz-Digital-Labs_e2e38033\\server\\src\\models\\AuditLog.js",
+        "extension": ".js",
+        "size": 583,
+        "size_human": "583.0 B",
+        "language": "JavaScript",
+        "icon": "⚡",
+        "is_readable": true
+      },
+      {
+        "name": "Campaign.js",
+        "path": "server\\src\\models\\Campaign.js",
+        "full_path": "C:\\Henrik\\Takeout\\webdata\\claude\\universal_code_analyzer\\temp\\AutoMindz-Digital-Labs_e2e38033\\server\\src\\models\\Campaign.js",
+        "extension": ".js",
+        "size": 3914,
+        "size_human": "3.8 KB",
+        "language": "JavaScript",
+        "icon": "⚡",
+        "is_readable": true
+      },
+      {
+        "name": "Contact.js",
+        "path": "server\\src\\models\\Contact.js",
+        "full_path": "C:\\Henrik\\Takeout\\webdata\\claude\\universal_code_analyzer\\temp\\AutoMindz-Digital-Labs_e2e38033\\server\\src\\models\\Contact.js",
+        "extension": ".js",
+        "size": 1954,
+        "size_human": "1.9 KB",
+        "language": "JavaScript",
+        "icon": "⚡",
+        "is_readable": true
+      },
+      {
+        "name": "EmailLog.js",
+        "path": "server\\src\\models\\EmailLog.js",
+        "full_path": "C:\\Henrik\\Takeout\\webdata\\claude\\universal_code_analyzer\\temp\\AutoMindz-Digital-Labs_e2e38033\\server\\src\\models\\EmailLog.js",
+        "extension": ".js",
+        "size": 1191,
+        "size_human": "1.2 KB",
+        "language": "JavaScript",
+        "icon": "⚡",
+        "is_readable": true
+      },
+      {
+        "name": "GmailAccount.js",
+        "path": "server\\src\\models\\GmailAccount.js",
+        "full_path": "C:\\Henrik\\Takeout\\webdata\\claude\\universal_code_analyzer\\temp\\AutoMindz-Digital-Labs_e2e38033\\server\\src\\models\\GmailAccount.js",
+        "extension": ".js",
+        "size": 2618,
+        "size_human": "2.6 KB",
+        "language": "JavaScript",
+        "icon": "⚡",
+        "is_readable": true
+      },
+      {
+        "name": "InboxMessage.js",
+        "path": "server\\src\\models\\InboxMessage.js",
+        "full_path": "C:\\Henrik\\Takeout\\webdata\\claude\\universal_code_analyzer\\temp\\AutoMindz-Digital-Labs_e2e38033\\server\\src\\models\\InboxMessage.js",
+        "extension": ".js",
+        "size": 1743,
+        "size_human": "1.7 KB",
+        "language": "JavaScript",
+        "icon": "⚡",
+        "is_readable": true
+      },
+      {
+        "name": "Link.js",
+        "path": "server\\src\\models\\Link.js",
+        "full_path": "C:\\Henrik\\Takeout\\webdata\\claude\\universal_code_analyzer\\temp\\AutoMindz-Digital-Labs_e2e38033\\server\\src\\models\\Link.js",
+        "extension": ".js",
+        "size": 1302,
+        "size_human": "1.3 KB",
+        "language": "JavaScript",
+        "icon": "⚡",
+        "is_readable": true
+      },
+      {
+        "name": "Note.js",
+        "path": "server\\src\\models\\Note.js",
+        "full_path": "C:\\Henrik\\Takeout\\webdata\\claude\\universal_code_analyzer\\temp\\AutoMindz-Digital-Labs_e2e38033\\server\\src\\models\\Note.js",
+        "extension": ".js",
+        "size": 902,
+        "size_human": "902.0 B",
+        "language": "JavaScript",
+        "icon": "⚡",
+        "is_readable": true
+      },
+      {
+        "name": "Sequence.js",
+        "path": "server\\src\\models\\Sequence.js",
+        "full_path": "C:\\Henrik\\Takeout\\webdata\\claude\\universal_code_analyzer\\temp\\AutoMindz-Digital-Labs_e2e38033\\server\\src\\models\\Sequence.js",
+        "extension": ".js",
+        "size": 841,
+        "size_human": "841.0 B",
+        "language": "JavaScript",
+        "icon": "⚡",
+        "is_readable": true
+      },
+      {
+        "name": "SmartList.js",
+        "path": "server\\src\\models\\SmartList.js",
+        "full_path": "C:\\Henrik\\Takeout\\webdata\\claude\\universal_code_analyzer\\temp\\AutoMindz-Digital-Labs_e2e38033\\server\\src\\models\\SmartList.js",
+        "extension": ".js",
+        "size": 1485,
+        "size_human": "1.5 KB",
+        "language": "JavaScript",
+        "icon": "⚡",
+        "is_readable": true
+      },
+      {
+        "name": "Suppression.js",
+        "path": "server\\src\\models\\Suppression.js",
+        "full_path": "C:\\Henrik\\Takeout\\webdata\\claude\\universal_code_analyzer\\temp\\AutoMindz-Digital-Labs_e2e38033\\server\\src\\models\\Suppression.js",
+        "extension": ".js",
+        "size": 646,
+        "size_human": "646.0 B",
+        "language": "JavaScript",
+        "icon": "⚡",
+        "is_readable": true
+      },
+      {
+        "name": "Task.js",
+        "path": "server\\src\\models\\Task.js",
+        "full_path": "C:\\Henrik\\Takeout\\webdata\\claude\\universal_code_analyzer\\temp\\AutoMindz-Digital-Labs_e2e38033\\server\\src\\models\\Task.js",
+        "extension": ".js",
+        "size": 1548,
+        "size_human": "1.5 KB",
+        "language": "JavaScript",
+        "icon": "⚡",
+        "is_readable": true
+      },
+      {
+        "name": "Team.js",
+        "path": "server\\src\\models\\Team.js",
+        "full_path": "C:\\Henrik\\Takeout\\webdata\\claude\\universal_code_analyzer\\temp\\AutoMindz-Digital-Labs_e2e38033\\server\\src\\models\\Team.js",
+        "extension": ".js",
+        "size": 1419,
+        "size_human": "1.4 KB",
+        "language": "JavaScript",
+        "icon": "⚡",
+        "is_readable": true
+      },
+      {
+        "name": "Template.js",
+        "path": "server\\src\\models\\Template.js",
+        "full_path": "C:\\Henrik\\Takeout\\webdata\\claude\\universal_code_analyzer\\temp\\AutoMindz-Digital-Labs_e2e38033\\server\\src\\models\\Template.js",
+        "extension": ".js",
+        "size": 738,
+        "size_human": "738.0 B",
+        "language": "JavaScript",
+        "icon": "⚡",
+        "is_readable": true
+      },
+      {
+        "name": "TrackingEvent.js",
+        "path": "server\\src\\models\\TrackingEvent.js",
+        "full_path": "C:\\Henrik\\Takeout\\webdata\\claude\\universal_code_analyzer\\temp\\AutoMindz-Digital-Labs_e2e38033\\server\\src\\models\\TrackingEvent.js",
+        "extension": ".js",
+        "size": 626,
+        "size_human": "626.0 B",
+        "language": "JavaScript",
+        "icon": "⚡",
+        "is_readable": true
+      },
+      {
+        "name": "User.js",
+        "path": "server\\src\\models\\User.js",
+        "full_path": "C:\\Henrik\\Takeout\\webdata\\claude\\universal_code_analyzer\\temp\\AutoMindz-Digital-Labs_e2e38033\\server\\src\\models\\User.js",
+        "extension": ".js",
+        "size": 2079,
+        "size_human": "2.0 KB",
+        "language": "JavaScript",
+        "icon": "⚡",
+        "is_readable": true
+      },
+      {
+        "name": "accounts.js",
+        "path": "server\\src\\routes\\accounts.js",
+        "full_path": "C:\\Henrik\\Takeout\\webdata\\claude\\universal_code_analyzer\\temp\\AutoMindz-Digital-Labs_e2e38033\\server\\src\\routes\\accounts.js",
+        "extension": ".js",
+        "size": 6627,
+        "size_human": "6.5 KB",
+        "language": "JavaScript",
+        "icon": "⚡",
+        "is_readable": true
+      },
+      {
+        "name": "activity.js",
+        "path": "server\\src\\routes\\activity.js",
+        "full_path": "C:\\Henrik\\Takeout\\webdata\\claude\\universal_code_analyzer\\temp\\AutoMindz-Digital-Labs_e2e38033\\server\\src\\routes\\activity.js",
+        "extension": ".js",
+        "size": 2346,
+        "size_human": "2.3 KB",
+        "language": "JavaScript",
+        "icon": "⚡",
+        "is_readable": true
+      },
+      {
+        "name": "admin.js",
+        "path": "server\\src\\routes\\admin.js",
+        "full_path": "C:\\Henrik\\Takeout\\webdata\\claude\\universal_code_analyzer\\temp\\AutoMindz-Digital-Labs_e2e38033\\server\\src\\routes\\admin.js",
+        "extension": ".js",
+        "size": 1951,
+        "size_human": "1.9 KB",
+        "language": "JavaScript",
+        "icon": "⚡",
+        "is_readable": true
+      },
+      {
+        "name": "ai.js",
+        "path": "server\\src\\routes\\ai.js",
+        "full_path": "C:\\Henrik\\Takeout\\webdata\\claude\\universal_code_analyzer\\temp\\AutoMindz-Digital-Labs_e2e38033\\server\\src\\routes\\ai.js",
+        "extension": ".js",
+        "size": 1555,
+        "size_human": "1.5 KB",
+        "language": "JavaScript",
+        "icon": "⚡",
+        "is_readable": true
+      },
+      {
+        "name": "analytics.js",
+        "path": "server\\src\\routes\\analytics.js",
+        "full_path": "C:\\Henrik\\Takeout\\webdata\\claude\\universal_code_analyzer\\temp\\AutoMindz-Digital-Labs_e2e38033\\server\\src\\routes\\analytics.js",
+        "extension": ".js",
+        "size": 17037,
+        "size_human": "16.6 KB",
+        "language": "JavaScript",
+        "icon": "⚡",
+        "is_readable": true
+      },
+      {
+        "name": "auth.js",
+        "path": "server\\src\\routes\\auth.js",
+        "full_path": "C:\\Henrik\\Takeout\\webdata\\claude\\universal_code_analyzer\\temp\\AutoMindz-Digital-Labs_e2e38033\\server\\src\\routes\\auth.js",
+        "extension": ".js",
+        "size": 12299,
+        "size_human": "12.0 KB",
+        "language": "JavaScript",
+        "icon": "⚡",
+        "is_readable": true
+      },
+      {
+        "name": "billing.js",
+        "path": "server\\src\\routes\\billing.js",
+        "full_path": "C:\\Henrik\\Takeout\\webdata\\claude\\universal_code_analyzer\\temp\\AutoMindz-Digital-Labs_e2e38033\\server\\src\\routes\\billing.js",
+        "extension": ".js",
+        "size": 5583,
+        "size_human": "5.5 KB",
+        "language": "JavaScript",
+        "icon": "⚡",
+        "is_readable": true
+      },
+      {
+        "name": "campaigns.js",
+        "path": "server\\src\\routes\\campaigns.js",
+        "full_path": "C:\\Henrik\\Takeout\\webdata\\claude\\universal_code_analyzer\\temp\\AutoMindz-Digital-Labs_e2e38033\\server\\src\\routes\\campaigns.js",
+        "extension": ".js",
+        "size": 16389,
+        "size_human": "16.0 KB",
+        "language": "JavaScript",
+        "icon": "⚡",
+        "is_readable": true
+      },
+      {
+        "name": "chatbot.js",
+        "path": "server\\src\\routes\\chatbot.js",
+        "full_path": "C:\\Henrik\\Takeout\\webdata\\claude\\universal_code_analyzer\\temp\\AutoMindz-Digital-Labs_e2e38033\\server\\src\\routes\\chatbot.js",
+        "extension": ".js",
+        "size": 1069,
+        "size_human": "1.0 KB",
+        "language": "JavaScript",
+        "icon": "⚡",
+        "is_readable": true
+      },
+      {
+        "name": "contacts.js",
+        "path": "server\\src\\routes\\contacts.js",
+        "full_path": "C:\\Henrik\\Takeout\\webdata\\claude\\universal_code_analyzer\\temp\\AutoMindz-Digital-Labs_e2e38033\\server\\src\\routes\\contacts.js",
+        "extension": ".js",
+        "size": 15292,
+        "size_human": "14.9 KB",
+        "language": "JavaScript",
+        "icon": "⚡",
+        "is_readable": true
+      },
+      {
+        "name": "emails.js",
+        "path": "server\\src\\routes\\emails.js",
+        "full_path": "C:\\Henrik\\Takeout\\webdata\\claude\\universal_code_analyzer\\temp\\AutoMindz-Digital-Labs_e2e38033\\server\\src\\routes\\emails.js",
+        "extension": ".js",
+        "size": 10730,
+        "size_human": "10.5 KB",
+        "language": "JavaScript",
+        "icon": "⚡",
+        "is_readable": true
+      },
+      {
+        "name": "finder.js",
+        "path": "server\\src\\routes\\finder.js",
+        "full_path": "C:\\Henrik\\Takeout\\webdata\\claude\\universal_code_analyzer\\temp\\AutoMindz-Digital-Labs_e2e38033\\server\\src\\routes\\finder.js",
+        "extension": ".js",
+        "size": 3986,
+        "size_human": "3.9 KB",
+        "language": "JavaScript",
+        "icon": "⚡",
+        "is_readable": true
+      },
+      {
+        "name": "inbox.js",
+        "path": "server\\src\\routes\\inbox.js",
+        "full_path": "C:\\Henrik\\Takeout\\webdata\\claude\\universal_code_analyzer\\temp\\AutoMindz-Digital-Labs_e2e38033\\server\\src\\routes\\inbox.js",
+        "extension": ".js",
+        "size": 12426,
+        "size_human": "12.1 KB",
+        "language": "JavaScript",
+        "icon": "⚡",
+        "is_readable": true
+      },
+      {
+        "name": "links.js",
+        "path": "server\\src\\routes\\links.js",
+        "full_path": "C:\\Henrik\\Takeout\\webdata\\claude\\universal_code_analyzer\\temp\\AutoMindz-Digital-Labs_e2e38033\\server\\src\\routes\\links.js",
+        "extension": ".js",
+        "size": 7267,
+        "size_human": "7.1 KB",
+        "language": "JavaScript",
+        "icon": "⚡",
+        "is_readable": true
+      },
+      {
+        "name": "notes.js",
+        "path": "server\\src\\routes\\notes.js",
+        "full_path": "C:\\Henrik\\Takeout\\webdata\\claude\\universal_code_analyzer\\temp\\AutoMindz-Digital-Labs_e2e38033\\server\\src\\routes\\notes.js",
+        "extension": ".js",
+        "size": 3354,
+        "size_human": "3.3 KB",
+        "language": "JavaScript",
+        "icon": "⚡",
+        "is_readable": true
+      },
+      {
+        "name": "seo.js",
+        "path": "server\\src\\routes\\seo.js",
+        "full_path": "C:\\Henrik\\Takeout\\webdata\\claude\\universal_code_analyzer\\temp\\AutoMindz-Digital-Labs_e2e38033\\server\\src\\routes\\seo.js",
+        "extension": ".js",
+        "size": 7925,
+        "size_human": "7.7 KB",
+        "language": "JavaScript",
+        "icon": "⚡",
+        "is_readable": true
+      },
+      {
+        "name": "sequences.js",
+        "path": "server\\src\\routes\\sequences.js",
+        "full_path": "C:\\Henrik\\Takeout\\webdata\\claude\\universal_code_analyzer\\temp\\AutoMindz-Digital-Labs_e2e38033\\server\\src\\routes\\sequences.js",
+        "extension": ".js",
+        "size": 4210,
+        "size_human": "4.1 KB",
+        "language": "JavaScript",
+        "icon": "⚡",
+        "is_readable": true
+      },
+      {
+        "name": "smartLists.js",
+        "path": "server\\src\\routes\\smartLists.js",
+        "full_path": "C:\\Henrik\\Takeout\\webdata\\claude\\universal_code_analyzer\\temp\\AutoMindz-Digital-Labs_e2e38033\\server\\src\\routes\\smartLists.js",
+        "extension": ".js",
+        "size": 8001,
+        "size_human": "7.8 KB",
+        "language": "JavaScript",
+        "icon": "⚡",
+        "is_readable": true
+      },
+      {
+        "name": "tasks.js",
+        "path": "server\\src\\routes\\tasks.js",
+        "full_path": "C:\\Henrik\\Takeout\\webdata\\claude\\universal_code_analyzer\\temp\\AutoMindz-Digital-Labs_e2e38033\\server\\src\\routes\\tasks.js",
+        "extension": ".js",
+        "size": 5970,
+        "size_human": "5.8 KB",
+        "language": "JavaScript",
+        "icon": "⚡",
+        "is_readable": true
+      },
+      {
+        "name": "teams.js",
+        "path": "server\\src\\routes\\teams.js",
+        "full_path": "C:\\Henrik\\Takeout\\webdata\\claude\\universal_code_analyzer\\temp\\AutoMindz-Digital-Labs_e2e38033\\server\\src\\routes\\teams.js",
+        "extension": ".js",
+        "size": 8778,
+        "size_human": "8.6 KB",
+        "language": "JavaScript",
+        "icon": "⚡",
+        "is_readable": true
+      },
+      {
+        "name": "templates.js",
+        "path": "server\\src\\routes\\templates.js",
+        "full_path": "C:\\Henrik\\Takeout\\webdata\\claude\\universal_code_analyzer\\temp\\AutoMindz-Digital-Labs_e2e38033\\server\\src\\routes\\templates.js",
+        "extension": ".js",
+        "size": 3102,
+        "size_human": "3.0 KB",
+        "language": "JavaScript",
+        "icon": "⚡",
+        "is_readable": true
+      },
+      {
+        "name": "tracking.js",
+        "path": "server\\src\\routes\\tracking.js",
+        "full_path": "C:\\Henrik\\Takeout\\webdata\\claude\\universal_code_analyzer\\temp\\AutoMindz-Digital-Labs_e2e38033\\server\\src\\routes\\tracking.js",
+        "extension": ".js",
+        "size": 2124,
+        "size_human": "2.1 KB",
+        "language": "JavaScript",
+        "icon": "⚡",
+        "is_readable": true
+      },
+      {
+        "name": "campaignScheduler.js",
+        "path": "server\\src\\services\\campaignScheduler.js",
+        "full_path": "C:\\Henrik\\Takeout\\webdata\\claude\\universal_code_analyzer\\temp\\AutoMindz-Digital-Labs_e2e38033\\server\\src\\services\\campaignScheduler.js",
+        "extension": ".js",
+        "size": 2563,
+        "size_human": "2.5 KB",
+        "language": "JavaScript",
+        "icon": "⚡",
+        "is_readable": true
+      },
+      {
+        "name": "chatbot.js",
+        "path": "server\\src\\services\\chatbot.js",
+        "full_path": "C:\\Henrik\\Takeout\\webdata\\claude\\universal_code_analyzer\\temp\\AutoMindz-Digital-Labs_e2e38033\\server\\src\\services\\chatbot.js",
+        "extension": ".js",
+        "size": 7319,
+        "size_human": "7.1 KB",
+        "language": "JavaScript",
+        "icon": "⚡",
+        "is_readable": true
+      },
+      {
+        "name": "crawler.js",
+        "path": "server\\src\\services\\crawler.js",
+        "full_path": "C:\\Henrik\\Takeout\\webdata\\claude\\universal_code_analyzer\\temp\\AutoMindz-Digital-Labs_e2e38033\\server\\src\\services\\crawler.js",
+        "extension": ".js",
+        "size": 13265,
+        "size_human": "13.0 KB",
+        "language": "JavaScript",
+        "icon": "⚡",
+        "is_readable": true
+      },
+      {
+        "name": "emailSender.js",
+        "path": "server\\src\\services\\emailSender.js",
+        "full_path": "C:\\Henrik\\Takeout\\webdata\\claude\\universal_code_analyzer\\temp\\AutoMindz-Digital-Labs_e2e38033\\server\\src\\services\\emailSender.js",
+        "extension": ".js",
+        "size": 5126,
+        "size_human": "5.0 KB",
+        "language": "JavaScript",
+        "icon": "⚡",
+        "is_readable": true
+      },
+      {
+        "name": "followUpScheduler.js",
+        "path": "server\\src\\services\\followUpScheduler.js",
+        "full_path": "C:\\Henrik\\Takeout\\webdata\\claude\\universal_code_analyzer\\temp\\AutoMindz-Digital-Labs_e2e38033\\server\\src\\services\\followUpScheduler.js",
+        "extension": ".js",
+        "size": 15400,
+        "size_human": "15.0 KB",
+        "language": "JavaScript",
+        "icon": "⚡",
+        "is_readable": true
+      },
+      {
+        "name": "gemini.js",
+        "path": "server\\src\\services\\gemini.js",
+        "full_path": "C:\\Henrik\\Takeout\\webdata\\claude\\universal_code_analyzer\\temp\\AutoMindz-Digital-Labs_e2e38033\\server\\src\\services\\gemini.js",
+        "extension": ".js",
+        "size": 4472,
+        "size_human": "4.4 KB",
+        "language": "JavaScript",
+        "icon": "⚡",
+        "is_readable": true
+      },
+      {
+        "name": "gmailOAuth.js",
+        "path": "server\\src\\services\\gmailOAuth.js",
+        "full_path": "C:\\Henrik\\Takeout\\webdata\\claude\\universal_code_analyzer\\temp\\AutoMindz-Digital-Labs_e2e38033\\server\\src\\services\\gmailOAuth.js",
+        "extension": ".js",
+        "size": 10021,
+        "size_human": "9.8 KB",
+        "language": "JavaScript",
+        "icon": "⚡",
+        "is_readable": true
+      },
+      {
+        "name": "gmailScript.js",
+        "path": "server\\src\\services\\gmailScript.js",
+        "full_path": "C:\\Henrik\\Takeout\\webdata\\claude\\universal_code_analyzer\\temp\\AutoMindz-Digital-Labs_e2e38033\\server\\src\\services\\gmailScript.js",
+        "extension": ".js",
+        "size": 4283,
+        "size_human": "4.2 KB",
+        "language": "JavaScript",
+        "icon": "⚡",
+        "is_readable": true
+      },
+      {
+        "name": "mailer.js",
+        "path": "server\\src\\services\\mailer.js",
+        "full_path": "C:\\Henrik\\Takeout\\webdata\\claude\\universal_code_analyzer\\temp\\AutoMindz-Digital-Labs_e2e38033\\server\\src\\services\\mailer.js",
+        "extension": ".js",
+        "size": 2682,
+        "size_human": "2.6 KB",
+        "language": "JavaScript",
+        "icon": "⚡",
+        "is_readable": true
+      },
+      {
+        "name": "queue.js",
+        "path": "server\\src\\services\\queue.js",
+        "full_path": "C:\\Henrik\\Takeout\\webdata\\claude\\universal_code_analyzer\\temp\\AutoMindz-Digital-Labs_e2e38033\\server\\src\\services\\queue.js",
+        "extension": ".js",
+        "size": 10214,
+        "size_human": "10.0 KB",
+        "language": "JavaScript",
+        "icon": "⚡",
+        "is_readable": true
+      },
+      {
+        "name": "sse.js",
+        "path": "server\\src\\services\\sse.js",
+        "full_path": "C:\\Henrik\\Takeout\\webdata\\claude\\universal_code_analyzer\\temp\\AutoMindz-Digital-Labs_e2e38033\\server\\src\\services\\sse.js",
+        "extension": ".js",
+        "size": 2137,
+        "size_human": "2.1 KB",
+        "language": "JavaScript",
+        "icon": "⚡",
+        "is_readable": true
+      },
+      {
+        "name": "stripeWebhook.js",
+        "path": "server\\src\\services\\stripeWebhook.js",
+        "full_path": "C:\\Henrik\\Takeout\\webdata\\claude\\universal_code_analyzer\\temp\\AutoMindz-Digital-Labs_e2e38033\\server\\src\\services\\stripeWebhook.js",
+        "extension": ".js",
+        "size": 3851,
+        "size_human": "3.8 KB",
+        "language": "JavaScript",
+        "icon": "⚡",
+        "is_readable": true
+      },
+      {
+        "name": "tracking.js",
+        "path": "server\\src\\services\\tracking.js",
+        "full_path": "C:\\Henrik\\Takeout\\webdata\\claude\\universal_code_analyzer\\temp\\AutoMindz-Digital-Labs_e2e38033\\server\\src\\services\\tracking.js",
+        "extension": ".js",
+        "size": 3631,
+        "size_human": "3.5 KB",
+        "language": "JavaScript",
+        "icon": "⚡",
+        "is_readable": true
+      },
+      {
+        "name": "crypto.js",
+        "path": "server\\src\\utils\\crypto.js",
+        "full_path": "C:\\Henrik\\Takeout\\webdata\\claude\\universal_code_analyzer\\temp\\AutoMindz-Digital-Labs_e2e38033\\server\\src\\utils\\crypto.js",
+        "extension": ".js",
+        "size": 1523,
+        "size_human": "1.5 KB",
+        "language": "JavaScript",
+        "icon": "⚡",
+        "is_readable": true
+      },
+      {
+        "name": "csv.js",
+        "path": "server\\src\\utils\\csv.js",
+        "full_path": "C:\\Henrik\\Takeout\\webdata\\claude\\universal_code_analyzer\\temp\\AutoMindz-Digital-Labs_e2e38033\\server\\src\\utils\\csv.js",
+        "extension": ".js",
+        "size": 1328,
+        "size_human": "1.3 KB",
+        "language": "JavaScript",
+        "icon": "⚡",
+        "is_readable": true
+      },
+      {
+        "name": "mergetags.js",
+        "path": "server\\src\\utils\\mergetags.js",
+        "full_path": "C:\\Henrik\\Takeout\\webdata\\claude\\universal_code_analyzer\\temp\\AutoMindz-Digital-Labs_e2e38033\\server\\src\\utils\\mergetags.js",
+        "extension": ".js",
+        "size": 1447,
+        "size_human": "1.4 KB",
+        "language": "JavaScript",
+        "icon": "⚡",
+        "is_readable": true
+      },
+      {
+        "name": "validators.js",
+        "path": "server\\src\\utils\\validators.js",
+        "full_path": "C:\\Henrik\\Takeout\\webdata\\claude\\universal_code_analyzer\\temp\\AutoMindz-Digital-Labs_e2e38033\\server\\src\\utils\\validators.js",
+        "extension": ".js",
+        "size": 1312,
+        "size_human": "1.3 KB",
+        "language": "JavaScript",
+        "icon": "⚡",
+        "is_readable": true
+      }
+    ],
+    "config_files": [
+      {
+        "name": "docker-compose.yml",
+        "path": "docker-compose.yml",
+        "full_path": "C:\\Henrik\\Takeout\\webdata\\claude\\universal_code_analyzer\\temp\\AutoMindz-Digital-Labs_e2e38033\\docker-compose.yml",
+        "extension": ".yml",
+        "size": 950,
+        "size_human": "950.0 B",
+        "language": "YAML (Config)",
+        "icon": "📄",
+        "is_readable": true,
+        "config_info": {
+          "type": "Docker Compose",
+          "icon": "🐳",
+          "priority": 10
+        }
+      },
+      {
+        "name": "package.json",
+        "path": "package.json",
+        "full_path": "C:\\Henrik\\Takeout\\webdata\\claude\\universal_code_analyzer\\temp\\AutoMindz-Digital-Labs_e2e38033\\package.json",
+        "extension": ".json",
+        "size": 637,
+        "size_human": "637.0 B",
+        "language": "JSON",
+        "icon": "📋",
+        "is_readable": true,
+        "config_info": {
+          "type": "Node.js",
+          "icon": "⚡",
+          "priority": 10
+        }
+      },
+      {
+        "name": "Dockerfile",
+        "path": "client\\Dockerfile",
+        "full_path": "C:\\Henrik\\Takeout\\webdata\\claude\\universal_code_analyzer\\temp\\AutoMindz-Digital-Labs_e2e38033\\client\\Dockerfile",
+        "extension": "",
+        "size": 275,
+        "size_human": "275.0 B",
+        "language": "Unknown",
+        "icon": "📄",
+        "is_readable": true,
+        "config_info": {
+          "type": "Docker",
+          "icon": "🐳",
+          "priority": 10
+        }
+      },
+      {
+        "name": "package.json",
+        "path": "client\\package.json",
+        "full_path": "C:\\Henrik\\Takeout\\webdata\\claude\\universal_code_analyzer\\temp\\AutoMindz-Digital-Labs_e2e38033\\client\\package.json",
+        "extension": ".json",
+        "size": 1475,
+        "size_human": "1.4 KB",
+        "language": "JSON",
+        "icon": "📋",
+        "is_readable": true,
+        "config_info": {
+          "type": "Node.js",
+          "icon": "⚡",
+          "priority": 10
+        }
+      },
+      {
+        "name": "Dockerfile",
+        "path": "server\\Dockerfile",
+        "full_path": "C:\\Henrik\\Takeout\\webdata\\claude\\universal_code_analyzer\\temp\\AutoMindz-Digital-Labs_e2e38033\\server\\Dockerfile",
+        "extension": "",
+        "size": 166,
+        "size_human": "166.0 B",
+        "language": "Unknown",
+        "icon": "📄",
+        "is_readable": true,
+        "config_info": {
+          "type": "Docker",
+          "icon": "🐳",
+          "priority": 10
+        }
+      },
+      {
+        "name": "package.json",
+        "path": "server\\package.json",
+        "full_path": "C:\\Henrik\\Takeout\\webdata\\claude\\universal_code_analyzer\\temp\\AutoMindz-Digital-Labs_e2e38033\\server\\package.json",
+        "extension": ".json",
+        "size": 1093,
+        "size_human": "1.1 KB",
+        "language": "JSON",
+        "icon": "📋",
+        "is_readable": true,
+        "config_info": {
+          "type": "Node.js",
+          "icon": "⚡",
+          "priority": 10
+        }
+      }
+    ],
+    "language_stats": {
+      "JavaScript": 71,
+      "JavaScript (React JSX)": 42,
+      "Markdown": 3,
+      "JSON": 3,
+      "CSS": 2,
+      "YAML (Config)": 1,
+      "HTML": 1
+    },
+    "folder_structure": "📁 AutoMindz-Digital-Labs_e2e38033/\n├── 📁 client/\n│   ├── 📁 public/\n│   │   └── 📄 vite.svg\n│   ├── 📁 src/\n│   │   ├── 📁 api/\n│   │   │   └── ⚡ client.js\n│   │   ├── 📁 assets/\n│   │   │   └── 📄 react.svg\n│   │   ├── 📁 components/\n│   │   │   ├── 📁 layout/\n│   │   │   ├── ⚛️ ChatBot.jsx\n│   │   │   └── ⚛️ OnboardingModal.jsx\n│   │   ├── 📁 context/\n│   │   │   ├── ⚛️ AuthContext.jsx\n│   │   │   └── ⚛️ ThemeContext.jsx\n│   │   ├── 📁 pages/\n│   │   │   ├── ⚛️ Accounts.jsx\n│   │   │   ├── ⚛️ ActivityPage.jsx\n│   │   │   ├── ⚛️ Admin.jsx\n│   │   │   ├── ⚛️ Analytics.jsx\n│   │   │   ├── ⚛️ Billing.jsx\n│   │   │   ├── ⚛️ CampaignDetail.jsx\n│   │   │   ├── ⚛️ Campaigns.jsx\n│   │   │   ├── ⚛️ Compose.jsx\n│   │   │   ├── ⚛️ ContactDetail.jsx\n│   │   │   ├── ⚛️ Contacts.jsx\n│   │   │   ├── ⚛️ Dashboard.jsx\n│   │   │   ├── ⚛️ EmailFinder.jsx\n│   │   │   ├── ⚛️ ForgotPassword.jsx\n│   │   │   ├── ⚛️ GoogleAuthSuccess.jsx\n│   │   │   ├── ⚛️ InboxPage.jsx\n│   │   │   ├── ⚛️ Landing.jsx\n│   │   │   ├── ⚛️ Links.jsx\n│   │   │   ├── ⚛️ Login.jsx\n│   │   │   ├── ⚛️ PrivacyPolicy.jsx\n│   │   │   ├── ⚛️ Register.jsx\n│   │   │   ├── ⚛️ ResetPassword.jsx\n│   │   │   ├── ⚛️ SeoTools.jsx\n│   │   │   ├── ⚛️ Sequences.jsx\n│   │   │   ├── ⚛️ Settings.jsx\n│   │   │   ├── ⚛️ SmartLists.jsx\n│   │   │   ├── ⚛️ TasksPage.jsx\n│   │   │   ├── ⚛️ TeamPage.jsx\n│   │   │   ├── ⚛️ TeamReports.jsx\n│   │   │   ├── ⚛️ Templates.jsx\n│   │   │   ├── ⚛️ Terms.jsx\n│   │   │   ├── ⚛️ Tools.jsx\n│   │   │   └── ⚛️ VerifyEmail.jsx\n│   │   ├── 🎨 App.css\n│   │   ├── ⚛️ App.jsx\n│   │   ├── 🎨 index.css\n│   │   └── ⚛️ main.jsx\n│   ├── 📄 Dockerfile\n│   ├── ⚡ eslint.config.js\n│   ├── 🌐 index.html\n│   ├── 📄 nginx.conf\n│   ├── 📋 package.json\n│   ├── 📝 README.md\n│   └── ⚡ vite.config.js\n├── 📁 server/\n│   ├── 📁 scripts/\n│   │   ├── ⚡ checkErrors.js\n│   │   ├── ⚡ makeAdmin.js\n│   │   └── ⚡ seedContacts.js\n│   ├── 📁 src/\n│   │   ├── 📁 config/\n│   │   │   ├── ⚡ db.js\n│   │   │   ├── ⚡ env.js\n│   │   │   └── ⚡ redis.js\n│   │   ├── 📁 middleware/\n│   │   │   ├── ⚡ aiRateLimit.js\n│   │   │   ├── ⚡ auth.js\n│   │   │   ├── ⚡ authorize.js\n│   │   │   ├── ⚡ planLimits.js\n│   │   │   └── ⚡ rateLimit.js\n│   │   ├── 📁 models/\n│   │   │   ├── ⚡ Activity.js\n│   │   │   ├── ⚡ AuditLog.js\n│   │   │   ├── ⚡ Campaign.js\n│   │   │   ├── ⚡ Contact.js\n│   │   │   ├── ⚡ EmailLog.js\n│   │   │   ├── ⚡ GmailAccount.js\n│   │   │   ├── ⚡ InboxMessage.js\n│   │   │   ├── ⚡ Link.js\n│   │   │   ├── ⚡ Note.js\n│   │   │   ├── ⚡ Sequence.js\n│   │   │   ├── ⚡ SmartList.js\n│   │   │   ├── ⚡ Suppression.js\n│   │   │   ├── ⚡ Task.js\n│   │   │   ├── ⚡ Team.js\n│   │   │   ├── ⚡ Template.js\n│   │   │   ├── ⚡ TrackingEvent.js\n│   │   │   └── ⚡ User.js\n│   │   ├── 📁 routes/\n│   │   │   ├── ⚡ accounts.js\n│   │   │   ├── ⚡ activity.js\n│   │   │   ├── ⚡ admin.js\n│   │   │   ├── ⚡ ai.js\n│   │   │   ├── ⚡ analytics.js\n│   │   │   ├── ⚡ auth.js\n│   │   │   ├── ⚡ billing.js\n│   │   │   ├── ⚡ campaigns.js\n│   │   │   ├── ⚡ chatbot.js\n│   │   │   ├── ⚡ contacts.js\n│   │   │   ├── ⚡ emails.js\n│   │   │   ├── ⚡ finder.js\n│   │   │   ├── ⚡ inbox.js\n│   │   │   ├── ⚡ links.js\n│   │   │   ├── ⚡ notes.js\n│   │   │   ├── ⚡ seo.js\n│   │   │   ├── ⚡ sequences.js\n│   │   │   ├── ⚡ smartLists.js\n│   │   │   ├── ⚡ tasks.js\n│   │   │   ├── ⚡ teams.js\n│   │   │   ├── ⚡ templates.js\n│   │   │   └── ⚡ tracking.js\n│   │   ├── 📁 services/\n│   │   │   ├── ⚡ campaignScheduler.js\n│   │   │   ├── ⚡ chatbot.js\n│   │   │   ├── ⚡ crawler.js\n│   │   │   ├── ⚡ emailSender.js\n│   │   │   ├── ⚡ followUpScheduler.js\n│   │   │   ├── ⚡ gemini.js\n│   │   │   ├── ⚡ gmailOAuth.js\n│   │   │   ├── ⚡ gmailScript.js\n│   │   │   ├── ⚡ mailer.js\n│   │   │   ├── ⚡ queue.js\n│   │   │   ├── ⚡ sse.js\n│   │   │   ├── ⚡ stripeWebhook.js\n│   │   │   └── ⚡ tracking.js\n│   │   ├── 📁 utils/\n│   │   │   ├── ⚡ crypto.js\n│   │   │   ├── ⚡ csv.js\n│   │   │   ├── ⚡ mergetags.js\n│   │   │   └── ⚡ validators.js\n│   │   └── ⚡ index.js\n│   ├── 📄 Dockerfile\n│   └── 📋 package.json\n├── 📝 CODEBASE_ANALYSIS.md\n├── 📄 docker-compose.yml\n├── 📋 package.json\n└── 📝 README.md",
+    "important_files_content": {
+      "README.md": "# AutoMindz — Email Outreach + Contact Finder\n\nAI-powered email outreach platform with built-in contact finder, tracking, and multi-Gmail support.\n\n## Features\n\n- **Bulk & Single Email Sending** via Gmail API (OAuth2)\n- **AI Email Composer** powered by Google Gemini\n- **Rich Text Editor** with merge tags, HTML mode, and preview\n- **Contact Finder** — crawl websites for publicly visible emails\n- **Tracking** — open tracking, click tracking, unsubscribe\n- **Multi-Gmail Account** support with automatic rotation\n- **Campaign Management** — draft, schedule, pause, resume, A/B test\n- **Analytics Dashboard** with charts\n- **Dark/Light Mode** UI\n- **GDPR-ready** contact management\n- **Docker-ready** deployment\n\n## 🚀 Quick Start (Super Easy!)\n\n### Prerequisites\n\n- [Node.js 20+](https://nodejs.org) — download and install\n- [MongoDB](https://www.mongodb.com/try/download/community) — running locally or use [MongoDB Atlas](https://www.mongodb.com/atlas) (free tier)\n- [Redis](https://github.com/tporadowski/redis/releases) — download Redis for Windows\n\n### Step 1: Configure `.env`\n\nOpen the `.env` file and fill in your credentials:\n\n| Variable | Where to get it |\n|---|---|\n| `GOOGLE_CLIENT_ID` | [Google Cloud Console](https://console.cloud.google.com) → APIs → Credentials |\n| `GOOGLE_CLIENT_SECRET` | Same as above |\n| `GEMINI_API_KEY` | [Google AI Studio](https://aistudio.google.com/apikey) |\n| `JWT_SECRET` | Any random string (e.g., `mysecretkey123`) |\n\n### Step 2: Run!\n\n**Just double-click `start.bat`** — that's it! 🎉\n\nIt will:\n- ✅ Check if Node.js is installed\n- ✅ Auto-install dependencies (first time only)\n- ✅ Start the backend server\n- ✅ Start the frontend\n- ✅ Open your browser to http://localhost:5173\n\n### Other Scripts\n\n| Script | What it does |\n|---|---|\n| `start.bat` | 🚀 Start everything (double-click to run) |\n| `stop.bat` | 🛑 Stop all running servers |\n| `install.bat` | 📦 Manually install/update dependencies |\n\n### Manual Start (if you prefer)\n\n```bash\n# Terminal 1 - Backend\ncd server && npm run dev\n\n# Terminal 2 - Frontend\ncd client && npm run dev\n```\n\nVisit http://localhost:5173\n\n### Docker\n\n```bash\ndocker-compose up --build\n```\n\n## Environment Variables\n\nSee `.env.example` for all required variables. Key ones:\n\n| Variable | Description |\n|---|---|\n| `GOOGLE_CLIENT_ID` | Google OAuth2 Client ID |\n| `GOOGLE_CLIENT_SECRET` | Google OAuth2 Client Secret |\n| `GEMINI_API_KEY` | Google Gemini API Key |\n| `JWT_SECRET` | Secret for JWT tokens |\n| `ENCRYPTION_KEY` | AES-256 key for token encryption |\n\n## Tech Stack\n\n**Backend:** Node.js, Express, Mongoose, Nodemailer, Bull, Redis\n**Frontend:** React (Vite), TailwindCSS v4, TipTap, Recharts\n**Database:** MongoDB\n**AI:** Google Gemini\n",
+      "package.json": "{\n    \"name\": \"automindz\",\n    \"version\": \"1.0.0\",\n    \"description\": \"AutoMindz — AI-powered Email Outreach + Contact Finder\",\n    \"engines\": {\n        \"node\": \">=18.0.0\"\n    },\n    \"scripts\": {\n        \"setup\": \"cd server && npm install && cd ../client && npm install\",\n        \"build\": \"npm install --prefix server && npm install --prefix client && npm run build --prefix client\",\n        \"start\": \"npm start --prefix server\",\n        \"dev:server\": \"cd server && npm run dev\",\n        \"dev:client\": \"cd client && npm run dev\",\n        \"dev\": \"npx -y concurrently \\\"npm run dev:server\\\" \\\"npm run dev:client\\\"\"\n    }\n}",
+      "client\\Dockerfile": "FROM node:20-alpine AS build\nWORKDIR /app\nCOPY package*.json ./\nRUN npm ci\nCOPY . .\nRUN npm run build\n\nFROM nginx:alpine\nCOPY --from=build /app/dist /usr/share/nginx/html\nCOPY nginx.conf /etc/nginx/conf.d/default.conf\nEXPOSE 80\nCMD [\"nginx\", \"-g\", \"daemon off;\"]\n",
+      "docker-compose.yml": "version: '3.8'\n\nservices:\n  mongodb:\n    image: mongo:7\n    container_name: automindz-mongo\n    ports:\n      - '27017:27017'\n    volumes:\n      - mongo_data:/data/db\n    restart: unless-stopped\n\n  redis:\n    image: redis:7-alpine\n    container_name: automindz-redis\n    ports:\n      - '6379:6379'\n    restart: unless-stopped\n\n  server:\n    build:\n      context: ./server\n      dockerfile: Dockerfile\n    container_name: automindz-server\n    ports:\n      - '5000:5000'\n    env_file:\n      - .env\n    depends_on:\n      - mongodb\n      - redis\n    environment:\n      - MONGODB_URI=mongodb://mongodb:27017/automindz\n      - REDIS_URL=redis://redis:6379\n    restart: unless-stopped\n\n  client:\n    build:\n      context: ./client\n      dockerfile: Dockerfile\n    container_name: automindz-client\n    ports:\n      - '5173:80'\n    depends_on:\n      - server\n    restart: unless-stopped\n\nvolumes:\n  mongo_data:\n",
+      "server\\src\\index.js": "import express from 'express';\nimport cors from 'cors';\nimport helmet from 'helmet';\nimport morgan from 'morgan';\nimport crypto from 'crypto';\nimport { fileURLToPath } from 'url';\nimport { dirname, resolve } from 'path';\nimport fs from 'fs';\n\nimport * as Sentry from '@sentry/node';\nimport { nodeProfilingIntegration } from '@sentry/profiling-node';\n\nimport env from './config/env.js';\nimport connectDB from './config/db.js';\nimport { connectRedis, getRedis } from './config/redis.js';\nimport { initQueue } from './services/queue.js';\nimport { apiLimiter, authLimiter } from './middleware/rateLimit.js';\nimport auth from './middleware/auth.js';\nimport { startFollowUpScheduler } from './services/followUpScheduler.js';\nimport { startCampaignScheduler } from './services/campaignScheduler.js';\n\n// Routes\nimport authRoutes from './routes/auth.js';\nimport accountRoutes from './routes/accounts.js';\nimport campaignRoutes from './routes/campaigns.js';\nimport contactRoutes from './routes/contacts.js';\nimport emailRoutes from './routes/emails.js';\nimport finderRoutes from './routes/finder.js';\nimport aiRoutes from './routes/ai.js';\nimport analyticsRoutes from './routes/analytics.js';\nimport trackingRoutes from './routes/tracking.js';\nimport templateRoutes from './routes/templates.js';\nimport chatbotRoutes from './routes/chatbot.js';\nimport billingRoutes from './routes/billing.js';\nimport adminRoutes from './routes/admin.js';\n\nimport noteRoutes from './routes/notes.js';\nimport smartListRoutes from './routes/smartLists.js';\nimport linkRoutes from './routes/links.js';\nimport teamRoutes from './routes/teams.js';\nimport taskRoutes from './routes/tasks.js';\nimport activityRoutes from './routes/activity.js';\nimport inboxRoutes from './routes/inbox.js';\nimport seoRoutes from './routes/seo.js';\nimport sequenceRoutes from './routes/sequences.js';\nimport { handleStripeWebhook } from './services/stripeWebhook.js';\nimport jwt from 'jsonwebtoken';\nimport sse from './services/sse.js';\n\n// Tracking & unsubscribe (public)\nimport { recordUnsubscribe } from './services/tracking.js';\n\nconst __filename = fileURLToPath(import.meta.url);\nconst __dirname = dirname(__filename);\n\nconst app = express();\n\nSentry.init({\n  dsn: process.env.SENTRY_DSN || '',\n  integrations: [\n    nodeProfilingIntegration(),\n  ],\n  tracesSampleRate: 1.0,\n  profilesSampleRate: 1.0,\n});\n\n// Stripe webhook needs raw body — must come BEFORE express.json()\napp.post('/api/billing/webhook', express.raw({ type: 'application/json' }), handleStripeWebhook);\n\n// Middleware\napp.use((req, res, next) => {\n    res.locals.cspNonce = crypto.randomBytes(16).toString('base64');\n    next();\n});\napp.use(cors({ origin: env.APP_URL, credentials: true }));\napp.use(helmet({\n  crossOriginResourcePolicy: { policy: 'cross-origin' },\n  contentSecurityPolicy: {\n    directives: {\n      defaultSrc: [\"'self'\"],\n      scriptSrc: [\"'self'\", \"'unsafe-inline'\", (req, res) => `'nonce-${res.locals.cspNonce}'`],\n      workerSrc: [\"'self'\", \"blob:\"],\n      styleSrc: [\"'self'\", \"'unsafe-inline'\", \"https://fonts.googleapis.com\"],\n      fontSrc: [\"'self'\", \"data:\", \"https://fonts.gstatic.com\", \"https://fonts.googleapis.com\"],\n      imgSrc: [\"'self'\", \"data:\", \"https:\"],\n      connectSrc: [\"'self'\", \"https://o4511246035976192.ingest.us.sentry.io\", \"https://fonts.googleapis.com\", \"https://fonts.gstatic.com\"],\n    },\n  },\n}));\napp.use(morgan('dev'));\napp.use(express.json({ limit: '10mb' }));\napp.use(express.urlencoded({ extended: true }));\n\n// Rate limiting\napp.use('/api/', apiLimiter);\n\n// -------------------------------------------------------------\n// Real-Time Event Stream (Server-Sent Events)\n// -------------------------------------------------------------\napp.post('/api/events/ticket', auth, async (req, res) => {\n    try {\n        const ticket = crypto.randomBytes(32).toString('hex');\n        const redis = getRedis();\n        if (!redis) return res.status(503).json({ error: 'Redis is not available for SSE ticket.' });\n        await redis.set(`sse_ticket:${ticket}`, req.user.id, 'EX', 30);\n        res.json({ ticket });\n    } catch (err) {\n        res.status(500).json({ error: 'Failed to generate SSE ticket' });\n    }\n});\n\napp.get('/api/events', async (req, res) => {\n    const ticket = req.query.ticket;\n    if (!ticket) return res.status(401).json({ error: 'Auth ticket missing' });\n\n    try {\n        const redis = getRedis();\n        if (!redis) return res.status(503).json({ error: 'Redis is not available.' });\n        \n        const userId = await redis.get(`sse_ticket:${ticket}`);\n        if (!userId) return res.status(401).json({ error: 'Invalid or expired ticket' });\n        \n        // Delete ticket so it is one-time use\n        await redis.del(`sse_ticket:${ticket}`);\n\n        // Establish SSE Connection Context\n        res.setHeader('Content-Type', 'text/event-stream');\n        res.setHeader('Cache-Control', 'no-cache');\n        res.setHeader('Connection', 'keep-alive');\n        // Tell nginx to stop buffering immediately if there's a proxy between us\n        res.setHeader('X-Accel-Buffering', 'no');\n        \n        // Push initial connect handshake\n        res.write('data: {\"connected\": true}\\n\\n');\n\n        // Hand over to the manager which controls memory leakage automatically handling closing\n        sse.addClient(userId, res);\n\n    } catch (err) {\n        res.status(401).json({ error: 'Invalid token' });\n    }\n});\n\n// Static files for uploads\napp.use('/uploads', express.static(resolve(__dirname, '../uploads')));\n\n// API routes\napp.use('/api/auth', authRoutes);\napp.use('/api/accounts', accountRoutes);\napp.use('/api/campaigns', campaignRoutes);\napp.use('/api/contacts', contactRoutes);\napp.use('/api/emails', emailRoutes);\napp.use('/api/finder', finderRoutes);\napp.use('/api/ai', aiRoutes);\napp.use('/api/analytics', analyticsRoutes);\napp.use('/api/templates', templateRoutes);\napp.use('/api/chatbot', chatbotRoutes);\napp.use('/api/billing', billingRoutes);\napp.use('/api/admin', adminRoutes);\n\napp.use('/api/notes', noteRoutes);\napp.use('/api/smart-lists', smartListRoutes);\napp.use('/api/links', linkRoutes);\napp.use('/api/teams', teamRoutes);\napp.use('/api/tasks', taskRoutes);\napp.use('/api/activity', activityRoutes);\napp.use('/api/inbox', inboxRoutes);\napp.use('/api/seo', seoRoutes);\napp.use('/api/sequences', sequenceRoutes);\n\n// Tracking routes (public, no auth)\napp.use('/t', trackingRoutes);\n\n// Unsubscribe page (public)\napp.get('/unsubscribe/:trackingId', async (req, res) => {\n  res.send(`\n    <!DOCTYPE html>\n    <html>\n    <head><title>Unsubscribe</title>\n    <style>\n      body { font-family: -apple-system, BlinkMacSystemFont, sans-serif; display: flex; justify-content: center; align-items: center; min-height: 100vh; margin: 0; background: #f9fafb; }\n      .card { background: white; padding: 40px; border-radius: 12px; box-shadow: 0 4px 6px rgba(0,0,0,0.1); text-align: center; max-width: 400px; }\n      .btn { background: #3b82f6; color: white; border: none; padding: 12px 24px; border-radius: 8px; font-size: 16px; cursor: pointer; margin-top: 16px; }\n      .btn:hover { background: #2563eb; }\n      .success { color: #059669; }\n    </style>\n    </head>\n    <body>\n      <div class=\"card\" id=\"content\">\n        <h2>Unsubscribe</h2>\n        <p>Click below to unsubscribe from future emails.</p>\n        <button class=\"btn\" onclick=\"doUnsubscribe()\">Unsubscribe</button>\n      </div>\n      <script nonce=\"${res.locals.cspNonce}\">\n        async function doUnsubscribe() {\n          try {\n            await fetch('/unsubscribe/${req.params.trackingId}', { method: 'POST' });\n            document.getElementById('content').innerHTML = '<h2 class=\"success\">✓ Unsubscribed</h2><p>You have been successfully unsubscribed.</p>';\n          } catch { document.getElementById('content').innerHTML = '<h2>Error</h2><p>Please try again later.</p>'; }\n        }\n      </script>\n    </body>\n    </html>\n  `);\n});\n\napp.post('/unsubscribe/:trackingId', authLimiter, async (req, res) => {\n  try {\n    await recordUnsubscribe(req.params.trackingId);\n    res.json({ ok: true });\n  } catch (error) {\n    res.status(500).json({ error: 'Unsubscribe failed' });\n  }\n});\n\n// Serve frontend in production\nconst distPath = resolve(__dirname, '../../client/dist');\nif (fs.existsSync(distPath)) {\n  app.use(express.static(distPath));\n  app.get('*', (req, res) => {\n    if (!req.path.startsWith('/api')) {\n      res.sendFile(resolve(distPath, 'index.html'));\n    }\n  });\n}\n\n// Health check\napp.get('/health', (req, res) => {\n  res.json({ status: 'ok', timestamp: new Date().toISOString() });\n});\n\n// Sentry error handler should be established before other error handlers\nSentry.setupExpressErrorHandler(app);\n\n// Start server\nconst start = async () => {\n  process.on('unhandledRejection', (reason) => { console.error('Unhandled Rejection:', reason); });\n  process.on('uncaughtException', (err) => { console.error('Uncaught Exception:', err); process.exit(1); });\n\n  await connectDB();\n  const redisConn = connectRedis();\n  \n  // Wait for Redis to be connected before initializing the queue\n  if (redisConn) {\n    await new Promise((resolve) => {\n      // If already connected, resolve immediately\n      if (redisConn.status === 'ready') {\n        resolve();\n        return;\n      }\n      redisConn.once('ready', resolve);\n      // Don't block startup forever if Redis fails\n      setTimeout(() => {\n        console.warn('⚠ Redis connection timed out — proceeding with in-memory fallback');\n        resolve();\n      }, 10000);\n    });\n  }\n  \n  initQueue();\n  startFollowUpScheduler();\n  startCampaignScheduler();\n\n  app.listen(env.PORT, () => {\n    console.log(`\\n🚀 AutoMindz server running on port ${env.PORT}`);\n    console.log(`   Environment: ${env.NODE_ENV}`);\n    console.log(`   API: ${env.SERVER_URL}/api`);\n    console.log(`   Health: ${env.SERVER_URL}/health\\n`);\n  });\n};\n\nstart().catch(console.error);\n",
+      "client\\vite.config.js": "import { defineConfig } from 'vite'\nimport react from '@vitejs/plugin-react'\nimport tailwindcss from '@tailwindcss/vite'\n\nexport default defineConfig({\n  plugins: [react(), tailwindcss()],\n  server: {\n    port: 5173,\n    proxy: {\n      '/api': 'http://localhost:5000',\n      '/t': 'http://localhost:5000',\n      '/unsubscribe': 'http://localhost:5000',\n    },\n  },\n})\n",
+      "client\\src\\components\\layout\\ProtectedRoute.jsx": "import { Navigate } from 'react-router-dom';\nimport { useAuth } from '../../context/AuthContext';\n\nexport default function ProtectedRoute({ children, allowedRoles }) {\n    const { user, loading } = useAuth();\n\n    if (loading) return null;\n\n    if (!user) {\n        return <Navigate to=\"/login\" replace />;\n    }\n\n    if (allowedRoles && !allowedRoles.includes(user.role)) {\n        return <Navigate to=\"/dashboard\" replace />;\n    }\n\n    return children;\n}\n",
+      "server\\src\\middleware\\rateLimit.js": "import rateLimit from 'express-rate-limit';\n\nexport const apiLimiter = rateLimit({\n    windowMs: 15 * 60 * 1000,\n    max: 200,\n    message: { error: 'Too many requests, please try again later.' },\n    standardHeaders: true,\n    legacyHeaders: false,\n});\n\nexport const authLimiter = rateLimit({\n    windowMs: 15 * 60 * 1000,\n    max: 20,\n    message: { error: 'Too many auth attempts, please try again later.' },\n    standardHeaders: true,\n    legacyHeaders: false,\n});\n",
+      "client\\src\\main.jsx": "import { StrictMode } from 'react'\nimport { createRoot } from 'react-dom/client'\nimport * as Sentry from \"@sentry/react\";\nimport './index.css'\nimport App from './App.jsx'\n\nSentry.init({\n  dsn: import.meta.env.VITE_SENTRY_DSN || \"\",\n  integrations: [\n    Sentry.browserTracingIntegration(),\n    Sentry.replayIntegration(),\n  ],\n  tracesSampleRate: 1.0,\n  replaysSessionSampleRate: 0.1,\n  replaysOnErrorSampleRate: 1.0,\n});\n\ncreateRoot(document.getElementById('root')).render(\n  <StrictMode>\n    <App />\n  </StrictMode>,\n)\n",
+      "server\\src\\models\\AuditLog.js": "import mongoose from 'mongoose';\n\nconst auditLogSchema = new mongoose.Schema({\n    userId: {\n        type: mongoose.Schema.Types.ObjectId,\n        ref: 'User',\n        required: true,\n    },\n    action: {\n        type: String,\n        required: true,\n    },\n    resource: String,\n    resourceId: mongoose.Schema.Types.ObjectId,\n    details: mongoose.Schema.Types.Mixed,\n    ip: String,\n}, {\n    timestamps: true,\n});\n\nauditLogSchema.index({ userId: 1, createdAt: -1 });\n\nconst AuditLog = mongoose.model('AuditLog', auditLogSchema);\n\nexport default AuditLog;\n",
+      "server\\src\\middleware\\auth.js": "import jwt from 'jsonwebtoken';\nimport env from '../config/env.js';\n\nconst auth = (req, res, next) => {\n    try {\n        const header = req.headers.authorization;\n        if (!header || !header.startsWith('Bearer ')) {\n            return res.status(401).json({ error: 'Authentication required' });\n        }\n\n        const token = header.split(' ')[1];\n        const decoded = jwt.verify(token, env.JWT_SECRET);\n        req.user = decoded;\n        next();\n    } catch (error) {\n        return res.status(401).json({ error: 'Invalid or expired token' });\n    }\n};\n\nexport default auth;\n",
+      "server\\src\\models\\TrackingEvent.js": "import mongoose from 'mongoose';\n\nconst trackingEventSchema = new mongoose.Schema({\n    trackingId: {\n        type: String,\n        required: true,\n        index: true,\n    },\n    emailLogId: {\n        type: mongoose.Schema.Types.ObjectId,\n        ref: 'EmailLog',\n    },\n    type: {\n        type: String,\n        enum: ['open', 'click', 'reply', 'bounce', 'unsubscribe'],\n        required: true,\n    },\n    url: String,\n    ip: String,\n    userAgent: String,\n}, {\n    timestamps: true,\n});\n\nconst TrackingEvent = mongoose.model('TrackingEvent', trackingEventSchema);\n\nexport default TrackingEvent;\n",
+      "server\\src\\models\\Suppression.js": "import mongoose from 'mongoose';\n\nconst suppressionSchema = new mongoose.Schema({\n    userId: {\n        type: mongoose.Schema.Types.ObjectId,\n        ref: 'User',\n        required: true,\n    },\n    email: {\n        type: String,\n        required: true,\n        lowercase: true,\n    },\n    reason: {\n        type: String,\n        enum: ['unsubscribe', 'bounce', 'manual', 'complaint'],\n        default: 'manual',\n    },\n}, {\n    timestamps: true,\n});\n\nsuppressionSchema.index({ userId: 1, email: 1 }, { unique: true });\n\nconst Suppression = mongoose.model('Suppression', suppressionSchema);\n\nexport default Suppression;\n",
+      "server\\src\\middleware\\authorize.js": "/**\n * Middleware to restrict route access based on user role.\n * Must be used AFTER the `auth` middleware.\n * \n * @param {...string} roles - Allowed roles (e.g., 'admin', 'manager')\n */\nconst authorize = (...roles) => {\n    return (req, res, next) => {\n        if (!req.user || !req.user.role) {\n            return res.status(401).json({ error: 'Not authenticated or user role not found' });\n        }\n\n        if (!roles.includes(req.user.role)) {\n            return res.status(403).json({ error: `Forbidden: This action requires one of the following roles: ${roles.join(', ')}` });\n        }\n\n        next();\n    };\n};\n\nexport default authorize;\n",
+      "client\\src\\api\\client.js": "import axios from 'axios';\n\nconst api = axios.create({\n    baseURL: '/api',\n    headers: { 'Content-Type': 'application/json' },\n});\n\n// Attach JWT token\napi.interceptors.request.use((config) => {\n    const token = localStorage.getItem('automindz_token');\n    if (token) config.headers.Authorization = `Bearer ${token}`;\n    return config;\n});\n\n// Handle 401\napi.interceptors.response.use(\n    (res) => res,\n    (error) => {\n        if (error.response?.status === 401) {\n            localStorage.removeItem('automindz_token');\n            localStorage.removeItem('automindz_user');\n            window.location.href = '/login';\n        }\n        return Promise.reject(error);\n    }\n);\n\nexport default api;\n",
+      "server\\src\\models\\Template.js": "import mongoose from 'mongoose';\n\nconst templateSchema = new mongoose.Schema({\n    userId: {\n        type: mongoose.Schema.Types.ObjectId,\n        ref: 'User',\n        required: true,\n    },\n    name: {\n        type: String,\n        required: true,\n        trim: true,\n    },\n    subject: { type: String, default: '' },\n    htmlBody: { type: String, default: '' },\n    plainBody: { type: String, default: '' },\n    category: {\n        type: String,\n        enum: ['cold-outreach', 'follow-up', 'newsletter', 'transactional', 'custom'],\n        default: 'custom',\n    },\n    tags: [String],\n}, {\n    timestamps: true,\n});\n\nconst Template = mongoose.model('Template', templateSchema);\n\nexport default Template;\n",
+      "client\\eslint.config.js": "import js from '@eslint/js'\nimport globals from 'globals'\nimport reactHooks from 'eslint-plugin-react-hooks'\nimport reactRefresh from 'eslint-plugin-react-refresh'\nimport { defineConfig, globalIgnores } from 'eslint/config'\n\nexport default defineConfig([\n  globalIgnores(['dist']),\n  {\n    files: ['**/*.{js,jsx}'],\n    extends: [\n      js.configs.recommended,\n      reactHooks.configs.flat.recommended,\n      reactRefresh.configs.vite,\n    ],\n    languageOptions: {\n      ecmaVersion: 2020,\n      globals: globals.browser,\n      parserOptions: {\n        ecmaVersion: 'latest',\n        ecmaFeatures: { jsx: true },\n        sourceType: 'module',\n      },\n    },\n    rules: {\n      'no-unused-vars': ['error', { varsIgnorePattern: '^[A-Z_]' }],\n    },\n  },\n])\n",
+      "client\\src\\context\\ThemeContext.jsx": "import { createContext, useContext, useState, useEffect } from 'react';\n\nconst ThemeContext = createContext(null);\n\nexport const useTheme = () => useContext(ThemeContext);\n\nexport function ThemeProvider({ children }) {\n    const [dark, setDark] = useState(() => {\n        const saved = localStorage.getItem('automindz_theme');\n        return saved ? saved === 'dark' : window.matchMedia('(prefers-color-scheme: dark)').matches;\n    });\n\n    useEffect(() => {\n        document.documentElement.classList.toggle('dark', dark);\n        localStorage.setItem('automindz_theme', dark ? 'dark' : 'light');\n    }, [dark]);\n\n    const toggle = () => setDark(d => !d);\n\n    return (\n        <ThemeContext.Provider value={{ dark, toggle }}>\n            {children}\n        </ThemeContext.Provider>\n    );\n}\n",
+      "server\\scripts\\checkErrors.js": "import mongoose from 'mongoose';\nimport connectDB from '../src/config/db.js';\nimport EmailLog from '../src/models/EmailLog.js';\nimport Campaign from '../src/models/Campaign.js';\n\nconst checkLogs = async () => {\n    await connectDB();\n    \n    console.log(\"--- Latest Failed Email Logs ---\");\n    const logs = await EmailLog.find({ status: 'failed' }).sort({ createdAt: -1 }).limit(5);\n    for (const log of logs) {\n        console.log(`To: ${log.to}, Error: ${log.error}, Date: ${log.createdAt}`);\n    }\n\n    console.log(\"\\n--- Latest Campaigns ---\");\n    const campaigns = await Campaign.find().sort({ createdAt: -1 }).limit(3);\n    for (const c of campaigns) {\n        console.log(`Campaign: ${c.name}, Status: ${c.status}, Stats:`, c.stats);\n    }\n    \n    process.exit(0);\n};\n\ncheckLogs().catch(console.error);\n",
+      "server\\src\\models\\Sequence.js": "import mongoose from 'mongoose';\n\nconst stepSchema = new mongoose.Schema({\n    stepNumber: { type: Number, required: true },\n    delayDays: { type: Number, required: true, default: 0 },\n    subject: { type: String, trim: true }, // Optional for follow-ups\n    body: { type: String, required: true },\n}, { _id: true });\n\nconst sequenceSchema = new mongoose.Schema({\n    userId: {\n        type: mongoose.Schema.Types.ObjectId,\n        ref: 'User',\n        required: true,\n    },\n    name: {\n        type: String,\n        required: true,\n        trim: true,\n    },\n    steps: [stepSchema],\n    isArchived: { type: Boolean, default: false },\n}, {\n    timestamps: true,\n});\n\nsequenceSchema.index({ userId: 1, isArchived: 1 });\n\nconst Sequence = mongoose.model('Sequence', sequenceSchema);\n\nexport default Sequence;\n",
+      "server\\src\\models\\Note.js": "import mongoose from 'mongoose';\n\nconst noteSchema = new mongoose.Schema({\n    userId: {\n        type: mongoose.Schema.Types.ObjectId,\n        ref: 'User',\n        required: true,\n    },\n    contactId: {\n        type: mongoose.Schema.Types.ObjectId,\n        ref: 'Contact',\n        required: true,\n    },\n    campaignId: {\n        type: mongoose.Schema.Types.ObjectId,\n        ref: 'Campaign',\n    },\n    content: {\n        type: String,\n        required: true,\n        trim: true,\n    },\n    isPinned: { type: Boolean, default: false },\n    type: {\n        type: String,\n        enum: ['note', 'call', 'meeting', 'task', 'reminder'],\n        default: 'note',\n    },\n}, {\n    timestamps: true,\n});\n\nnoteSchema.index({ contactId: 1, createdAt: -1 });\nnoteSchema.index({ userId: 1, type: 1 });\n\nconst Note = mongoose.model('Note', noteSchema);\n\nexport default Note;\n",
+      "server\\scripts\\makeAdmin.js": "import mongoose from 'mongoose';\nimport connectDB from '../src/config/db.js';\nimport User from '../src/models/User.js';\n\n/**\n * Usage: node scripts/makeAdmin.js <email>\n * Promotes a specific user to admin role.\n */\nconst makeAdmin = async () => {\n    const email = process.argv[2];\n    if (!email) {\n        console.error('Usage: node scripts/makeAdmin.js <email>');\n        process.exit(1);\n    }\n\n    try {\n        await connectDB();\n        console.log('Connected to MongoDB');\n\n        const user = await User.findOne({ email: email.toLowerCase() });\n        if (!user) {\n            console.error(`User with email \"${email}\" not found.`);\n            process.exit(1);\n        }\n\n        user.role = 'admin';\n        await user.save();\n        console.log(`✅ User ${user.email} promoted to Admin.`);\n        process.exit(0);\n    } catch (error) {\n        console.error('Error:', error);\n        process.exit(1);\n    }\n};\n\nmakeAdmin();\n",
+      "server\\src\\routes\\chatbot.js": "import { Router } from 'express';\nimport auth from '../middleware/auth.js';\nimport aiRateLimit from '../middleware/aiRateLimit.js';\nimport { askChatbot } from '../services/chatbot.js';\n\nconst router = Router();\n\n// Ask the chatbot a question\nrouter.post('/ask', auth, aiRateLimit, async (req, res) => {\n    try {\n        const { question } = req.body;\n        if (!question || !question.trim()) {\n            return res.status(400).json({ error: 'Please ask a question' });\n        }\n\n        // SECURITY FIX [HIGH-4]: Limit chatbot question length to prevent large payload abuse\n        if (question.length > 2000) {\n            return res.status(400).json({ error: 'Question too long (max 2000 characters).' });\n        }\n\n        const result = await askChatbot(req.user.id, question.trim());\n        res.json({ answer: result.answer });\n    } catch (error) {\n        console.error('Chatbot error:', error.message);\n        res.status(500).json({ error: error.message || 'Chatbot failed to respond' });\n    }\n});\n\nexport default router;\n",
+      "server\\src\\models\\EmailLog.js": "import mongoose from 'mongoose';\n\nconst emailLogSchema = new mongoose.Schema({\n    campaignId: {\n        type: mongoose.Schema.Types.ObjectId,\n        ref: 'Campaign',\n    },\n    contactId: {\n        type: mongoose.Schema.Types.ObjectId,\n        ref: 'Contact',\n    },\n    accountId: {\n        type: mongoose.Schema.Types.ObjectId,\n        ref: 'GmailAccount',\n    },\n    userId: {\n        type: mongoose.Schema.Types.ObjectId,\n        ref: 'User',\n        required: true,\n    },\n    to: { type: String, required: true },\n    subject: String,\n    status: {\n        type: String,\n        enum: ['queued', 'sent', 'failed', 'bounced'],\n        default: 'queued',\n    },\n    trackingId: { type: String, unique: true },\n    messageId: String,\n    gmailMessageId: String,\n    gmailThreadId: String,\n    sentAt: Date,\n    error: String,\n    isFollowUp: { type: Boolean, default: false },\n    followUpIndex: Number,\n    abVariant: { type: String, enum: ['A', 'B'], default: 'A' },\n}, {\n    timestamps: true,\n});\n\nemailLogSchema.index({ campaignId: 1, status: 1 });\n\nconst EmailLog = mongoose.model('EmailLog', emailLogSchema);\n\nexport default EmailLog;\n",
+      "server\\src\\config\\redis.js": "import Redis from 'ioredis';\nimport env from './env.js';\n\nlet redis = null;\n\n/**\n * Get the current Redis instance (may be null if not connected).\n */\nexport const getRedis = () => redis;\n\nconst connectRedis = () => {\n    try {\n        const redisOpts = {\n            maxRetriesPerRequest: null,\n            enableReadyCheck: false,\n            retryStrategy(times) {\n                if (times > 3) {\n                    console.warn('⚠ Redis unavailable — queue features disabled');\n                    return null;\n                }\n                return Math.min(times * 200, 2000);\n            },\n        };\n\n        // Upstash uses rediss:// (TLS) — ioredis needs explicit tls option\n        if (env.REDIS_URL.startsWith('rediss://')) {\n            redisOpts.tls = { rejectUnauthorized: false };\n        }\n\n        redis = new Redis(env.REDIS_URL, redisOpts);\n\n        redis.on('connect', () => console.log('✓ Redis connected'));\n        redis.on('error', (err) => console.warn('⚠ Redis error:', err.message));\n\n        return redis;\n    } catch (error) {\n        console.warn('⚠ Redis connection failed:', error.message);\n        return null;\n    }\n};\n\nexport { redis, connectRedis };\n",
+      "server\\src\\models\\Link.js": "import mongoose from 'mongoose';\n\nconst linkSchema = new mongoose.Schema({\n    userId: {\n        type: mongoose.Schema.Types.ObjectId,\n        ref: 'User',\n        required: true,\n    },\n\n    contactId: {\n        type: mongoose.Schema.Types.ObjectId,\n        ref: 'Contact',\n    },\n    campaignId: {\n        type: mongoose.Schema.Types.ObjectId,\n        ref: 'Campaign',\n    },\n    targetUrl: {\n        type: String,\n        required: true,\n        trim: true,\n    },\n    linkUrl: {\n        type: String,\n        default: '',\n        trim: true,\n    },\n    anchorText: { type: String, default: '', trim: true },\n    status: {\n        type: String,\n        enum: ['pending', 'live', 'removed', 'broken', 'nofollow'],\n        default: 'pending',\n    },\n    lastCheckedAt: { type: Date },\n    firstFoundAt: { type: Date },\n    removedAt: { type: Date },\n    checkHistory: [{\n        checkedAt: { type: Date, default: Date.now },\n        status: String,\n        httpStatus: Number,\n    }],\n    notes: { type: String, default: '' },\n}, {\n    timestamps: true,\n});\n\nlinkSchema.index({ userId: 1, status: 1 });\nlinkSchema.index({ campaignId: 1 });\nlinkSchema.index({ contactId: 1 });\n\nconst Link = mongoose.model('Link', linkSchema);\n\nexport default Link;\n",
+      "server\\src\\utils\\validators.js": "/**\n * Stricter email validation\n * Checks: no consecutive dots, valid local part, TLD 2-63 chars\n */\nexport const isValidEmail = (email) => {\n    if (!email || typeof email !== 'string') return false;\n    const str = email.trim().toLowerCase();\n    if (str.length > 254) return false;\n    // RFC-compliant-ish regex: local@domain.tld\n    const re = /^[a-zA-Z0-9.!#$%&'*+/=?^_`{|}~-]+@[a-zA-Z0-9](?:[a-zA-Z0-9-]{0,61}[a-zA-Z0-9])?(?:\\.[a-zA-Z0-9](?:[a-zA-Z0-9-]{0,61}[a-zA-Z0-9])?)*\\.[a-zA-Z]{2,63}$/;\n    if (!re.test(str)) return false;\n    // No consecutive dots in local part\n    const [local] = str.split('@');\n    if (local.includes('..')) return false;\n    return true;\n};\n\n/**\n * Check if email is a role-based address\n */\nexport const isRoleBasedEmail = (email) => {\n    const rolePrefixes = [\n        'info', 'hello', 'contact', 'press', 'support', 'editorial',\n        'admin', 'advertising', 'sales', 'help', 'team', 'office',\n        'hr', 'jobs', 'careers', 'billing', 'abuse', 'postmaster',\n        'webmaster', 'noreply', 'no-reply',\n    ];\n    const prefix = email.split('@')[0].toLowerCase();\n    return rolePrefixes.includes(prefix);\n};\n\n/**\n * Sanitize email\n */\nexport const sanitizeEmail = (email) => {\n    return String(email).toLowerCase().trim();\n};\n",
+      "server\\src\\utils\\csv.js": "import fs from 'fs';\nimport csvParser from 'csv-parser';\nimport { Readable } from 'stream';\n\n/**\n * Parse a CSV file buffer into an array of objects\n */\nexport const parseCSV = (buffer) => {\n    return new Promise((resolve, reject) => {\n        const results = [];\n        const stream = Readable.from(buffer.toString());\n        stream\n            .pipe(csvParser())\n            .on('data', (row) => results.push(row))\n            .on('end', () => resolve(results))\n            .on('error', (err) => reject(err));\n    });\n};\n\n/**\n * Parse CSV text string into array of objects\n */\nexport const parseCSVText = (text) => {\n    return new Promise((resolve, reject) => {\n        const results = [];\n        const stream = Readable.from(text);\n        stream\n            .pipe(csvParser())\n            .on('data', (row) => results.push(row))\n            .on('end', () => resolve(results))\n            .on('error', (err) => reject(err));\n    });\n};\n\n/**\n * Deduplicate contacts by email\n */\nexport const deduplicateByEmail = (contacts) => {\n    const seen = new Set();\n    return contacts.filter((contact) => {\n        const email = (contact.email || '').toLowerCase().trim();\n        if (!email || seen.has(email)) return false;\n        seen.add(email);\n        return true;\n    });\n};\n",
+      "server\\src\\models\\Team.js": "import mongoose from 'mongoose';\n\nconst memberSchema = new mongoose.Schema({\n    userId: { type: mongoose.Schema.Types.ObjectId, ref: 'User' },\n    email: { type: String, required: true, lowercase: true, trim: true },\n    role: {\n        type: String,\n        enum: ['owner', 'admin', 'member', 'viewer'],\n        default: 'member',\n    },\n    status: {\n        type: String,\n        enum: ['pending', 'active', 'removed'],\n        default: 'pending',\n    },\n    invitedBy: { type: mongoose.Schema.Types.ObjectId, ref: 'User' },\n    invitedAt: { type: Date, default: Date.now },\n    joinedAt: Date,\n}, { _id: true });\n\nconst teamSchema = new mongoose.Schema({\n    name: {\n        type: String,\n        required: true,\n        trim: true,\n    },\n    ownerId: {\n        type: mongoose.Schema.Types.ObjectId,\n        ref: 'User',\n        required: true,\n    },\n    members: [memberSchema],\n    settings: {\n        allowMemberInvites: { type: Boolean, default: false },\n        shareContacts: { type: Boolean, default: true },\n        shareTemplates: { type: Boolean, default: true },\n        shareCampaigns: { type: Boolean, default: false },\n    },\n}, {\n    timestamps: true,\n});\n\nteamSchema.index({ ownerId: 1 });\nteamSchema.index({ 'members.userId': 1 });\nteamSchema.index({ 'members.email': 1 });\n\nconst Team = mongoose.model('Team', teamSchema);\n\nexport default Team;\n",
+      "server\\src\\utils\\mergetags.js": "/**\n * Replace merge tags like {{name}}, {{company}} etc. with contact data\n */\nexport const replaceMergeTags = (text, contact) => {\n    if (!text || !contact) return text;\n\n    let result = text;\n\n    // Standard fields\n    result = result.replace(/\\{\\{name\\}\\}/gi, contact.name || '');\n    result = result.replace(/\\{\\{email\\}\\}/gi, contact.email || '');\n    result = result.replace(/\\{\\{company\\}\\}/gi, contact.company || '');\n    result = result.replace(/\\{\\{first_name\\}\\}/gi, (contact.name || '').split(' ')[0] || '');\n    result = result.replace(/\\{\\{last_name\\}\\}/gi, (contact.name || '').split(' ').slice(1).join(' ') || '');\n\n    // Custom fields\n    if (contact.customFields) {\n        const fields = contact.customFields instanceof Map\n            ? Object.fromEntries(contact.customFields)\n            : contact.customFields;\n\n        for (const [key, value] of Object.entries(fields)) {\n            const regex = new RegExp(`\\\\{\\\\{${key}\\\\}\\\\}`, 'gi');\n            result = result.replace(regex, value || '');\n        }\n    }\n\n    // Clean up any remaining unresolved tags\n    result = result.replace(/\\{\\{[^}]+\\}\\}/g, '');\n\n    return result;\n};\n\n/**\n * Extract all merge tags from a text\n */\nexport const extractMergeTags = (text) => {\n    if (!text) return [];\n    const matches = text.match(/\\{\\{([^}]+)\\}\\}/g) || [];\n    return [...new Set(matches.map(m => m.replace(/[{}]/g, '')))];\n};\n",
+      "server\\src\\models\\SmartList.js": "import mongoose from 'mongoose';\n\nconst filterConditionSchema = new mongoose.Schema({\n    field: {\n        type: String,\n        required: true,\n        enum: ['tag', 'source', 'pipelineStage', 'lastEmailed', 'emailCount', 'isUnsubscribed', 'company', 'createdAt'],\n    },\n    operator: {\n        type: String,\n        required: true,\n        enum: ['equals', 'not_equals', 'contains', 'not_contains', 'greater_than', 'less_than', 'before', 'after', 'is_empty', 'is_not_empty'],\n    },\n    value: { type: mongoose.Schema.Types.Mixed },\n}, { _id: false });\n\nconst smartListSchema = new mongoose.Schema({\n    userId: {\n        type: mongoose.Schema.Types.ObjectId,\n        ref: 'User',\n        required: true,\n    },\n    campaignId: {\n        type: mongoose.Schema.Types.ObjectId,\n        ref: 'Campaign',\n    },\n    name: {\n        type: String,\n        required: true,\n        trim: true,\n    },\n    description: { type: String, default: '', trim: true },\n    color: { type: String, default: '#435AFF' },\n    icon: { type: String, default: 'list' },\n    filters: [filterConditionSchema],\n    matchType: {\n        type: String,\n        enum: ['all', 'any'],\n        default: 'all',\n    },\n    cachedCount: { type: Number, default: 0 },\n    lastRefreshedAt: { type: Date },\n}, {\n    timestamps: true,\n});\n\nsmartListSchema.index({ userId: 1 });\n\nconst SmartList = mongoose.model('SmartList', smartListSchema);\n\nexport default SmartList;\n",
+      "server\\src\\utils\\crypto.js": "import CryptoJS from 'crypto-js';\nimport env from '../config/env.js';\n\nconst key = env.ENCRYPTION_KEY;\n// SECURITY FIX [MEDIUM-1]: Throw error if ENCRYPTION_KEY is missing\nif (!key) throw new Error('ENCRYPTION_KEY not configured');\n\n// --- AES-256 Encryption for tokens at rest ---\n\nexport const encrypt = (text) => {\n    if (!text) return '';\n    return 'enc:' + CryptoJS.AES.encrypt(text, key).toString();\n};\n\nexport const decrypt = (ciphertext) => {\n    if (!ciphertext) return '';\n    // Only decrypt if it was encrypted by us\n    if (!ciphertext.startsWith('enc:')) return ciphertext;\n    const raw = ciphertext.slice(4);\n    const bytes = CryptoJS.AES.decrypt(raw, key);\n    return bytes.toString(CryptoJS.enc.Utf8);\n};\n\n// --- HMAC-signed OAuth state parameter ---\n\nconst hmacKey = env.JWT_SECRET || 'dev-secret-change-me';\n\n/**\n * Create a signed state token: userId.hmacSignature\n */\nexport const signState = (userId) => {\n    const sig = CryptoJS.HmacSHA256(userId, hmacKey).toString();\n    return `${userId}.${sig}`;\n};\n\n/**\n * Verify a signed state token. Returns userId if valid, null if tampered.\n */\nexport const verifyState = (state) => {\n    if (!state || !state.includes('.')) return null;\n    const dotIndex = state.indexOf('.');\n    const userId = state.substring(0, dotIndex);\n    const sig = state.substring(dotIndex + 1);\n    const expected = CryptoJS.HmacSHA256(userId, hmacKey).toString();\n    if (sig !== expected) return null;\n    return userId;\n};\n",
+      "server\\src\\models\\Task.js": "import mongoose from 'mongoose';\n\nconst taskSchema = new mongoose.Schema({\n    userId: {\n        type: mongoose.Schema.Types.ObjectId,\n        ref: 'User',\n        required: true,\n    },\n    teamId: {\n        type: mongoose.Schema.Types.ObjectId,\n        ref: 'Team',\n    },\n    assignedTo: {\n        type: mongoose.Schema.Types.ObjectId,\n        ref: 'User',\n    },\n    assignedBy: {\n        type: mongoose.Schema.Types.ObjectId,\n        ref: 'User',\n    },\n    contactId: {\n        type: mongoose.Schema.Types.ObjectId,\n        ref: 'Contact',\n    },\n    campaignId: {\n        type: mongoose.Schema.Types.ObjectId,\n        ref: 'Campaign',\n    },\n    title: {\n        type: String,\n        required: true,\n        trim: true,\n    },\n    description: { type: String, default: '' },\n    type: {\n        type: String,\n        enum: ['follow_up', 'call', 'meeting', 'review', 'outreach', 'other'],\n        default: 'other',\n    },\n    priority: {\n        type: String,\n        enum: ['low', 'medium', 'high', 'urgent'],\n        default: 'medium',\n    },\n    status: {\n        type: String,\n        enum: ['todo', 'in_progress', 'done', 'cancelled'],\n        default: 'todo',\n    },\n    dueDate: Date,\n    completedAt: Date,\n}, {\n    timestamps: true,\n});\n\ntaskSchema.index({ userId: 1, status: 1 });\ntaskSchema.index({ assignedTo: 1, status: 1 });\ntaskSchema.index({ teamId: 1 });\ntaskSchema.index({ dueDate: 1 });\n\nconst Task = mongoose.model('Task', taskSchema);\n\nexport default Task;\n",
+      "server\\src\\routes\\ai.js": "import { Router } from 'express';\nimport auth from '../middleware/auth.js';\nimport aiRateLimit from '../middleware/aiRateLimit.js';\nimport * as gemini from '../services/gemini.js';\n\nconst router = Router();\n\nrouter.post('/generate', auth, aiRateLimit, async (req, res) => {\n    try {\n        const { action, ...params } = req.body;\n\n        let result;\n        switch (action) {\n            case 'cold-email':\n                result = await gemini.generateColdEmail(params);\n                break;\n            case 'rewrite':\n                result = await gemini.rewriteEmail(params);\n                break;\n            case 'improve-tone':\n                result = await gemini.improveTone(params);\n                break;\n            case 'subject-lines':\n                result = await gemini.generateSubjectLines(params);\n                break;\n            case 'personalize':\n                result = await gemini.personalizeEmail(params);\n                break;\n            case 'follow-up':\n                result = await gemini.generateFollowUp(params);\n                break;\n            case 'spam-check':\n                result = await gemini.spamScoreCheck(params);\n                break;\n            default:\n                return res.status(400).json({ error: `Unknown action: ${action}` });\n        }\n\n        res.json({ result, aiUsage: req.aiUsage });\n    } catch (error) {\n        res.status(500).json({ error: error.message || 'AI generation failed' });\n    }\n});\n\nexport default router;\n\n",
+      "server\\src\\middleware\\planLimits.js": "import User from '../models/User.js';\n\n/**\n * Plan limits configuration\n */\nconst PLAN_LIMITS = {\n    free: { emailsPerDay: 50, contacts: 200, accounts: 1, ai: false, aiCallsPerDay: 0, followUpSteps: 0 },\n    starter: { emailsPerDay: 200, contacts: 2000, accounts: 2, ai: 'basic', aiCallsPerDay: 50, followUpSteps: 2 },\n    growth: { emailsPerDay: 1000, contacts: 10000, accounts: 5, ai: 'full', aiCallsPerDay: 200, followUpSteps: 5 },\n    pro: { emailsPerDay: 5000, contacts: 50000, accounts: 15, ai: 'full', aiCallsPerDay: 999999, followUpSteps: 999 },\n};\n\nexport { PLAN_LIMITS };\n\n/**\n * Middleware to attach plan limits to request\n */\nconst planLimits = async (req, res, next) => {\n    try {\n        const user = await User.findById(req.user.id).select('plan planExpiresAt').lean();\n        if (!user) return res.status(401).json({ error: 'User not found' });\n\n        let plan = user.plan || 'free';\n\n        // Check if paid plan has expired\n        if (plan !== 'free' && user.planExpiresAt && new Date(user.planExpiresAt) < new Date()) {\n            plan = 'free';\n            await User.findByIdAndUpdate(req.user.id, { plan: 'free' });\n        }\n\n        req.plan = plan;\n        req.planLimits = PLAN_LIMITS[plan] || PLAN_LIMITS.free;\n        next();\n    } catch (error) {\n        console.error('Plan limits middleware error:', error);\n        // SECURITY FIX [HIGH-3]: Do not bypass plan limits on DB error\n        return res.status(503).json({ error: 'Service temporarily unavailable. Please try again.' });\n    }\n};\n\nexport default planLimits;\n",
+      "server\\src\\models\\Activity.js": "import mongoose from 'mongoose';\n\nconst activitySchema = new mongoose.Schema({\n    userId: {\n        type: mongoose.Schema.Types.ObjectId,\n        ref: 'User',\n        required: true,\n    },\n    teamId: {\n        type: mongoose.Schema.Types.ObjectId,\n        ref: 'Team',\n    },\n    type: {\n        type: String,\n        enum: [\n            'campaign_created', 'campaign_sent', 'campaign_completed',\n            'contact_added', 'contact_updated',\n            'email_sent', 'email_opened', 'email_replied',\n            'task_created', 'task_completed',\n            'team_invite', 'team_join',\n            'note_added',\n            'template_created',\n        ],\n        required: true,\n    },\n    title: { type: String, required: true },\n    description: { type: String, default: '' },\n    metadata: {\n        type: mongoose.Schema.Types.Mixed,\n        default: {},\n    },\n    // References\n    campaignId: { type: mongoose.Schema.Types.ObjectId, ref: 'Campaign' },\n    contactId: { type: mongoose.Schema.Types.ObjectId, ref: 'Contact' },\n    taskId: { type: mongoose.Schema.Types.ObjectId, ref: 'Task' },\n}, {\n    timestamps: true,\n});\n\nactivitySchema.index({ userId: 1, createdAt: -1 });\nactivitySchema.index({ teamId: 1, createdAt: -1 });\n\n// Helper to create activity entries easily\nactivitySchema.statics.log = async function (data) {\n    try {\n        return await this.create(data);\n    } catch {\n        // Silent fail — activity logging should never crash the app\n    }\n};\n\nconst Activity = mongoose.model('Activity', activitySchema);\n\nexport default Activity;\n",
+      "server\\src\\config\\db.js": "import mongoose from 'mongoose';\nimport env from './env.js';\n\n\n\nconst connectDB = async () => {\n    // Try connecting to the configured MongoDB first\n    try {\n        const conn = await mongoose.connect(env.MONGODB_URI, {\n            serverSelectionTimeoutMS: 5000,\n        });\n        console.log(`✓ MongoDB connected: ${conn.connection.host}`);\n        return;\n    } catch {\n        console.warn('⚠ Could not connect to MongoDB at', env.MONGODB_URI);\n    }\n\n    // Fallback: start a local in-memory MongoDB ONLY in development\n    if (env.NODE_ENV === 'production') {\n        console.error('⛔ CRITICAL: MongoDB connection failed in Production mode.');\n        console.error('  -> Please ensure your MONGODB_URI is correct in Render Environment Variables.');\n        console.error('  -> Please ensure your MongoDB Atlas Network Access allows 0.0.0.0/0');\n        process.exit(1);\n    }\n\n    try {\n        console.log('⏳ Starting local in-memory MongoDB...');\n        const { MongoMemoryServer } = await import('mongodb-memory-server');\n\n        const mongod = await MongoMemoryServer.create();\n\n        const uri = mongod.getUri();\n        await mongoose.connect(uri);\n        console.log('✓ Local in-memory MongoDB started at', uri);\n        console.log('  ⚠ Data will not persist across restarts. Install MongoDB for persistence.');\n    } catch (error) {\n        console.error('✗ MongoDB connection failed:', error.message);\n        console.error('  Please install MongoDB or set a valid MONGODB_URI in .env');\n        process.exit(1);\n    }\n};\n\nexport default connectDB;\n",
+      "server\\src\\models\\InboxMessage.js": "import mongoose from 'mongoose';\n\nconst inboxMessageSchema = new mongoose.Schema({\n    userId: {\n        type: mongoose.Schema.Types.ObjectId,\n        ref: 'User',\n        required: true,\n    },\n    accountId: {\n        type: mongoose.Schema.Types.ObjectId,\n        ref: 'GmailAccount',\n    },\n    contactId: {\n        type: mongoose.Schema.Types.ObjectId,\n        ref: 'Contact',\n    },\n    campaignId: {\n        type: mongoose.Schema.Types.ObjectId,\n        ref: 'Campaign',\n    },\n    emailLogId: {\n        type: mongoose.Schema.Types.ObjectId,\n        ref: 'EmailLog',\n    },\n    gmailMessageId: { type: String },\n    gmailThreadId: { type: String },\n    direction: {\n        type: String,\n        enum: ['inbound', 'outbound'],\n        required: true,\n    },\n    from: { type: String, required: true },\n    to: { type: String, required: true },\n    subject: { type: String, default: '' },\n    snippet: { type: String, default: '' },\n    htmlBody: { type: String, default: '' },\n    plainBody: { type: String, default: '' },\n    receivedAt: { type: Date, default: Date.now },\n    isRead: { type: Boolean, default: false },\n    isStarred: { type: Boolean, default: false },\n    needsReply: { type: Boolean, default: false },\n    repliedAt: { type: Date },\n    labels: [String],\n}, {\n    timestamps: true,\n});\n\ninboxMessageSchema.index({ userId: 1, direction: 1, isRead: 1 });\ninboxMessageSchema.index({ userId: 1, needsReply: 1 });\ninboxMessageSchema.index({ userId: 1, gmailThreadId: 1 });\ninboxMessageSchema.index({ contactId: 1 });\ninboxMessageSchema.index({ campaignId: 1 });\n\nconst InboxMessage = mongoose.model('InboxMessage', inboxMessageSchema);\n\nexport default InboxMessage;\n",
+      "client\\src\\context\\AuthContext.jsx": "import { createContext, useContext, useState, useEffect } from 'react';\nimport api from '../api/client';\n\nconst AuthContext = createContext(null);\n\nexport const useAuth = () => useContext(AuthContext);\n\nexport function AuthProvider({ children }) {\n    const [user, setUser] = useState(null);\n    const [token, setToken] = useState(localStorage.getItem('automindz_token'));\n    const [loading, setLoading] = useState(true);\n\n    useEffect(() => {\n        if (token) {\n            setLoading(true);\n            api.get('/auth/me')\n                .then(res => setUser(res.data.user))\n                .catch(() => { logout(); })\n                .finally(() => setLoading(false));\n        } else {\n            setLoading(false);\n        }\n    }, [token]);\n\n    const login = async (email, password) => {\n        const res = await api.post('/auth/login', { email, password });\n        localStorage.setItem('automindz_token', res.data.token);\n        setToken(res.data.token);\n        setUser(res.data.user);\n        return res.data;\n    };\n\n    const register = async (name, email, password) => {\n        const res = await api.post('/auth/register', { name, email, password });\n        localStorage.setItem('automindz_token', res.data.token);\n        setToken(res.data.token);\n        setUser(res.data.user);\n        return res.data;\n    };\n\n    // For Google OAuth — receives JWT token directly\n    const setTokenAndUser = (jwtToken) => {\n        localStorage.setItem('automindz_token', jwtToken);\n        setToken(jwtToken);\n    };\n\n    const logout = () => {\n        localStorage.removeItem('automindz_token');\n        setToken(null);\n        setUser(null);\n    };\n\n    return (\n        <AuthContext.Provider value={{ user, token, loading, login, register, logout, setTokenAndUser, isAuthenticated: !!user }}>\n            {children}\n        </AuthContext.Provider>\n    );\n}\n",
+      "server\\src\\routes\\admin.js": "import { Router } from 'express';\nimport User from '../models/User.js';\nimport auth from '../middleware/auth.js';\nimport { apiLimiter } from '../middleware/rateLimit.js';\n\nconst router = Router();\n\n// Middleware to check for Admin role\nconst isAdmin = (req, res, next) => {\n    if (req.user && req.user.role === 'admin') {\n        next();\n    } else {\n        res.status(403).json({ error: 'Access denied: Requires admin privileges' });\n    }\n};\n\n// Apply auth and rate limiting to all admin routes\nrouter.use(auth, apiLimiter, isAdmin);\n\n// Get summary admin stats\nrouter.get('/stats', async (req, res) => {\n    try {\n        const totalUsers = await User.countDocuments();\n        const verifiedUsers = await User.countDocuments({ isVerified: true });\n        const proUsers = await User.countDocuments({ plan: 'pro' });\n\n        res.json({\n            success: true,\n            totalUsers,\n            verifiedUsers,\n            proUsers,\n        });\n    } catch (err) {\n        res.status(500).json({ error: 'Failed to fetch admin stats' });\n    }\n});\n\n// Get users (paginated)\nrouter.get('/users', async (req, res) => {\n    try {\n        const { page = 1, limit = 50 } = req.query;\n        // SECURITY FIX [LOW-1]: Bound query parameters for limits\n        const safeLimit = Math.min(parseInt(limit) || 50, 100);\n        const skip = (parseInt(page) - 1) * safeLimit;\n\n        const users = await User.find({})\n            .select('-password -__v -verificationToken -resetPasswordToken -resetPasswordExpires')\n            .sort({ createdAt: -1 })\n            .skip(skip)\n            .limit(safeLimit);\n\n        const total = await User.countDocuments();\n\n        res.json({ success: true, users, total, page: parseInt(page), pages: Math.ceil(total / safeLimit) });\n    } catch (err) {\n        res.status(500).json({ error: 'Failed to fetch users' });\n    }\n});\n\nexport default router;\n",
+      "server\\src\\models\\Contact.js": "import mongoose from 'mongoose';\n\nconst contactSchema = new mongoose.Schema({\n    userId: {\n        type: mongoose.Schema.Types.ObjectId,\n        ref: 'User',\n        required: true,\n    },\n    campaignId: {\n        type: mongoose.Schema.Types.ObjectId,\n        ref: 'Campaign',\n    },\n    email: {\n        type: String,\n        required: true,\n        lowercase: true,\n        trim: true,\n    },\n    name: { type: String, default: '', trim: true },\n    company: { type: String, default: '', trim: true },\n    website: { type: String, default: '', trim: true },\n    phone: { type: String, default: '', trim: true },\n    linkedIn: { type: String, default: '', trim: true },\n    twitter: { type: String, default: '', trim: true },\n    customFields: {\n        type: Map,\n        of: String,\n        default: {},\n    },\n    tags: [String],\n    source: {\n        type: String,\n        enum: ['csv', 'manual', 'finder', 'api', 'extension'],\n        default: 'manual',\n    },\n    lists: [String],\n    pipelineStage: { type: String, default: 'Identified' },\n    pipelineStageMovedAt: { type: Date },\n    assignedTo: {\n        type: mongoose.Schema.Types.ObjectId,\n        ref: 'User',\n    },\n    isUnsubscribed: { type: Boolean, default: false },\n    unsubscribedAt: Date,\n    lastEmailed: Date,\n    lastContactedAt: Date,\n    emailCount: { type: Number, default: 0 },\n    enrichment: {\n        domainAuthority: { type: Number },\n        domainRating: { type: Number },\n        monthlyTraffic: { type: Number },\n        enrichedAt: { type: Date },\n    },\n    notesCount: { type: Number, default: 0 },\n}, {\n    timestamps: true,\n});\n\ncontactSchema.index({ userId: 1, email: 1 }, { unique: true });\ncontactSchema.index({ userId: 1, campaignId: 1, pipelineStage: 1 });\ncontactSchema.index({ userId: 1, tags: 1 });\n\nconst Contact = mongoose.model('Contact', contactSchema);\n\nexport default Contact;\n\n",
+      "server\\src\\config\\env.js": "import dotenv from 'dotenv';\nimport { fileURLToPath } from 'url';\nimport { dirname, resolve } from 'path';\n\nconst __filename = fileURLToPath(import.meta.url);\nconst __dirname = dirname(__filename);\n\ndotenv.config({ path: resolve(__dirname, '../../../.env') });\n\nconst env = {\n    PORT: process.env.PORT || 5000,\n    NODE_ENV: process.env.NODE_ENV || 'development',\n    MONGODB_URI: process.env.MONGODB_URI || 'mongodb://localhost:27017/automindz',\n    REDIS_URL: process.env.REDIS_URL || 'redis://localhost:6379',\n    JWT_SECRET: process.env.JWT_SECRET || 'dev-secret-change-me',\n    JWT_EXPIRES_IN: process.env.JWT_EXPIRES_IN || '7d',\n    ENCRYPTION_KEY: process.env.ENCRYPTION_KEY,\n    GEMINI_API_KEY: process.env.GEMINI_API_KEY,\n    APP_URL: process.env.APP_URL || 'http://localhost:5173',\n    SERVER_URL: process.env.SERVER_URL || 'http://localhost:5000',\n    // Stripe\n    STRIPE_SECRET_KEY: process.env.STRIPE_SECRET_KEY || '',\n    STRIPE_WEBHOOK_SECRET: process.env.STRIPE_WEBHOOK_SECRET || '',\n    STRIPE_PRICE_STARTER: process.env.STRIPE_PRICE_STARTER || '',\n    STRIPE_PRICE_GROWTH: process.env.STRIPE_PRICE_GROWTH || '',\n    STRIPE_PRICE_PRO: process.env.STRIPE_PRICE_PRO || '',\n    // Google OAuth2\n    GOOGLE_CLIENT_ID: process.env.GOOGLE_CLIENT_ID || '',\n    GOOGLE_CLIENT_SECRET: process.env.GOOGLE_CLIENT_SECRET || '',\n    GOOGLE_REDIRECT_URI: process.env.GOOGLE_REDIRECT_URI || '',\n    // Admin\n    ADMIN_EMAILS: process.env.ADMIN_EMAILS || '',\n    // Sentry\n    SENTRY_DSN: process.env.SENTRY_DSN || '',\n};\n\n// SECURITY FIX [MEDIUM-1]: Enforce required secrets in production with hard exits\nif (env.NODE_ENV === 'production') {\n    if (!env.JWT_SECRET || env.JWT_SECRET === 'dev-secret-change-me') {\n        console.error('⛔ FATAL: JWT_SECRET not set or using insecure default in production!');\n        process.exit(1);\n    }\n    if (!env.ENCRYPTION_KEY) {\n        console.error('⛔ FATAL: ENCRYPTION_KEY not set in production!');\n        process.exit(1);\n    }\n}\n\nexport default env;\n",
+      "server\\src\\models\\User.js": "import mongoose from 'mongoose';\nimport bcrypt from 'bcryptjs';\n\nconst userSchema = new mongoose.Schema({\n    email: {\n        type: String,\n        required: true,\n        unique: true,\n        lowercase: true,\n        trim: true,\n    },\n    password: {\n        type: String,\n        minlength: 6,\n    },\n    googleId: {\n        type: String,\n        sparse: true,\n    },\n    name: {\n        type: String,\n        required: true,\n        trim: true,\n    },\n    role: {\n        type: String,\n        enum: ['admin', 'manager', 'user', 'agent'],\n        default: 'user',\n    },\n    settings: {\n        defaultDelay: { type: Number, default: 5 },\n        defaultDailyLimit: { type: Number, default: 200 },\n        timezone: { type: String, default: 'UTC' },\n    },\n    plan: {\n        type: String,\n        enum: ['free', 'starter', 'growth', 'pro'],\n        default: 'free',\n    },\n    stripeCustomerId: { type: String, default: '' },\n    stripeSubscriptionId: { type: String, default: '' },\n    planExpiresAt: { type: Date },\n    aiCallsToday: { type: Number, default: 0 },\n    aiCallsResetAt: { type: Date, default: Date.now },\n    isVerified: { type: Boolean, default: false },\n    verificationToken: { type: String },\n    resetPasswordToken: { type: String },\n    resetPasswordExpires: { type: Date },\n}, {\n    timestamps: true,\n});\n\nuserSchema.pre('save', async function (next) {\n    if (!this.isModified('password') || !this.password) return next();\n    this.password = await bcrypt.hash(this.password, 12);\n    next();\n});\n\nuserSchema.methods.comparePassword = async function (candidatePassword) {\n    if (!this.password) return false;\n    return bcrypt.compare(candidatePassword, this.password);\n};\n\nuserSchema.methods.toJSON = function () {\n    const obj = this.toObject();\n    delete obj.password;\n    delete obj.verificationToken;\n    delete obj.resetPasswordToken;\n    delete obj.resetPasswordExpires;\n    return obj;\n};\n\nconst User = mongoose.model('User', userSchema);\n\nexport default User;\n",
+      "server\\src\\routes\\tracking.js": "import { Router } from 'express';\nimport { recordOpen, recordClick, recordUnsubscribe, recordBounce } from '../services/tracking.js';\n\nconst router = Router();\n\n// Tracking pixel (1x1 transparent GIF)\nconst PIXEL = Buffer.from('R0lGODlhAQABAIAAAAAAAP///yH5BAEAAAAALAAAAAABAAEAAAIBRAA7', 'base64');\n\nrouter.get('/:trackingId/open', async (req, res) => {\n    try {\n        await recordOpen(req.params.trackingId, req.ip, req.headers['user-agent']);\n    } catch { /* silent */ }\n\n    res.set({\n        'Content-Type': 'image/gif',\n        'Content-Length': PIXEL.length,\n        'Cache-Control': 'no-store, no-cache, must-revalidate, proxy-revalidate',\n        'Pragma': 'no-cache',\n        'Expires': '0',\n    });\n    res.send(PIXEL);\n});\n\n// Click tracking redirect\nrouter.get('/:trackingId/click', async (req, res) => {\n    const { url } = req.query;\n\n    // SECURITY: Validate URL to prevent open redirect attacks\n    let safeUrl = '/';\n    try {\n        if (url) {\n            const parsed = new URL(url);\n            if (parsed.protocol === 'http:' || parsed.protocol === 'https:') {\n                safeUrl = url;\n            }\n        }\n    } catch { /* invalid URL, redirect to home */ }\n\n    try {\n        await recordClick(req.params.trackingId, safeUrl, req.ip, req.headers['user-agent']);\n    } catch { /* silent */ }\n\n    res.redirect(safeUrl);\n});\n\n// Bounce webhook (requires shared secret)\nrouter.post('/webhook/bounce', async (req, res) => {\n    try {\n        // SECURITY: Validate webhook secret to prevent unauthenticated access\n        const webhookSecret = req.headers['x-webhook-secret'];\n        const expectedSecret = process.env.BOUNCE_WEBHOOK_SECRET;\n        if (!expectedSecret || !webhookSecret || webhookSecret !== expectedSecret) {\n            return res.status(401).json({ ok: false, error: 'Unauthorized' });\n        }\n\n        const { trackingId } = req.body;\n        if (trackingId) await recordBounce(trackingId);\n        res.json({ ok: true });\n    } catch {\n        res.json({ ok: false });\n    }\n});\n\nexport default router;\n",
+      "server\\src\\services\\sse.js": "import { EventEmitter } from 'events';\n\nclass SSEManager extends EventEmitter {\n    constructor() {\n        super();\n        // userClients maps userId (string) -> Set of active Response objects\n        this.userClients = new Map();\n        \n        // Listen to internal events to broadcast\n        this.on('broadcast', ({ userId, event, payload }) => {\n            this.sendEventToUser(userId, event, payload);\n        });\n\n        // BUG FIX [BUG-5]: Prevent connection leakage with heartbeat\n        setInterval(() => {\n            for (const [userId, clients] of this.userClients.entries()) {\n                for (const res of clients) {\n                    try {\n                        res.write(': heartbeat\\n\\n');\n                    } catch (err) {\n                        clients.delete(res);\n                        if (clients.size === 0) this.userClients.delete(userId);\n                    }\n                }\n            }\n        }, 30000);\n    }\n\n    addClient(userId, res) {\n        const id = userId.toString();\n        if (!this.userClients.has(id)) {\n            this.userClients.set(id, new Set());\n        }\n        this.userClients.get(id).add(res);\n\n        // Remove client when they disconnect\n        res.on('close', () => {\n            const clients = this.userClients.get(id);\n            if (clients) {\n                clients.delete(res);\n                if (clients.size === 0) {\n                    this.userClients.delete(id);\n                }\n            }\n        });\n    }\n\n    sendEventToUser(userId, event, payload) {\n        const id = userId.toString();\n        const clients = this.userClients.get(id);\n        if (clients) {\n            const dataString = `event: ${event}\\ndata: ${JSON.stringify(payload)}\\n\\n`;\n            for (const res of clients) {\n                try {\n                    res.write(dataString);\n                } catch (err) {\n                    console.error('Failed to write SSE to client:', err);\n                }\n            }\n        }\n    }\n}\n\nconst sse = new SSEManager();\nexport default sse;\n",
+      "client\\src\\pages\\Tools.jsx": "import { Link } from 'react-router-dom';\nimport { Globe, Activity, CheckSquare, ListFilter, Link as LinkIcon, MessageSquare } from 'lucide-react';\n\nconst tools = [\n    { name: 'SEO Tools', path: '/seo', icon: Globe, desc: 'Analyze domain authority and backlinks' },\n    { name: 'Chatbot', path: '/chatbot', icon: MessageSquare, desc: 'Manage your AI chatbot assistant' },\n    { name: 'Smart Lists', path: '/smart-lists', icon: ListFilter, desc: 'Dynamic contact segments' },\n    { name: 'Links', path: '/links', icon: LinkIcon, desc: 'Track your acquired backlinks' },\n    { name: 'Tasks', path: '/tasks', icon: CheckSquare, desc: 'Manage your daily to-dos' },\n    { name: 'Activity', path: '/activity', icon: Activity, desc: 'View global team activity' },\n];\n\nexport default function Tools() {\n    return (\n        <div className=\"space-y-6\">\n            <div>\n                <h1 className=\"text-3xl font-bold text-surface-900 dark:text-white\">Tools</h1>\n                <p className=\"text-surface-500 mt-1\">Extra utilities and integrations for your workspace</p>\n            </div>\n\n            <div className=\"grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-6\">\n                {tools.map(tool => (\n                    <Link key={tool.path} to={tool.path} className=\"glass-card p-6 flex items-start gap-4 hover:shadow-md transition-all group\">\n                        <div className=\"w-12 h-12 rounded-xl bg-primary-50 dark:bg-primary-500/10 flex items-center justify-center text-primary-500 group-hover:scale-110 transition-transform\">\n                            <tool.icon className=\"w-6 h-6\" />\n                        </div>\n                        <div>\n                            <h3 className=\"font-semibold text-lg text-surface-900 dark:text-white group-hover:text-primary-500 transition-colors\">\n                                {tool.name}\n                            </h3>\n                            <p className=\"text-sm text-surface-500 mt-1\">{tool.desc}</p>\n                        </div>\n                    </Link>\n                ))}\n            </div>\n        </div>\n    );\n}\n",
+      "server\\src\\routes\\activity.js": "import { Router } from 'express';\nimport auth from '../middleware/auth.js';\nimport Activity from '../models/Activity.js';\nimport Team from '../models/Team.js';\n\nconst router = Router();\n\n// Get activity feed\nrouter.get('/', auth, async (req, res) => {\n    try {\n        const { page = 1, limit = 50, type } = req.query;\n\n        const query = { userId: req.user.id };\n        if (type) query.type = type;\n\n        const activities = await Activity.find(query)\n            .sort({ createdAt: -1 })\n            .skip((page - 1) * limit)\n            .limit(parseInt(limit))\n            .populate('campaignId', 'name')\n            .populate('contactId', 'name email')\n            .populate('taskId', 'title status')\n            .lean();\n\n        const total = await Activity.countDocuments(query);\n\n        res.json({\n            activities,\n            total,\n            page: parseInt(page),\n            pages: Math.ceil(total / parseInt(limit)),\n        });\n    } catch (error) {\n        console.error('Activity feed error:', error);\n        res.status(500).json({ error: 'Failed to fetch activity feed' });\n    }\n});\n\n// Get team activity feed\nrouter.get('/team', auth, async (req, res) => {\n    try {\n        const { page = 1, limit = 50 } = req.query;\n\n        // Find user's team\n        const team = await Team.findOne({\n            $or: [\n                { ownerId: req.user.id },\n                { 'members.userId': req.user.id, 'members.status': 'active' },\n            ]\n        });\n\n        if (!team) return res.json({ activities: [], total: 0 });\n\n        const activities = await Activity.find({ teamId: team._id })\n            .sort({ createdAt: -1 })\n            .skip((page - 1) * limit)\n            .limit(parseInt(limit))\n            .populate('userId', 'name email')\n            .populate('campaignId', 'name')\n            .populate('contactId', 'name email')\n            .lean();\n\n        const total = await Activity.countDocuments({ teamId: team._id });\n\n        res.json({\n            activities,\n            total,\n            page: parseInt(page),\n            pages: Math.ceil(total / parseInt(limit)),\n        });\n    } catch (error) {\n        res.status(500).json({ error: 'Failed to fetch team activity' });\n    }\n});\n\nexport default router;\n",
+      "client\\src\\pages\\GoogleAuthSuccess.jsx": "import { useEffect } from 'react';\nimport { useNavigate, useSearchParams } from 'react-router-dom';\nimport { useAuth } from '../context/AuthContext';\nimport { Zap } from 'lucide-react';\nimport api from '../api/client'; // BUG FIX: need api client\n\n/**\n * This page handles the redirect from Google OAuth.\n * It receives the JWT token from the URL, stores it, and redirects to dashboard.\n */\nexport default function GoogleAuthSuccess() {\n    const [searchParams] = useSearchParams();\n    const navigate = useNavigate();\n    const { setTokenAndUser, isAuthenticated } = useAuth();\n\n    useEffect(() => {\n        const token = searchParams.get('token');\n        const code = searchParams.get('code');\n\n        if (token) {\n            // Backward compatibility if server didn't use code yet\n            setTokenAndUser(token);\n        } else if (code) {\n            // SECURITY FIX [CRITICAL-2]: Exchange code for token securely\n            api.get(`/auth/google/token?code=${code}`)\n                .then(res => {\n                    setTokenAndUser(res.data.token);\n                })\n                .catch(err => {\n                    console.error('Code exchange failed:', err);\n                    navigate('/login?error=google_auth_failed', { replace: true });\n                });\n        } else {\n            navigate('/login?error=google_auth_failed', { replace: true });\n        }\n    }, [searchParams, setTokenAndUser, navigate]); // BUG FIX [BUG-4]: dependencies\n\n    useEffect(() => {\n        if (isAuthenticated) {\n            navigate('/dashboard', { replace: true });\n        }\n    }, [isAuthenticated, navigate]);\n\n    return (\n        <div className=\"min-h-screen flex items-center justify-center bg-surface-50 dark:bg-surface-950\">\n            <div className=\"text-center animate-in\">\n                <div className=\"w-16 h-16 mx-auto mb-4 rounded-2xl bg-gradient-to-br from-primary-500 to-accent-500 flex items-center justify-center\">\n                    <Zap className=\"w-8 h-8 text-white\" />\n                </div>\n                <h2 className=\"text-xl font-semibold text-surface-900 dark:text-white mb-2\">Signing you in...</h2>\n                <div className=\"w-8 h-8 mx-auto border-4 border-primary-500 border-t-transparent rounded-full animate-spin\" />\n            </div>\n        </div>\n    );\n}\n",
+      "server\\src\\services\\campaignScheduler.js": "import cron from 'node-cron';\nimport Campaign from '../models/Campaign.js';\nimport { enqueueCampaign } from './queue.js';\n\n/**\n * Campaign scheduler — auto-launches scheduled campaigns and handles warmup re-enqueue.\n * Runs every minute.\n */\nconst runCampaignScheduler = async () => {\n    try {\n        const now = new Date();\n\n        // 1. Launch scheduled campaigns whose time has arrived\n        const scheduledCampaigns = await Campaign.find({\n            status: 'scheduled',\n            scheduledAt: { $lte: now },\n        });\n\n        for (const campaign of scheduledCampaigns) {\n            try {\n                console.log(`🚀 Auto-launching scheduled campaign: \"${campaign.name}\"`);\n                await enqueueCampaign(campaign);\n            } catch (error) {\n                console.error(`✗ Failed to launch scheduled campaign \"${campaign.name}\":`, error.message);\n                // Don't crash the scheduler — continue with other campaigns\n            }\n        }\n\n        // 2. Warmup mode: re-enqueue daily batch for running warmup campaigns\n        //    Only runs at the start of each day (check if it's the first minute of the hour between 8-9am)\n        const hour = now.getHours();\n        const minute = now.getMinutes();\n        if (hour === 8 && minute === 0) {\n            const warmupCampaigns = await Campaign.find({\n                status: 'running',\n                warmupMode: true,\n                'recipients.status': 'pending',\n            });\n\n            for (const campaign of warmupCampaigns) {\n                const pendingCount = campaign.recipients.filter(r => r.status === 'pending').length;\n                if (pendingCount === 0) continue;\n\n                try {\n                    console.log(`🔥 Warmup re-enqueue for \"${campaign.name}\" (${pendingCount} pending)`);\n                    await enqueueCampaign(campaign);\n                } catch (error) {\n                    console.error(`✗ Warmup re-enqueue failed for \"${campaign.name}\":`, error.message);\n                }\n            }\n        }\n    } catch (error) {\n        console.error('✗ Campaign scheduler error:', error.message);\n    }\n};\n\nexport const startCampaignScheduler = () => {\n    // Check every minute for scheduled campaigns\n    cron.schedule('* * * * *', () => {\n        runCampaignScheduler();\n    });\n\n    console.log('✓ Campaign scheduler started (checks every minute)');\n\n    // Run once on startup\n    setTimeout(() => runCampaignScheduler(), 3000);\n};\n",
+      "server\\src\\models\\GmailAccount.js": "import mongoose from 'mongoose';\nimport { encrypt, decrypt } from '../utils/crypto.js';\n\nconst gmailAccountSchema = new mongoose.Schema({\n    userId: {\n        type: mongoose.Schema.Types.ObjectId,\n        ref: 'User',\n        required: true,\n    },\n    email: {\n        type: String,\n        required: true,\n        lowercase: true,\n    },\n    displayName: String,\n    scriptUrl: {\n        type: String,\n        default: '',\n    },\n    connectionType: {\n        type: String,\n        enum: ['script', 'oauth'],\n        default: 'script',\n    },\n    // OAuth2 tokens (encrypted at rest via pre-save hook)\n    accessToken: { type: String, default: '' },\n    refreshToken: { type: String, default: '' },\n    tokenExpiresAt: { type: Date },\n    dailySentCount: {\n        type: Number,\n        default: 0,\n    },\n    dailyLimit: {\n        type: Number,\n        default: 200,\n    },\n    lastResetDate: {\n        type: Date,\n        default: Date.now,\n    },\n    isActive: {\n        type: Boolean,\n        default: true,\n    },\n    health: {\n        type: String,\n        enum: ['good', 'warning', 'critical'],\n        default: 'good',\n    },\n    bounceCount: { type: Number, default: 0 },\n    totalSent: { type: Number, default: 0 },\n}, {\n    timestamps: true,\n});\n\n// --- Auto-encrypt tokens before saving ---\ngmailAccountSchema.pre('save', function (next) {\n    if (this.isModified('accessToken') && this.accessToken && !this.accessToken.startsWith('enc:')) {\n        this.accessToken = encrypt(this.accessToken);\n    }\n    if (this.isModified('refreshToken') && this.refreshToken && !this.refreshToken.startsWith('enc:')) {\n        this.refreshToken = encrypt(this.refreshToken);\n    }\n    next();\n});\n\n// --- Auto-decrypt tokens after reading ---\nconst decryptTokens = (doc) => {\n    if (!doc) return;\n    if (doc.accessToken) doc.accessToken = decrypt(doc.accessToken);\n    if (doc.refreshToken) doc.refreshToken = decrypt(doc.refreshToken);\n};\n\ngmailAccountSchema.post('findOne', decryptTokens);\ngmailAccountSchema.post('find', (docs) => { docs.forEach(decryptTokens); });\ngmailAccountSchema.post('save', decryptTokens);\n\n// Strip sensitive fields from API responses\ngmailAccountSchema.methods.toJSON = function () {\n    const obj = this.toObject();\n    delete obj.accessToken;\n    delete obj.refreshToken;\n    delete obj.scriptUrl;\n    return obj;\n};\n\ngmailAccountSchema.index({ userId: 1, email: 1 }, { unique: true });\n\nconst GmailAccount = mongoose.model('GmailAccount', gmailAccountSchema);\n\nexport default GmailAccount;\n"
+    }
+  },
+  "detection": {
+    "languages": [
+      {
+        "name": "JavaScript",
+        "extension": ".js",
+        "icon": "⚡",
+        "color": "#F7DF1E",
+        "file_count": 71,
+        "percentage": 57.7,
+        "run_command": "node {file}",
+        "install_command": "npm install"
+      },
+      {
+        "name": "JavaScript (React JSX)",
+        "extension": ".jsx",
+        "icon": "⚛️",
+        "color": "#61DAFB",
+        "file_count": 42,
+        "percentage": 34.1,
+        "run_command": "npm start",
+        "install_command": "npm install"
+      },
+      {
+        "name": "Markdown",
+        "extension": ".md",
+        "icon": "📝",
+        "color": "#083FA1",
+        "file_count": 3,
+        "percentage": 2.4,
+        "run_command": "Documentation file",
+        "install_command": ""
+      },
+      {
+        "name": "JSON",
+        "extension": ".json",
+        "icon": "📋",
+        "color": "#292929",
+        "file_count": 3,
+        "percentage": 2.4,
+        "run_command": "Data/Config file",
+        "install_command": ""
+      },
+      {
+        "name": "CSS",
+        "extension": ".css",
+        "icon": "🎨",
+        "color": "#1572B6",
+        "file_count": 2,
+        "percentage": 1.6,
+        "run_command": "Linked with HTML",
+        "install_command": ""
+      },
+      {
+        "name": "YAML (Config)",
+        "extension": ".yml",
+        "icon": "📄",
+        "color": "#CB171E",
+        "file_count": 1,
+        "percentage": 0.8,
+        "run_command": "Config file - not executable",
+        "install_command": ""
+      },
+      {
+        "name": "HTML",
+        "extension": ".html",
+        "icon": "🌐",
+        "color": "#E34F26",
+        "file_count": 1,
+        "percentage": 0.8,
+        "run_command": "Open in browser",
+        "install_command": ""
+      }
+    ],
+    "frameworks": [
+      {
+        "name": "Docker",
+        "language": "Docker",
+        "icon": "🐳",
+        "confidence": 100,
+        "run_command": "docker build -t app . && docker run -p 8000:8000 app",
+        "setup_steps": [
+          "docker build -t myapp .",
+          "docker run -p 8000:8000 myapp"
+        ],
+        "matched_rules": 1
+      },
+      {
+        "name": "Docker Compose",
+        "language": "Docker",
+        "icon": "🐳",
+        "confidence": 50,
+        "run_command": "docker-compose up",
+        "setup_steps": [
+          "docker-compose up --build"
+        ],
+        "matched_rules": 1
+      }
+    ],
+    "databases": [],
+    "project_type": {
+      "type": "JavaScript Project",
+      "icon": "⚡",
+      "description": ""
+    },
+    "entry_points": [
+      {
+        "path": "server\\src\\index.js",
+        "name": "index.js",
+        "language": "JavaScript",
+        "icon": "⚡",
+        "run_command": "node index.js"
+      },
+      {
+        "path": "client\\src\\App.jsx",
+        "name": "App.jsx",
+        "language": "JavaScript (React JSX)",
+        "icon": "⚛️",
+        "run_command": "npm start"
+      }
+    ],
+    "env_files": {
+      "has_env": false,
+      "has_example": false,
+      "variables": [],
+      "warning": false,
+      "note": false
+    },
+    "docker": {
+      "has_dockerfile": true,
+      "has_compose": true,
+      "details": {
+        "services": [
+          "mongodb",
+          "ports",
+          "redis",
+          "ports",
+          "server",
+          "build",
+          "ports",
+          "env_file",
+          "depends_on",
+          "environment",
+          "client",
+          "build",
+          "ports",
+          "depends_on",
+          "mongo_data"
+        ],
+        "base_image": "node:20-alpine",
+        "exposed_ports": [
+          "80"
+        ]
+      }
+    },
+    "readme": "# AutoMindz — Email Outreach + Contact Finder\n\nAI-powered email outreach platform with built-in contact finder, tracking, and multi-Gmail support.\n\n## Features\n\n- **Bulk & Single Email Sending** via Gmail API (OAuth2)\n- **AI Email Composer** powered by Google Gemini\n- **Rich Text Editor** with merge tags, HTML mode, and preview\n- **Contact Finder** — crawl websites for publicly visible emails\n- **Tracking** — open tracking, click tracking, unsubscribe\n- **Multi-Gmail Account** support with automatic rotation\n- **Campaign Management** — draft, schedule, pause, resume, A/B test\n- **Analytics Dashboard** with charts\n- **Dark/Light Mode** UI\n- **GDPR-ready** contact management\n- **Docker-ready** deployment\n\n## 🚀 Quick Start (Super Easy!)\n\n### Prerequisites\n\n- [Node.js 20+](https://nodejs.org) — download and install\n- [MongoDB](https://www.mongodb.com/try/download/community) — running locally or use [MongoDB Atlas](https://www.mongodb.com/atlas) (free tier)\n- [Redis](https://github.com/tporadowski/redis/releases) — download Redis for Windows\n\n### Step 1: Configure `.env`\n\nOpen the `.env` file and fill in your credentials:\n\n| Variable | Where to get it |\n|---|---|\n| `GOOGLE_CLIENT_ID` | [Google Cloud Console](https://console.cloud.google.com) → APIs → Credentials |\n| `GOOGLE_CLIENT_SECRET` | Same as above |\n| `GEMINI_API_KEY` | [Google AI Studio](https://aistudio.google.com/apikey) |\n| `JWT_SECRET` | Any random string (e.g., `mysecretkey123`) |\n\n### Step 2: Run!\n\n**Just double-click `start.bat`** — that's it! 🎉\n\nIt will:\n- ✅ Check if Node.js is installed\n- ✅ Auto-install dependencies (first time only)\n- ✅ Start the backend server\n- ✅ Start the frontend\n- ✅ Open your browser to http://localhost:5173\n\n### Other Scripts\n\n| Script | What it does |\n|---|---|\n| `start.bat` | 🚀 Start everything (double-click to run) |\n| `stop.bat` | 🛑 Stop all running servers |\n| `install.bat` | 📦 Manually install/update dependencies |\n\n### Manual Start (if you prefer)\n\n```bash\n# Terminal 1 - Backend\ncd server && npm run dev\n\n# Terminal 2 - Frontend\ncd client && npm run dev\n```\n\nVisit http://localhost:5173\n\n### Docker\n\n```bash\ndocker-compose up --build\n```\n\n## Environment Variables\n\nSee `.env.example` for all required variables. Key ones:\n\n| Variable | Description |\n|---|---|\n| `GOOGLE_CLIENT_ID` | Google OAuth2 Client ID |\n| `GOOGLE_CLIENT_SECRET` | Google OAuth2 Client Secret |\n| `GEMINI_API_KEY` | Google Gemini API Key |\n| `JWT_SECRET` | Secret for JWT tokens |\n| `ENCRYPTION_KEY` | AES-256 key for token encryption |\n\n## Tech Stack\n\n**Backend:** Node.js, Express, Mongoose, Nodemailer, Bull, Redis\n**Frontend:** React (Vite), TailwindCSS v4, TipTap, Recharts\n**Database:** MongoDB\n**AI:** Google Gemini\n",
+    "has_tests": {
+      "has_tests": false,
+      "test_file_count": 0,
+      "test_files": []
+    },
+    "has_ci_cd": {
+      "has_ci_cd": false,
+      "ci_files": []
+    }
+  },
+  "ai": {
+    "success": true,
+    "provider": "Fallback (No AI)",
+    "analysis": {
+      "summary": "Docker, Docker Compose based JavaScript Project using JavaScript, JavaScript (React JSX), Markdown.",
+      "architecture": "",
+      "what_it_does": [
+        "Analyze code files for detailed features"
+      ],
+      "tech_stack": {
+        "backend": "JavaScript",
+        "frontend": "JavaScript",
+        "database": null,
+        "caching": null,
+        "other": "Docker"
+      },
+      "prerequisites": [
+        "JavaScript",
+        "JavaScript (React JSX)",
+        "Markdown",
+        "JSON",
+        "CSS"
+      ],
+      "setup_steps": [
+        {
+          "step": 1,
+          "command": "npm install",
+          "description": "Install JavaScript dependencies"
+        }
+      ],
+      "run_commands": [
+        {
+          "label": "JavaScript Server",
+          "command": "node index.js",
+          "port": 8000,
+          "url": "http://localhost:8000"
+        },
+        {
+          "label": "JavaScript (React JSX) Server",
+          "command": "npm start",
+          "port": 8000,
+          "url": "http://localhost:8000"
+        },
+        {
+          "label": "Docker Compose",
+          "command": "docker-compose up --build",
+          "port": null,
+          "url": null
+        }
+      ],
+      "environment_notes": "No special environment setup detected",
+      "api_endpoints": [],
+      "warnings": [],
+      "tips": [
+        "Read README.md for project-specific instructions"
+      ],
+      "difficulty_level": "Medium",
+      "estimated_setup_time": "5-15 minutes",
+      "good_for_learning": true,
+      "production_ready": false,
+      "_note": "Basic analysis without AI. Add API keys for detailed analysis."
+    },
+    "error": "No AI provider available. Set GEMINI_API_KEY or GROQ_API_KEY in .env file."
+  },
+  "is_git": true,
+  "input_path": "https://github.com/amansiddiqui2703/AutoMindz-Digital-Labs.git"
+}

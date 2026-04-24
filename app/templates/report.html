@@ -1,0 +1,381 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Report - {{ r.project_name }}</title>
+    <link rel="stylesheet" href="/static/css/style.css">
+    <link href="https://fonts.googleapis.com/css2?family=JetBrains+Mono:wght@400;700&family=Inter:wght@400;600;800&display=swap" rel="stylesheet">
+    <script src="https://cdn.jsdelivr.net/npm/chart.js"></script>
+</head>
+<body class="report-body">
+
+    <div class="report-container">
+
+        <!-- ══════ HEADER ══════ -->
+        <header class="report-header">
+            <div>
+                <h1>{{ detection.project_type.icon }} {{ r.project_name }}</h1>
+                <p class="tagline">{{ detection.project_type.type }} &bull; {{ scan.total_files }} files &bull; {{ scan.total_size_human }}</p>
+            </div>
+            <div class="header-actions">
+                <button class="btn-secondary" onclick="window.print()">🖨️ Print</button>
+                <a href="/" class="btn-primary">&larr; New Analysis</a>
+            </div>
+        </header>
+
+
+        <!-- ══════ AI SUMMARY ══════ -->
+        {% set ai_summary = ai.get("summary", "") if ai else "" %}
+        {% set ai_provider = r.get("ai", {}).get("provider", "Offline") %}
+        {% set ai_difficulty = ai.get("difficulty_level", "") if ai else "" %}
+        {% set ai_time = ai.get("estimated_setup_time", "") if ai else "" %}
+        {% set ai_learning = ai.get("good_for_learning", None) if ai else None %}
+        {% set ai_prod = ai.get("production_ready", None) if ai else None %}
+
+        <section class="card card-ai">
+            <div class="card-title">
+                <span>🤖 AI Summary</span>
+                <span class="ai-provider">{{ ai_provider }}</span>
+            </div>
+            <p class="ai-summary-text">{{ ai_summary if ai_summary else "Summary available nahi hai. API keys check karo." }}</p>
+
+            <div class="meta-tags">
+                {% if ai_difficulty %}
+                <span class="meta-tag tag-difficulty">{{ ai_difficulty }}</span>
+                {% endif %}
+                {% if ai_time %}
+                <span class="meta-tag tag-time">⏱️ {{ ai_time }}</span>
+                {% endif %}
+                {% if ai_learning == true %}
+                <span class="meta-tag tag-learning">📚 Good for Learning</span>
+                {% elif ai_learning == false %}
+                <span class="meta-tag tag-learning">⚠️ Advanced</span>
+                {% endif %}
+                {% if ai_prod == true %}
+                <span class="meta-tag tag-prod">🟢 Production Ready</span>
+                {% elif ai_prod == false %}
+                <span class="meta-tag tag-prod">🔴 Not Production Ready</span>
+                {% endif %}
+            </div>
+        </section>
+
+
+        <!-- ══════ TECH STACK GRID ══════ -->
+        {% set languages_list = detection.get("languages", []) %}
+        {% set frameworks_list = detection.get("frameworks", []) %}
+        {% set databases_list = detection.get("databases", []) %}
+        {% set docker_info = detection.get("docker", {}) %}
+        {% set tests_info = detection.get("has_tests", {}) %}
+        {% set cicd_info = detection.get("has_ci_cd", {}) %}
+        {% set env_info = detection.get("env_files", {}) %}
+
+        <div class="grid-3">
+
+            <!-- Languages -->
+            <section class="card">
+                <div class="card-title">📊 Languages</div>
+                {% if languages_list %}
+                <div class="chart-container">
+                    <canvas id="langChart"></canvas>
+                </div>
+                <ul class="tech-list">
+                    {% for lang in languages_list[:6] %}
+                    <li>
+                        <span class="dot" style="background:{{ lang.color }}"></span>
+                        {{ lang.icon }} {{ lang.name }}
+                        <span class="pct">{{ lang.percentage }}%</span>
+                    </li>
+                    {% endfor %}
+                </ul>
+                {% else %}
+                <p class="empty-text">No languages detected</p>
+                {% endif %}
+            </section>
+
+            <!-- Frameworks -->
+            <section class="card">
+                <div class="card-title">🧩 Frameworks</div>
+                {% if frameworks_list %}
+                <ul class="fw-list">
+                    {% for fw in frameworks_list[:8] %}
+                    <li class="fw-item">
+                        <div class="fw-name">{{ fw.icon }} {{ fw.name }}</div>
+                        <div class="fw-bar-container">
+                            <div class="fw-bar" style="width: {{ fw.confidence }}%; background: #4f46e5;"></div>
+                        </div>
+                        <div class="fw-pct">{{ fw.confidence }}%</div>
+                    </li>
+                    {% endfor %}
+                </ul>
+                {% else %}
+                <p class="empty-text">No specific framework detected</p>
+                {% endif %}
+            </section>
+
+            <!-- Database & Infra -->
+            <section class="card">
+                <div class="card-title">🗄️ Database & Infra</div>
+                {% if databases_list %}
+                <ul class="tech-list">
+                    {% for db in databases_list %}
+                    <li>
+                        {{ db.icon }} {{ db.name }}
+                        {% if db.default_port %}
+                        <span class="pct">:{{ db.default_port }}</span>
+                        {% endif %}
+                    </li>
+                    {% endfor %}
+                </ul>
+                {% else %}
+                <p class="empty-text">No database detected</p>
+                {% endif %}
+
+                <div class="infra-section">
+                    {% set has_df = docker_info.get("has_dockerfile", false) %}
+                    {% set has_dc = docker_info.get("has_compose", false) %}
+                    {% set has_test = tests_info.get("has_tests", false) %}
+                    {% set test_count = tests_info.get("test_file_count", 0) %}
+                    {% set has_ci = cicd_info.get("has_ci_cd", false) %}
+
+                    <div class="infra-item {% if has_df %}active{% endif %}">
+                        🐳 Dockerfile {% if has_df %}✅{% endif %}
+                    </div>
+                    <div class="infra-item {% if has_dc %}active{% endif %}">
+                        🐳 Docker Compose {% if has_dc %}✅{% endif %}
+                    </div>
+                    <div class="infra-item {% if has_test %}active{% endif %}">
+                        🧪 Tests {% if has_test %}✅ ({{ test_count }}){% endif %}
+                    </div>
+                    <div class="infra-item {% if has_ci %}active{% endif %}">
+                        ⚙️ CI/CD {% if has_ci %}✅{% endif %}
+                    </div>
+                </div>
+            </section>
+        </div>
+
+
+        <!-- ══════ SETUP & RUN COMMANDS ══════ -->
+        {% set setup_steps = ai.get("setup_steps", []) if ai else [] %}
+        {% set run_commands = ai.get("run_commands", []) if ai else [] %}
+
+        <div class="grid-2">
+
+            <!-- Setup Steps -->
+            <section class="card card-terminal">
+                <div class="card-title">🚀 Setup Steps</div>
+                {% if setup_steps %}
+                <div class="terminal">
+                    <div class="terminal-header">
+                        <span class="terminal-dot red"></span>
+                        <span class="terminal-dot yellow"></span>
+                        <span class="terminal-dot green"></span>
+                        <span class="terminal-title">bash</span>
+                    </div>
+                    <div class="terminal-body">
+                        {% for step in setup_steps %}
+                        <div class="cmd-line">
+                            <span class="cmd-comment"># Step {{ step.step }}: {{ step.description }}</span>
+                            <div class="cmd-input" onclick="copyCmd(this)">
+                                <span class="cmd-prompt">$</span> {{ step.command }}
+                                <span class="copy-icon">📋</span>
+                            </div>
+                        </div>
+                        {% endfor %}
+                    </div>
+                </div>
+                {% else %}
+                <p class="empty-text">No setup steps available</p>
+                {% endif %}
+            </section>
+
+            <!-- Run Commands -->
+            <section class="card card-terminal">
+                <div class="card-title">▶️ Run Commands</div>
+                {% if run_commands %}
+                <div class="terminal">
+                    <div class="terminal-header">
+                        <span class="terminal-dot red"></span>
+                        <span class="terminal-dot yellow"></span>
+                        <span class="terminal-dot green"></span>
+                        <span class="terminal-title">runner</span>
+                    </div>
+                    <div class="terminal-body">
+                        {% for cmd in run_commands %}
+                        <div class="run-box">
+                            <div class="run-label">{{ cmd.label }}</div>
+                            <div class="cmd-input" onclick="copyCmd(this)">
+                                <span class="cmd-prompt">$</span> {{ cmd.command }}
+                                <span class="copy-icon">📋</span>
+                            </div>
+                            {% if cmd.port %}
+                            <div class="run-url">🔗 http://localhost:{{ cmd.port }}</div>
+                            {% endif %}
+                        </div>
+                        {% endfor %}
+                    </div>
+                </div>
+                {% else %}
+                <p class="empty-text">No run commands detected</p>
+                {% endif %}
+            </section>
+        </div>
+
+
+        <!-- ══════ FEATURES ══════ -->
+        {% set features = ai.get("what_it_does", []) if ai else [] %}
+        {% if features %}
+        <section class="card">
+            <div class="card-title">✨ Features (What it does)</div>
+            <div class="features-grid">
+                {% for feature in features %}
+                <div class="feature-item">✔️ {{ feature }}</div>
+                {% endfor %}
+            </div>
+        </section>
+        {% endif %}
+
+
+        <!-- ══════ PREREQUISITES ══════ -->
+        {% set prereqs = ai.get("prerequisites", []) if ai else [] %}
+        {% if prereqs %}
+        <section class="card">
+            <div class="card-title">📋 Prerequisites (Pehle ye install karo)</div>
+            <div class="prereq-grid">
+                {% for pre in prereqs %}
+                <div class="prereq-item">📦 {{ pre }}</div>
+                {% endfor %}
+            </div>
+        </section>
+        {% endif %}
+
+
+        <!-- ══════ ENV & WARNINGS ══════ -->
+        {% set env_vars = env_info.get("variables", []) %}
+        {% set env_warning = env_info.get("warning", "") %}
+        {% set env_note_text = env_info.get("note", "") %}
+        {% set ai_env_notes = ai.get("environment_notes", "") if ai else "" %}
+        {% set ai_warnings = ai.get("warnings", []) if ai else [] %}
+        {% set ai_tips = ai.get("tips", []) if ai else [] %}
+
+        {% if env_vars or ai_env_notes or env_warning or env_note_text or ai_warnings or ai_tips %}
+        <div class="grid-2">
+
+            {% if env_vars or ai_env_notes or env_warning or env_note_text %}
+            <section class="card card-env">
+                <div class="card-title">🔐 Environment Configuration</div>
+                {% if env_vars %}
+                <p class="env-note">Ye variables chahiye:</p>
+                <div class="env-vars">
+                    {% for var in env_vars %}
+                    <span class="env-var">{{ var }}</span>
+                    {% endfor %}
+                </div>
+                {% endif %}
+                {% if ai_env_notes %}
+                <p class="env-note-text">{{ ai_env_notes }}</p>
+                {% endif %}
+                {% if env_note_text %}
+                <p class="env-note-text">{{ env_note_text }}</p>
+                {% endif %}
+                {% if env_warning %}
+                <div class="warning-text">{{ env_warning }}</div>
+                {% endif %}
+            </section>
+            {% else %}
+            <section class="card card-warn">
+                <div class="card-title">⚠️ Warnings & 💡 Tips</div>
+                {% if ai_warnings %}
+                <ul class="warn-list">
+                    {% for w in ai_warnings %}
+                    <li class="warn-item">⚠️ {{ w }}</li>
+                    {% endfor %}
+                </ul>
+                {% endif %}
+                {% if ai_tips %}
+                <ul class="tip-list">
+                    {% for t in ai_tips %}
+                    <li class="tip-item">💡 {{ t }}</li>
+                    {% endfor %}
+                </ul>
+                {% endif %}
+                {% if not ai_warnings and not ai_tips %}
+                <p class="empty-text">No warnings or tips</p>
+                {% endif %}
+            </section>
+            {% endif %}
+
+            {% if env_vars or ai_env_notes or env_warning or env_note_text %}
+            <section class="card card-warn">
+                <div class="card-title">⚠️ Warnings & 💡 Tips</div>
+                {% if ai_warnings %}
+                <ul class="warn-list">
+                    {% for w in ai_warnings %}
+                    <li class="warn-item">⚠️ {{ w }}</li>
+                    {% endfor %}
+                </ul>
+                {% endif %}
+                {% if ai_tips %}
+                <ul class="tip-list">
+                    {% for t in ai_tips %}
+                    <li class="tip-item">💡 {{ t }}</li>
+                    {% endfor %}
+                </ul>
+                {% endif %}
+                {% if not ai_warnings and not ai_tips %}
+                <p class="empty-text">No warnings or tips</p>
+                {% endif %}
+            </section>
+            {% endif %}
+
+        </div>
+        {% endif %}
+
+
+        <!-- ══════ FOLDER STRUCTURE ══════ -->
+        {% set folder_tree = scan.get("folder_structure", "") %}
+        {% if folder_tree %}
+        <section class="card">
+            <div class="card-title">📁 Project Structure</div>
+            <pre class="folder-tree">{{ folder_tree }}</pre>
+        </section>
+        {% endif %}
+
+
+        <!-- ══════ FOOTER ══════ -->
+        <footer class="report-footer">
+            Generated by Universal Code Analyzer &bull; Powered by AI
+        </footer>
+
+    </div>
+
+
+    <!-- ══════ SCRIPTS ══════ -->
+    <script src="/static/js/app.js"></script>
+    <script>
+        // Language Pie Chart
+        {% if languages_list %}
+        var langData = {{ languages_list | tojson }};
+        if (langData && langData.length > 0) {
+            new Chart(document.getElementById('langChart'), {
+                type: 'doughnut',
+                data: {
+                    labels: langData.map(function(l) { return l.name; }),
+                    datasets: [{
+                        data: langData.map(function(l) { return l.file_count; }),
+                        backgroundColor: langData.map(function(l) { return l.color; }),
+                        borderWidth: 0
+                    }]
+                },
+                options: {
+                    responsive: true,
+                    plugins: { legend: { display: false } },
+                    cutout: '65%'
+                }
+            });
+        }
+        {% endif %}
+    </script>
+
+</body>
+</html>

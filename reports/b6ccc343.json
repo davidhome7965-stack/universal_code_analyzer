@@ -1,0 +1,289 @@
+{
+  "report_id": "b6ccc343",
+  "project_name": "linkbuilder-online_18beb7aa",
+  "scan": {
+    "base_path": "C:\\Henrik\\Takeout\\webdata\\claude\\universal_code_analyzer\\temp\\linkbuilder-online_18beb7aa",
+    "total_files": 14,
+    "total_size": 173543,
+    "total_size_human": "169.5 KB",
+    "files": [
+      {
+        "name": "about.html",
+        "path": "about.html",
+        "full_path": "C:\\Henrik\\Takeout\\webdata\\claude\\universal_code_analyzer\\temp\\linkbuilder-online_18beb7aa\\about.html",
+        "extension": ".html",
+        "size": 1461,
+        "size_human": "1.4 KB",
+        "language": "HTML",
+        "icon": "🌐",
+        "is_readable": true
+      },
+      {
+        "name": "blog.html",
+        "path": "blog.html",
+        "full_path": "C:\\Henrik\\Takeout\\webdata\\claude\\universal_code_analyzer\\temp\\linkbuilder-online_18beb7aa\\blog.html",
+        "extension": ".html",
+        "size": 1917,
+        "size_human": "1.9 KB",
+        "language": "HTML",
+        "icon": "🌐",
+        "is_readable": true
+      },
+      {
+        "name": "CNAME",
+        "path": "CNAME",
+        "full_path": "C:\\Henrik\\Takeout\\webdata\\claude\\universal_code_analyzer\\temp\\linkbuilder-online_18beb7aa\\CNAME",
+        "extension": "",
+        "size": 19,
+        "size_human": "19.0 B",
+        "language": "Unknown",
+        "icon": "📄",
+        "is_readable": true
+      },
+      {
+        "name": "contact.html",
+        "path": "contact.html",
+        "full_path": "C:\\Henrik\\Takeout\\webdata\\claude\\universal_code_analyzer\\temp\\linkbuilder-online_18beb7aa\\contact.html",
+        "extension": ".html",
+        "size": 2011,
+        "size_human": "2.0 KB",
+        "language": "HTML",
+        "icon": "🌐",
+        "is_readable": true
+      },
+      {
+        "name": "index.html",
+        "path": "index.html",
+        "full_path": "C:\\Henrik\\Takeout\\webdata\\claude\\universal_code_analyzer\\temp\\linkbuilder-online_18beb7aa\\index.html",
+        "extension": ".html",
+        "size": 56593,
+        "size_human": "55.3 KB",
+        "language": "HTML",
+        "icon": "🌐",
+        "is_readable": true
+      },
+      {
+        "name": "link_builder.png",
+        "path": "link_builder.png",
+        "full_path": "C:\\Henrik\\Takeout\\webdata\\claude\\universal_code_analyzer\\temp\\linkbuilder-online_18beb7aa\\link_builder.png",
+        "extension": ".png",
+        "size": 29375,
+        "size_human": "28.7 KB",
+        "language": "Unknown",
+        "icon": "📄",
+        "is_readable": true
+      },
+      {
+        "name": "logo.png",
+        "path": "logo.png",
+        "full_path": "C:\\Henrik\\Takeout\\webdata\\claude\\universal_code_analyzer\\temp\\linkbuilder-online_18beb7aa\\logo.png",
+        "extension": ".png",
+        "size": 29375,
+        "size_human": "28.7 KB",
+        "language": "Unknown",
+        "icon": "📄",
+        "is_readable": true
+      },
+      {
+        "name": "new_link-builder.png",
+        "path": "new_link-builder.png",
+        "full_path": "C:\\Henrik\\Takeout\\webdata\\claude\\universal_code_analyzer\\temp\\linkbuilder-online_18beb7aa\\new_link-builder.png",
+        "extension": ".png",
+        "size": 12634,
+        "size_human": "12.3 KB",
+        "language": "Unknown",
+        "icon": "📄",
+        "is_readable": true
+      },
+      {
+        "name": "robots.txt",
+        "path": "robots.txt",
+        "full_path": "C:\\Henrik\\Takeout\\webdata\\claude\\universal_code_analyzer\\temp\\linkbuilder-online_18beb7aa\\robots.txt",
+        "extension": ".txt",
+        "size": 77,
+        "size_human": "77.0 B",
+        "language": "Unknown",
+        "icon": "📄",
+        "is_readable": true
+      },
+      {
+        "name": "sitemap.xml",
+        "path": "sitemap.xml",
+        "full_path": "C:\\Henrik\\Takeout\\webdata\\claude\\universal_code_analyzer\\temp\\linkbuilder-online_18beb7aa\\sitemap.xml",
+        "extension": ".xml",
+        "size": 242,
+        "size_human": "242.0 B",
+        "language": "XML",
+        "icon": "📋",
+        "is_readable": true
+      },
+      {
+        "name": "_config.yml",
+        "path": "_config.yml",
+        "full_path": "C:\\Henrik\\Takeout\\webdata\\claude\\universal_code_analyzer\\temp\\linkbuilder-online_18beb7aa\\_config.yml",
+        "extension": ".yml",
+        "size": 89,
+        "size_human": "89.0 B",
+        "language": "YAML (Config)",
+        "icon": "📄",
+        "is_readable": true
+      },
+      {
+        "name": "default.html",
+        "path": "_layouts\\default.html",
+        "full_path": "C:\\Henrik\\Takeout\\webdata\\claude\\universal_code_analyzer\\temp\\linkbuilder-online_18beb7aa\\_layouts\\default.html",
+        "extension": ".html",
+        "size": 34613,
+        "size_human": "33.8 KB",
+        "language": "HTML",
+        "icon": "🌐",
+        "is_readable": true
+      },
+      {
+        "name": "post.html",
+        "path": "_layouts\\post.html",
+        "full_path": "C:\\Henrik\\Takeout\\webdata\\claude\\universal_code_analyzer\\temp\\linkbuilder-online_18beb7aa\\_layouts\\post.html",
+        "extension": ".html",
+        "size": 1664,
+        "size_human": "1.6 KB",
+        "language": "HTML",
+        "icon": "🌐",
+        "is_readable": true
+      },
+      {
+        "name": "2026-04-23-welcome-to-linkbuilder.md",
+        "path": "_posts\\2026-04-23-welcome-to-linkbuilder.md",
+        "full_path": "C:\\Henrik\\Takeout\\webdata\\claude\\universal_code_analyzer\\temp\\linkbuilder-online_18beb7aa\\_posts\\2026-04-23-welcome-to-linkbuilder.md",
+        "extension": ".md",
+        "size": 3473,
+        "size_human": "3.4 KB",
+        "language": "Markdown",
+        "icon": "📝",
+        "is_readable": true
+      }
+    ],
+    "config_files": [],
+    "language_stats": {
+      "HTML": 6,
+      "XML": 1,
+      "YAML (Config)": 1,
+      "Markdown": 1
+    },
+    "folder_structure": "📁 linkbuilder-online_18beb7aa/\n├── 📁 _layouts/\n│   ├── 🌐 default.html\n│   └── 🌐 post.html\n├── 📁 _posts/\n│   └── 📝 2026-04-23-welcome-to-linkb...\n├── 📄 _config.yml\n├── 🌐 about.html\n├── 🌐 blog.html\n├── 📄 CNAME\n├── 🌐 contact.html\n├── 🌐 index.html\n├── 📄 link_builder.png\n├── 📄 logo.png\n├── 📄 new_link-builder.png\n├── 📄 robots.txt\n└── 📋 sitemap.xml",
+    "important_files_content": {}
+  },
+  "detection": {
+    "languages": [
+      {
+        "name": "HTML",
+        "extension": ".html",
+        "icon": "🌐",
+        "color": "#E34F26",
+        "file_count": 6,
+        "percentage": 66.7,
+        "run_command": "Open in browser",
+        "install_command": ""
+      },
+      {
+        "name": "XML",
+        "extension": ".xml",
+        "icon": "📋",
+        "color": "#0060AC",
+        "file_count": 1,
+        "percentage": 11.1,
+        "run_command": "Data/Config file",
+        "install_command": ""
+      },
+      {
+        "name": "YAML (Config)",
+        "extension": ".yml",
+        "icon": "📄",
+        "color": "#CB171E",
+        "file_count": 1,
+        "percentage": 11.1,
+        "run_command": "Config file - not executable",
+        "install_command": ""
+      },
+      {
+        "name": "Markdown",
+        "extension": ".md",
+        "icon": "📝",
+        "color": "#083FA1",
+        "file_count": 1,
+        "percentage": 11.1,
+        "run_command": "Documentation file",
+        "install_command": ""
+      }
+    ],
+    "frameworks": [],
+    "databases": [],
+    "project_type": {
+      "type": "HTML Project",
+      "icon": "🌐",
+      "description": ""
+    },
+    "entry_points": [],
+    "env_files": {
+      "has_env": false,
+      "has_example": false,
+      "variables": [],
+      "warning": false,
+      "note": false
+    },
+    "docker": {
+      "has_dockerfile": false,
+      "has_compose": false,
+      "details": {}
+    },
+    "readme": null,
+    "has_tests": {
+      "has_tests": false,
+      "test_file_count": 0,
+      "test_files": []
+    },
+    "has_ci_cd": {
+      "has_ci_cd": false,
+      "ci_files": []
+    }
+  },
+  "ai": {
+    "success": true,
+    "provider": "Fallback (No AI)",
+    "analysis": {
+      "summary": "HTML Project using HTML, XML, YAML (Config).",
+      "architecture": "",
+      "what_it_does": [
+        "Analyze code files for detailed features"
+      ],
+      "tech_stack": {
+        "backend": null,
+        "frontend": null,
+        "database": null,
+        "caching": null,
+        "other": null
+      },
+      "prerequisites": [
+        "HTML",
+        "XML",
+        "YAML (Config)",
+        "Markdown"
+      ],
+      "setup_steps": [],
+      "run_commands": [],
+      "environment_notes": "No special environment setup detected",
+      "api_endpoints": [],
+      "warnings": [],
+      "tips": [
+        "Read README.md for project-specific instructions"
+      ],
+      "difficulty_level": "Medium",
+      "estimated_setup_time": "5-15 minutes",
+      "good_for_learning": true,
+      "production_ready": false,
+      "_note": "Basic analysis without AI. Add API keys for detailed analysis."
+    },
+    "error": "No AI provider available. Set GEMINI_API_KEY or GROQ_API_KEY in .env file."
+  },
+  "is_git": true,
+  "input_path": "https://github.com/davidhome7965-stack/linkbuilder-online.git"
+}

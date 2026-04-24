@@ -1,0 +1,157 @@
+{
+  "report_id": "93ae1b33",
+  "project_name": "Bulk_whatsapp_ed3c4930",
+  "scan": {
+    "base_path": "C:\\Henrik\\Takeout\\webdata\\claude\\universal_code_analyzer\\temp\\Bulk_whatsapp_ed3c4930",
+    "total_files": 1,
+    "total_size": 4290,
+    "total_size_human": "4.2 KB",
+    "files": [
+      {
+        "name": "app.py",
+        "path": "backend\\app.py",
+        "full_path": "C:\\Henrik\\Takeout\\webdata\\claude\\universal_code_analyzer\\temp\\Bulk_whatsapp_ed3c4930\\backend\\app.py",
+        "extension": ".py",
+        "size": 4290,
+        "size_human": "4.2 KB",
+        "language": "Python",
+        "icon": "🐍",
+        "is_readable": true
+      }
+    ],
+    "config_files": [],
+    "language_stats": {
+      "Python": 1
+    },
+    "folder_structure": "📁 Bulk_whatsapp_ed3c4930/\n├── 📁 backend/\n│   └── 🐍 app.py\n└── 📁 frontend/",
+    "important_files_content": {
+      "backend\\app.py": "import os\nimport threading\nimport uuid\nimport pandas as pd\nimport requests\nfrom flask import Flask, request, jsonify, session\nfrom flask_cors import CORS\nfrom werkzeug.utils import secure_filename\nfrom dotenv import load_dotenv\n\nload_dotenv()\n\napp = Flask(__name__)\napp.secret_key = 'your-secret-key-change-this'\nCORS(app)\napp.config['UPLOAD_FOLDER'] = 'uploads'\nos.makedirs(app.config['UPLOAD_FOLDER'], exist_ok=True)\n\n# Store job status in memory (for production use Redis)\njobs = {}\n\nACCESS_TOKEN = os.getenv('WHATSAPP_ACCESS_TOKEN')\nPHONE_NUMBER_ID = os.getenv('WHATSAPP_PHONE_NUMBER_ID')\nAPI_URL = f\"https://graph.facebook.com/v18.0/{PHONE_NUMBER_ID}/messages\"\n\ndef send_whatsapp_message(to_number, message_text, is_template=False, template_name=None, template_vars=[]):\n    headers = {\n        \"Authorization\": f\"Bearer {ACCESS_TOKEN}\",\n        \"Content-Type\": \"application/json\"\n    }\n    if is_template:\n        data = {\n            \"messaging_product\": \"whatsapp\",\n            \"to\": to_number,\n            \"type\": \"template\",\n            \"template\": {\n                \"name\": template_name,\n                \"language\": {\"code\": \"en\"},\n                \"components\": [{\n                    \"type\": \"body\",\n                    \"parameters\": [{\"type\": \"text\", \"text\": var} for var in template_vars]\n                }]\n            }\n        }\n    else:\n        data = {\n            \"messaging_product\": \"whatsapp\",\n            \"to\": to_number,\n            \"type\": \"text\",\n            \"text\": {\"body\": message_text}\n        }\n    response = requests.post(API_URL, headers=headers, json=data)\n    return response.json()\n\ndef process_bulk(job_id, filepath, use_template):\n    df = pd.read_excel(filepath)\n    total = len(df)\n    results = []\n    for idx, row in df.iterrows():\n        phone = str(row['phone']).strip()\n        if phone.startswith('+'):\n            phone = phone[1:]\n        try:\n            if use_template:\n                template_name = row.get('template_name', '')\n                vars_str = row.get('template_vars', '')\n                template_vars = [v.strip() for v in str(vars_str).split(',')] if pd.notna(vars_str) else []\n                resp = send_whatsapp_message(phone, is_template=True, template_name=template_name, template_vars=template_vars)\n            else:\n                message_text = row.get('message', '')\n                resp = send_whatsapp_message(phone, message_text, is_template=False)\n            status = 'sent' if 'messages' in resp else f\"failed: {resp.get('error', {}).get('message', 'unknown')}\"\n            results.append({\"phone\": phone, \"status\": status})\n        except Exception as e:\n            results.append({\"phone\": phone, \"status\": f\"error: {str(e)}\"})\n        \n        # Update progress\n        jobs[job_id] = {\n            \"progress\": idx + 1,\n            \"total\": total,\n            \"results\": results,\n            \"status\": \"processing\"\n        }\n    jobs[job_id][\"status\"] = \"completed\"\n\n@app.route('/send_bulk', methods=['POST'])\ndef send_bulk():\n    if 'file' not in request.files:\n        return jsonify({\"error\": \"No file\"}), 400\n    file = request.files['file']\n    if file.filename == '':\n        return jsonify({\"error\": \"Empty filename\"}), 400\n    \n    filename = secure_filename(file.filename)\n    filepath = os.path.join(app.config['UPLOAD_FOLDER'], filename)\n    file.save(filepath)\n    \n    # Determine if using template (check columns)\n    df_sample = pd.read_excel(filepath, nrows=1)\n    use_template = 'template_name' in df_sample.columns\n    \n    job_id = str(uuid.uuid4())\n    jobs[job_id] = {\"progress\": 0, \"total\": 0, \"results\": [], \"status\": \"queued\"}\n    \n    thread = threading.Thread(target=process_bulk, args=(job_id, filepath, use_template))\n    thread.start()\n    \n    return jsonify({\"job_id\": job_id})\n\n@app.route('/job_status/<job_id>', methods=['GET'])\ndef job_status(job_id):\n    job = jobs.get(job_id)\n    if not job:\n        return jsonify({\"error\": \"Invalid job\"}), 404\n    return jsonify(job)\n\n@app.route('/health', methods=['GET'])\ndef health():\n    return jsonify({\"status\": \"ok\"})\n\nif __name__ == '__main__':\n    app.run(debug=True, port=5000, threaded=True)"
+    }
+  },
+  "detection": {
+    "languages": [
+      {
+        "name": "Python",
+        "extension": ".py",
+        "icon": "🐍",
+        "color": "#3776AB",
+        "file_count": 1,
+        "percentage": 100.0,
+        "run_command": "python {file}",
+        "install_command": "pip install -r requirements.txt"
+      }
+    ],
+    "frameworks": [
+      {
+        "name": "Flask",
+        "language": "Python",
+        "icon": "🌶️",
+        "confidence": 50,
+        "run_command": "flask run",
+        "setup_steps": [
+          "pip install -r requirements.txt",
+          "export FLASK_APP=app.py",
+          "flask run"
+        ],
+        "matched_rules": 2
+      }
+    ],
+    "databases": [],
+    "project_type": {
+      "type": "Backend Web Application",
+      "icon": "🔧",
+      "description": "Server-side web application"
+    },
+    "entry_points": [
+      {
+        "path": "backend\\app.py",
+        "name": "app.py",
+        "language": "Python",
+        "icon": "🐍",
+        "run_command": "python app.py"
+      }
+    ],
+    "env_files": {
+      "has_env": false,
+      "has_example": false,
+      "variables": [],
+      "warning": false,
+      "note": false
+    },
+    "docker": {
+      "has_dockerfile": false,
+      "has_compose": false,
+      "details": {}
+    },
+    "readme": null,
+    "has_tests": {
+      "has_tests": false,
+      "test_file_count": 0,
+      "test_files": []
+    },
+    "has_ci_cd": {
+      "has_ci_cd": false,
+      "ci_files": []
+    }
+  },
+  "ai": {
+    "success": true,
+    "provider": "Fallback (No AI)",
+    "analysis": {
+      "summary": "Flask based Backend Web Application using Python.",
+      "architecture": "Server-side web application",
+      "what_it_does": [
+        "Analyze code files for detailed features"
+      ],
+      "tech_stack": {
+        "backend": "Python",
+        "frontend": null,
+        "database": null,
+        "caching": null,
+        "other": null
+      },
+      "prerequisites": [
+        "Python"
+      ],
+      "setup_steps": [
+        {
+          "step": 1,
+          "command": "python -m venv venv",
+          "description": "Create virtual environment"
+        },
+        {
+          "step": 2,
+          "command": "source venv/bin/activate",
+          "description": "Activate virtual environment"
+        },
+        {
+          "step": 3,
+          "command": "pip install -r requirements.txt",
+          "description": "Install Python dependencies"
+        }
+      ],
+      "run_commands": [
+        {
+          "label": "Python Server",
+          "command": "python app.py",
+          "port": 8000,
+          "url": "http://localhost:8000"
+        }
+      ],
+      "environment_notes": "No special environment setup detected",
+      "api_endpoints": [],
+      "warnings": [],
+      "tips": [
+        "Read README.md for project-specific instructions"
+      ],
+      "difficulty_level": "Medium",
+      "estimated_setup_time": "5-15 minutes",
+      "good_for_learning": true,
+      "production_ready": false,
+      "_note": "Basic analysis without AI. Add API keys for detailed analysis."
+    },
+    "error": "No AI provider available. Set GEMINI_API_KEY or GROQ_API_KEY in .env file."
+  },
+  "is_git": true,
+  "input_path": "https://github.com/davidhome7965-stack/Bulk_whatsapp.git"
+}
